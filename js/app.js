@@ -1,0 +1,158 @@
+// Pantallas principales: inicio, elegir canción, mis palabras. Navegación simple.
+(function (g) {
+  const $app = () => document.getElementById('app');
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+  const ARTISTAS = {
+    'The Beatles': { icono: '🪲', clase: 'a-beatles' },
+    "Guns N' Roses": { icono: '🌹', clase: 'a-gnr' },
+    'Michael Jackson': { icono: '🧤', clase: 'a-mj' },
+  };
+  const artista = n => ARTISTAS[n] || { icono: '🎵', clase: 'a-otro' };
+
+  const FELICITACIONES = ['¡Muy bien!', '¡Excelente!', '¡Eso es!', '¡Perfecto!', '¡Bravazo!', '¡Así se hace!'];
+  const felicitar = () => FELICITACIONES[Math.floor(Math.random() * FELICITACIONES.length)];
+
+  // Voz: primero grabación humana (audio/<palabra>.mp3). Si no hay, la mejor voz del celular.
+  let vozEn = null;
+  function buscarVoz() {
+    const vs = speechSynthesis.getVoices().filter(v => /^en[-_]US/i.test(v.lang));
+    vozEn = vs.find(v => /natural|neural|enhanced|premium/i.test(v.name)) || vs.find(v => /google/i.test(v.name)) || vs[0] || null;
+  }
+  if ('speechSynthesis' in g) { buscarVoz(); speechSynthesis.onvoiceschanged = buscarVoz; }
+  function hablarTTS(texto, lento) {
+    if (!('speechSynthesis' in g)) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(texto);
+    u.lang = 'en-US'; if (vozEn) u.voice = vozEn;
+    u.rate = lento === false ? 0.9 : 0.75;
+    speechSynthesis.speak(u);
+  }
+  let sonando = null;
+  function decir(texto, lento) {
+    if ('speechSynthesis' in g) speechSynthesis.cancel();
+    if (sonando) { sonando.pause(); sonando = null; }
+    const a = new Audio('audio/' + encodeURIComponent(String(texto).toLowerCase()) + '.mp3');
+    let respaldo = false;
+    const usarTTS = () => { if (!respaldo) { respaldo = true; hablarTTS(texto, lento); } };
+    a.preservesPitch = true;
+    a.playbackRate = lento === false ? 1 : 0.85;
+    a.onerror = usarTTS;
+    a.play().catch(e => { if (e.name !== 'AbortError') usarTTS(); });
+    sonando = a;
+  }
+
+  const App = g.App = {
+    datos: null, prog: null, esc, artista, felicitar, decir,
+    guardar() { Store.guardarProgreso(App.prog); },
+    semanaActual() { return App.datos.semanas.find(s => s.numero === App.prog.semana) || App.datos.semanas[0]; },
+    cancion: id => App.datos.canciones.find(c => c.id === id),
+    pintar(html) { const el = $app(); el.innerHTML = html; el.scrollTop = 0; g.scrollTo(0, 0); const h = el.querySelector('h1,h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } },
+    ir(pantalla, arg) {
+      if (App.salirPantalla) { const f = App.salirPantalla; App.salirPantalla = null; f(); }
+      if ('speechSynthesis' in g) speechSynthesis.cancel();
+      if (sonando) { sonando.pause(); sonando = null; }
+      PANTALLAS[pantalla](arg);
+    },
+  };
+
+  const PANTALLAS = App.PANTALLAS = {
+    inicio() {
+      const sem = App.semanaActual();
+      const aprendidas = sem.palabras.filter(w => SRS.ficha(App.prog, w).aprendida).length;
+      const racha = SRS.rachaActual(App.prog);
+      const chips = sem.palabras.map(w => {
+        const f = SRS.ficha(App.prog, w);
+        const meta = SRS.ACIERTOS_PARA_APRENDER;
+        const estrellas = f.aprendida ? '✅' : '★'.repeat(Math.min(f.aciertos, meta)) + '☆'.repeat(Math.max(0, meta - f.aciertos));
+        return `<button class="chip ${f.aprendida ? 'chip-ok' : ''}" data-decir="${esc(w)}" aria-label="${esc(w)}: ${esc(App.datos.palabras[w].es)}">
+          <span class="chip-w" lang="en">${esc(w)}</span><span class="chip-s" aria-hidden="true">${estrellas}</span></button>`;
+      }).join('');
+      App.pintar(`
+        <header class="top"><h1>🎸 Inglés con Rock</h1>
+          ${racha > 0 ? `<p class="racha">🔥 ${racha} ${racha === 1 ? 'día' : 'días seguidos'}</p>` : ''}</header>
+        <section class="tarjeta">
+          <h2>Mis palabras de esta semana</h2>
+          <p class="sub">Semana ${sem.numero} · <b>${aprendidas} de ${sem.palabras.length}</b> aprendidas</p>
+          <div class="barra"><div style="width:${Math.round(100 * aprendidas / (sem.palabras.length || 1))}%"></div></div>
+          <p class="ayuda">Toca una palabra para escucharla.</p>
+          <div class="chips chips-grid">${chips}</div>
+        </section>
+        <button class="btn btn-grande btn-prim" data-ir="elegirCancion">🎵 Escuchar una canción</button>
+        <button class="btn btn-grande btn-sec" data-ir="repaso">🧠 Repasar (5 minutos)</button>
+        <button class="btn btn-grande btn-ter" data-ir="misPalabras">⭐ Mis palabras</button>
+        <button class="btn-editor" data-ir="pin" aria-label="Editor">⚙</button>`);
+    },
+
+    nuevaSemana() {
+      const sem = App.semanaActual();
+      App.pintar(`
+        <section class="tarjeta centro grande-txt">
+          <p class="emoji">🎉</p>
+          <h1>¡Nueva semana!</h1>
+          <p>Empieza la <b>semana ${sem.numero}</b> con ${sem.palabras.length} palabras nuevas.</p>
+          <p>Las palabras que aún estás aprendiendo siguen en tus repasos.</p>
+        </section>
+        <button class="btn btn-grande btn-prim" data-ir="inicio">¡Vamos!</button>`);
+    },
+
+    // Una canción sugerida (la primera no escuchada) + "Otra canción". Máximo 3 botones.
+    elegirCancion(indice) {
+      const sem = App.semanaActual();
+      const lista = sem.canciones.map(App.cancion).filter(Boolean);
+      if (!lista.length) return App.pintar(`<p class="tarjeta">Esta semana no tiene canciones todavía.</p><button class="btn btn-grande btn-ter" data-ir="inicio">⬅ Volver</button>`);
+      if (indice == null) { indice = lista.findIndex(c => !App.prog.escuchadas[c.id]); if (indice < 0) indice = 0; }
+      indice = ((indice % lista.length) + lista.length) % lista.length;
+      const c = lista[indice], a = artista(c.artista);
+      const palabras = [...new Set(c.marcas.map(m => m.palabra))].filter(w => sem.palabras.includes(w));
+      const veces = App.prog.escuchadas[c.id] || 0;
+      App.pintar(`
+        <h1 class="titulo-pant">Canción ${indice + 1} de ${lista.length}</h1>
+        <section class="tarjeta cancion ${a.clase}">
+          <p class="icono-art" aria-hidden="true">${a.icono}</p>
+          <h2 lang="en">${esc(c.titulo)}</h2>
+          <p class="sub">${esc(c.artista)} · ${esc(c.anio || '')}</p>
+          <p>Vas a aprender: <b lang="en">${palabras.map(esc).join(', ')}</b></p>
+          ${veces ? `<p class="ok-txt">✔ Ya la escuchaste ${veces === 1 ? '1 vez' : veces + ' veces'}</p>` : ''}
+        </section>
+        <button class="btn btn-grande btn-prim" data-ir="player" data-arg="${esc(c.id)}">▶ Escuchar esta</button>
+        ${lista.length > 1 ? `<button class="btn btn-grande btn-sec" data-ir="elegirCancion" data-arg="${indice + 1}">🔄 Otra canción</button>` : ''}
+        <button class="btn btn-grande btn-ter" data-ir="inicio">⬅ Volver</button>`);
+    },
+
+    misPalabras() {
+      const todas = SRS.palabrasHasta(App.datos, App.prog.semana).filter((w, i, a) => a.indexOf(w) === i && App.datos.palabras[w]);
+      const aprendidas = todas.filter(w => SRS.ficha(App.prog, w).aprendida);
+      const fila = w => `<li class="fila-pal">
+          <button class="btn-audio" data-decir="${esc(w)}" aria-label="Escuchar ${esc(w)}">🔊</button>
+          <div><span class="pal" lang="en">${esc(w)}</span><span class="sig">${esc(App.datos.palabras[w].es)}</span><span class="pron">Se dice: «${esc(App.datos.palabras[w].pron)}»</span></div></li>`;
+      App.pintar(`
+        <h1 class="titulo-pant">⭐ Mis palabras</h1>
+        <p class="tarjeta centro">Ya aprendiste <b>${aprendidas.length}</b> ${aprendidas.length === 1 ? 'palabra' : 'palabras'}.${aprendidas.length ? ' ¡Felicitaciones!' : ''}</p>
+        ${aprendidas.length ? `<ul class="lista-pal">${aprendidas.map(fila).join('')}</ul>`
+          : `<p class="tarjeta">Todavía no hay palabras aprendidas. Una palabra se aprende cuando la aciertas 5 veces en el repaso. ¡Tú puedes!</p>`}
+        <button class="btn btn-grande btn-ter" data-ir="inicio">⬅ Volver</button>`);
+    },
+  };
+
+  // Eventos: un solo listener para todos los botones.
+  document.addEventListener('click', e => {
+    const b = e.target.closest('button,[data-ir]');
+    if (!b) return;
+    if (b.dataset.decir) { decir(b.dataset.decir); return; }
+    if (b.dataset.ir) { e.preventDefault(); const a = b.dataset.arg; App.ir(b.dataset.ir, a != null && /^-?\d+$/.test(a) ? Number(a) : a); }
+  });
+
+  async function iniciar() {
+    try { App.datos = await Store.cargarDatos(); }
+    catch (e) { App.pintar(`<p class="tarjeta">No se pudo cargar la app. Revisa tu internet y vuelve a abrirla.</p>`); return; }
+    App.prog = Store.cargarProgreso();
+    if (!App.datos.semanas.find(s => s.numero === App.prog.semana)) App.prog.semana = App.datos.semanas[0].numero;
+    const cambio = SRS.revisarSemana(App.prog, Math.max(...App.datos.semanas.map(s => s.numero)));
+    App.guardar();
+    App.ir(cambio ? 'nuevaSemana' : 'inicio');
+  }
+
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  document.addEventListener('DOMContentLoaded', iniciar);
+})(window);

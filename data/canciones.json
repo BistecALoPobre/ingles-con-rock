@@ -1,0 +1,1113 @@
+{
+  "version": 1,
+  "nota": "Sin letras de canciones. Cada marca = palabra + segundo del video donde termina la frase que la contiene. Segundos calculados automáticamente con letras sincronizadas (lrclib.net) y videos oficiales de la misma duración. porVerificar: true = calculado, no escuchado a mano.",
+  "semanas": [
+    {
+      "numero": 1,
+      "palabras": [
+        "love",
+        "heart",
+        "night",
+        "world",
+        "tonight",
+        "home",
+        "money",
+        "time",
+        "girl",
+        "baby",
+        "rain",
+        "dream",
+        "sweet",
+        "alone",
+        "believe"
+      ],
+      "canciones": [
+        "sweet-child-o-mine",
+        "a-hard-day-s-night",
+        "man-in-the-mirror",
+        "billie-jean",
+        "black-or-white"
+      ]
+    },
+    {
+      "numero": 2,
+      "palabras": [
+        "help",
+        "need",
+        "life",
+        "feel",
+        "hand",
+        "hold",
+        "touch",
+        "happy",
+        "sun",
+        "smile",
+        "cold",
+        "cry",
+        "stay",
+        "eyes",
+        "day"
+      ],
+      "canciones": [
+        "help",
+        "i-want-to-hold-your-hand",
+        "here-comes-the-sun",
+        "november-rain",
+        "you-are-not-alone"
+      ]
+    },
+    {
+      "numero": 3,
+      "palabras": [
+        "war",
+        "peace",
+        "blood",
+        "fear",
+        "young",
+        "city",
+        "street",
+        "change",
+        "people",
+        "free",
+        "man",
+        "right",
+        "wrong",
+        "old",
+        "run"
+      ],
+      "canciones": [
+        "civil-war",
+        "paradise-city",
+        "revolution",
+        "beat-it",
+        "come-together"
+      ]
+    },
+    {
+      "numero": 4,
+      "palabras": [
+        "heaven",
+        "door",
+        "dark",
+        "black",
+        "road",
+        "long",
+        "never",
+        "always",
+        "yesterday",
+        "morning",
+        "tomorrow",
+        "forever",
+        "light",
+        "fly",
+        "call"
+      ],
+      "canciones": [
+        "knockin-on-heaven-s-door",
+        "the-long-and-winding-road",
+        "yesterday",
+        "blackbird",
+        "i-just-can-t-stop-loving-you"
+      ]
+    }
+  ],
+  "palabras": {
+    "love": {
+      "es": "amor / amar",
+      "pron": "lov",
+      "frase": "I ___ my family.",
+      "fraseEs": "Yo amo a mi familia."
+    },
+    "heart": {
+      "es": "corazón",
+      "pron": "jart",
+      "frase": "My ___ is happy today.",
+      "fraseEs": "Mi corazón está feliz hoy."
+    },
+    "night": {
+      "es": "noche",
+      "pron": "náit",
+      "frase": "Good ___, see you tomorrow.",
+      "fraseEs": "Buenas noches, nos vemos mañana."
+    },
+    "world": {
+      "es": "mundo",
+      "pron": "uérld",
+      "frase": "Peru is a beautiful country in the ___.",
+      "fraseEs": "Perú es un país hermoso en el mundo."
+    },
+    "tonight": {
+      "es": "esta noche",
+      "pron": "tunáit",
+      "frase": "We eat chicken ___.",
+      "fraseEs": "Comemos pollo esta noche."
+    },
+    "home": {
+      "es": "casa / hogar",
+      "pron": "jóum",
+      "frase": "I am at ___ now.",
+      "fraseEs": "Estoy en casa ahora."
+    },
+    "money": {
+      "es": "dinero",
+      "pron": "máni",
+      "frase": "I need ___ for the bus.",
+      "fraseEs": "Necesito dinero para el bus."
+    },
+    "time": {
+      "es": "tiempo / hora",
+      "pron": "táim",
+      "frase": "What ___ is it?",
+      "fraseEs": "¿Qué hora es?"
+    },
+    "girl": {
+      "es": "chica / niña",
+      "pron": "guérl",
+      "frase": "The ___ is my daughter.",
+      "fraseEs": "La chica es mi hija."
+    },
+    "baby": {
+      "es": "bebé / cariño",
+      "pron": "béibi",
+      "frase": "The ___ is sleeping.",
+      "fraseEs": "El bebé está durmiendo."
+    },
+    "rain": {
+      "es": "lluvia / llover",
+      "pron": "réin",
+      "frase": "I don't like the ___.",
+      "fraseEs": "No me gusta la lluvia."
+    },
+    "dream": {
+      "es": "sueño / soñar",
+      "pron": "drim",
+      "frase": "I have a ___: a house by the sea.",
+      "fraseEs": "Tengo un sueño: una casa junto al mar."
+    },
+    "sweet": {
+      "es": "dulce",
+      "pron": "suít",
+      "frase": "This coffee is very ___.",
+      "fraseEs": "Este café está muy dulce."
+    },
+    "alone": {
+      "es": "solo / sola",
+      "pron": "alóun",
+      "frase": "He eats ___ at home.",
+      "fraseEs": "Él come solo en casa."
+    },
+    "believe": {
+      "es": "creer",
+      "pron": "bilív",
+      "frase": "I ___ in you.",
+      "fraseEs": "Yo creo en ti."
+    },
+    "help": {
+      "es": "ayuda / ayudar",
+      "pron": "jelp",
+      "frase": "Can you ___ me, please?",
+      "fraseEs": "¿Me puedes ayudar, por favor?"
+    },
+    "need": {
+      "es": "necesitar",
+      "pron": "nid",
+      "frase": "I ___ water.",
+      "fraseEs": "Necesito agua."
+    },
+    "life": {
+      "es": "vida",
+      "pron": "láif",
+      "frase": "___ is beautiful.",
+      "fraseEs": "La vida es bonita."
+    },
+    "feel": {
+      "es": "sentir",
+      "pron": "fil",
+      "frase": "I ___ good today.",
+      "fraseEs": "Me siento bien hoy."
+    },
+    "hand": {
+      "es": "mano",
+      "pron": "jand",
+      "frase": "Give me your ___.",
+      "fraseEs": "Dame tu mano."
+    },
+    "hold": {
+      "es": "sostener / abrazar",
+      "pron": "jóuld",
+      "frase": "___ my coffee, please.",
+      "fraseEs": "Sostén mi café, por favor."
+    },
+    "touch": {
+      "es": "tocar",
+      "pron": "tach",
+      "frase": "Don't ___ the hot pan.",
+      "fraseEs": "No toques la olla caliente."
+    },
+    "happy": {
+      "es": "feliz",
+      "pron": "jápi",
+      "frase": "I am very ___ today.",
+      "fraseEs": "Estoy muy feliz hoy."
+    },
+    "sun": {
+      "es": "sol",
+      "pron": "san",
+      "frase": "The ___ is hot today.",
+      "fraseEs": "El sol está fuerte hoy."
+    },
+    "smile": {
+      "es": "sonrisa / sonreír",
+      "pron": "esmáil",
+      "frase": "You have a nice ___.",
+      "fraseEs": "Tienes una linda sonrisa."
+    },
+    "cold": {
+      "es": "frío",
+      "pron": "kóuld",
+      "frase": "The water is ___.",
+      "fraseEs": "El agua está fría."
+    },
+    "cry": {
+      "es": "llorar",
+      "pron": "krái",
+      "frase": "Babies ___ at night.",
+      "fraseEs": "Los bebés lloran de noche."
+    },
+    "stay": {
+      "es": "quedarse",
+      "pron": "estéi",
+      "frase": "Please ___ for dinner.",
+      "fraseEs": "Por favor quédate a cenar."
+    },
+    "eyes": {
+      "es": "ojos",
+      "pron": "áis",
+      "frase": "Close your ___ and rest.",
+      "fraseEs": "Cierra los ojos y descansa."
+    },
+    "day": {
+      "es": "día",
+      "pron": "déi",
+      "frase": "Have a nice ___!",
+      "fraseEs": "¡Que tengas un buen día!"
+    },
+    "war": {
+      "es": "guerra",
+      "pron": "uór",
+      "frase": "Nobody wants a ___.",
+      "fraseEs": "Nadie quiere una guerra."
+    },
+    "peace": {
+      "es": "paz",
+      "pron": "pis",
+      "frase": "I want ___ and quiet.",
+      "fraseEs": "Quiero paz y tranquilidad."
+    },
+    "blood": {
+      "es": "sangre",
+      "pron": "blad",
+      "frase": "The doctor checks my ___.",
+      "fraseEs": "El doctor revisa mi sangre."
+    },
+    "fear": {
+      "es": "miedo",
+      "pron": "fíar",
+      "frase": "I have no ___ of dogs.",
+      "fraseEs": "No tengo miedo a los perros."
+    },
+    "young": {
+      "es": "joven",
+      "pron": "iang",
+      "frase": "My son is ___.",
+      "fraseEs": "Mi hijo es joven."
+    },
+    "city": {
+      "es": "ciudad",
+      "pron": "síti",
+      "frase": "Lima is a big ___.",
+      "fraseEs": "Lima es una ciudad grande."
+    },
+    "street": {
+      "es": "calle",
+      "pron": "estrít",
+      "frase": "My house is on this ___.",
+      "fraseEs": "Mi casa está en esta calle."
+    },
+    "change": {
+      "es": "cambiar / cambio",
+      "pron": "chéinch",
+      "frase": "I want to ___ my phone.",
+      "fraseEs": "Quiero cambiar mi celular."
+    },
+    "people": {
+      "es": "gente / personas",
+      "pron": "pípol",
+      "frase": "Many ___ live in Lima.",
+      "fraseEs": "Mucha gente vive en Lima."
+    },
+    "free": {
+      "es": "libre / gratis",
+      "pron": "frí",
+      "frase": "The coffee is ___ today.",
+      "fraseEs": "El café es gratis hoy."
+    },
+    "man": {
+      "es": "hombre",
+      "pron": "man",
+      "frase": "That ___ is my neighbor.",
+      "fraseEs": "Ese hombre es mi vecino."
+    },
+    "right": {
+      "es": "correcto / derecha",
+      "pron": "ráit",
+      "frase": "You are ___.",
+      "fraseEs": "Tienes razón."
+    },
+    "wrong": {
+      "es": "equivocado / mal",
+      "pron": "rong",
+      "frase": "This is the ___ bus.",
+      "fraseEs": "Este es el bus equivocado."
+    },
+    "old": {
+      "es": "viejo / antiguo",
+      "pron": "óuld",
+      "frase": "My car is very ___.",
+      "fraseEs": "Mi carro es muy viejo."
+    },
+    "run": {
+      "es": "correr",
+      "pron": "ran",
+      "frase": "I ___ in the park.",
+      "fraseEs": "Corro en el parque."
+    },
+    "heaven": {
+      "es": "cielo (el paraíso)",
+      "pron": "jéven",
+      "frase": "My mother is in ___.",
+      "fraseEs": "Mi madre está en el cielo."
+    },
+    "door": {
+      "es": "puerta",
+      "pron": "dor",
+      "frase": "Close the ___, please.",
+      "fraseEs": "Cierra la puerta, por favor."
+    },
+    "dark": {
+      "es": "oscuro",
+      "pron": "dark",
+      "frase": "It is ___ outside.",
+      "fraseEs": "Está oscuro afuera."
+    },
+    "black": {
+      "es": "negro",
+      "pron": "blak",
+      "frase": "I drink ___ coffee.",
+      "fraseEs": "Tomo café negro."
+    },
+    "road": {
+      "es": "camino / carretera",
+      "pron": "róud",
+      "frase": "The ___ to Cusco is long.",
+      "fraseEs": "El camino a Cusco es largo."
+    },
+    "long": {
+      "es": "largo",
+      "pron": "long",
+      "frase": "It is a ___ trip.",
+      "fraseEs": "Es un viaje largo."
+    },
+    "never": {
+      "es": "nunca",
+      "pron": "néver",
+      "frase": "I ___ smoke.",
+      "fraseEs": "Yo nunca fumo."
+    },
+    "always": {
+      "es": "siempre",
+      "pron": "ólueis",
+      "frase": "I ___ drink coffee in the morning.",
+      "fraseEs": "Siempre tomo café en la mañana."
+    },
+    "yesterday": {
+      "es": "ayer",
+      "pron": "iésterdei",
+      "frase": "___ I watched football.",
+      "fraseEs": "Ayer vi fútbol."
+    },
+    "morning": {
+      "es": "mañana (temprano)",
+      "pron": "mórning",
+      "frase": "Good ___!",
+      "fraseEs": "¡Buenos días!"
+    },
+    "tomorrow": {
+      "es": "mañana (el día siguiente)",
+      "pron": "tumárou",
+      "frase": "See you ___.",
+      "fraseEs": "Nos vemos mañana."
+    },
+    "forever": {
+      "es": "para siempre",
+      "pron": "foréver",
+      "frase": "Friends ___.",
+      "fraseEs": "Amigos para siempre."
+    },
+    "light": {
+      "es": "luz",
+      "pron": "láit",
+      "frase": "Turn on the ___, please.",
+      "fraseEs": "Prende la luz, por favor."
+    },
+    "fly": {
+      "es": "volar",
+      "pron": "flái",
+      "frase": "I want to ___ to Cusco.",
+      "fraseEs": "Quiero volar a Cusco."
+    },
+    "call": {
+      "es": "llamar",
+      "pron": "kol",
+      "frase": "___ me later, please.",
+      "fraseEs": "Llámame más tarde, por favor."
+    }
+  },
+  "canciones": [
+    {
+      "id": "sweet-child-o-mine",
+      "titulo": "Sweet Child O' Mine",
+      "artista": "Guns N' Roses",
+      "anio": 1987,
+      "youtube": "1w7OgIMMRc4",
+      "marcas": [
+        {
+          "palabra": "sweet",
+          "segundo": 67.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "love",
+          "segundo": 75.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "rain",
+          "segundo": 99,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "a-hard-day-s-night",
+      "titulo": "A Hard Day's Night",
+      "artista": "The Beatles",
+      "anio": 1964,
+      "youtube": "zx2TFk0vh1I",
+      "marcas": [
+        {
+          "palabra": "night",
+          "segundo": 7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "home",
+          "segundo": 18.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "money",
+          "segundo": 30.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "alone",
+          "segundo": 40.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "man-in-the-mirror",
+      "titulo": "Man In The Mirror",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "Z9NYDgbKsBE",
+      "marcas": [
+        {
+          "palabra": "world",
+          "segundo": 82.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "love",
+          "segundo": 101.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "time",
+          "segundo": 104.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "home",
+          "segundo": 109.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "alone",
+          "segundo": 115.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "heart",
+          "segundo": 120.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "dream",
+          "segundo": 123.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "billie-jean",
+      "titulo": "Billie Jean",
+      "artista": "Michael Jackson",
+      "anio": 1982,
+      "youtube": "Kr4EQDVETuA",
+      "marcas": [
+        {
+          "palabra": "love",
+          "segundo": 81.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "girl",
+          "segundo": 95.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "baby",
+          "segundo": 139.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "sweet",
+          "segundo": 163.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "heart",
+          "segundo": 267,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "black-or-white",
+      "titulo": "Black Or White",
+      "artista": "Michael Jackson",
+      "anio": 1991,
+      "youtube": "YP3W-E0OamU",
+      "marcas": [
+        {
+          "palabra": "baby",
+          "segundo": 23.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "girl",
+          "segundo": 25.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "believe",
+          "segundo": 29.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "tonight",
+          "segundo": 33.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "titulo": "Help!",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "N4KvafPbauw",
+      "marcas": [
+        {
+          "palabra": "help",
+          "segundo": 2.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "need",
+          "segundo": 2.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "life",
+          "segundo": 55.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "feel",
+          "segundo": 65.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "i-want-to-hold-your-hand",
+      "titulo": "I Want To Hold Your Hand",
+      "artista": "The Beatles",
+      "anio": 1963,
+      "youtube": "v1HDt1tknTc",
+      "marcas": [
+        {
+          "palabra": "hand",
+          "segundo": 22,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hold",
+          "segundo": 22,
+          "porVerificar": true
+        },
+        {
+          "palabra": "feel",
+          "segundo": 58.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "touch",
+          "segundo": 58.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "happy",
+          "segundo": 58.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "here-comes-the-sun",
+      "titulo": "Here Comes The Sun",
+      "artista": "The Beatles",
+      "anio": 1969,
+      "youtube": "xUNqsfFUwhY",
+      "marcas": [
+        {
+          "palabra": "sun",
+          "segundo": 18.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "cold",
+          "segundo": 34.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "smile",
+          "segundo": 66.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "feel",
+          "segundo": 139,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "november-rain",
+      "titulo": "November Rain",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "WjFG03kS7nQ",
+      "marcas": [
+        {
+          "palabra": "eyes",
+          "segundo": 77.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hold",
+          "segundo": 89.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "feel",
+          "segundo": 94.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "cold",
+          "segundo": 118.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "need",
+          "segundo": 189.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "you-are-not-alone",
+      "titulo": "You Are Not Alone",
+      "artista": "Michael Jackson",
+      "anio": 1995,
+      "youtube": "FZMPtvJe0fg",
+      "marcas": [
+        {
+          "palabra": "day",
+          "segundo": 12.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "cold",
+          "segundo": 42,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stay",
+          "segundo": 72.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "cry",
+          "segundo": 116.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hold",
+          "segundo": 124.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "need",
+          "segundo": 136.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hand",
+          "segundo": 136.3,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "civil-war",
+      "titulo": "Civil War",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "-ucDiz3GYrg",
+      "marcas": [
+        {
+          "palabra": "young",
+          "segundo": 41.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "fear",
+          "segundo": 71.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "man",
+          "segundo": 149.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "peace",
+          "segundo": 153.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "war",
+          "segundo": 181.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "blood",
+          "segundo": 238.2,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "paradise-city",
+      "titulo": "Paradise City",
+      "artista": "Guns N' Roses",
+      "anio": 1987,
+      "youtube": "2Ou85hM1xm8",
+      "marcas": [
+        {
+          "palabra": "city",
+          "segundo": 23,
+          "porVerificar": true
+        },
+        {
+          "palabra": "street",
+          "segundo": 92.3,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "revolution",
+      "titulo": "Revolution",
+      "artista": "The Beatles",
+      "anio": 1968,
+      "youtube": "AFckPkukF7g",
+      "marcas": [
+        {
+          "palabra": "change",
+          "segundo": 20.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "people",
+          "segundo": 91.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "free",
+          "segundo": 156.1,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "beat-it",
+      "titulo": "Beat It",
+      "artista": "Michael Jackson",
+      "anio": 1982,
+      "youtube": "oRdxUFDoQe0",
+      "marcas": [
+        {
+          "palabra": "run",
+          "segundo": 77.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "blood",
+          "segundo": 80.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "man",
+          "segundo": 80.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "right",
+          "segundo": 101.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "wrong",
+          "segundo": 101.3,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "come-together",
+      "titulo": "Come Together",
+      "artista": "The Beatles",
+      "anio": 1969,
+      "youtube": "oolpPmuK2I8",
+      "marcas": [
+        {
+          "palabra": "old",
+          "segundo": 17.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "free",
+          "segundo": 69.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "right",
+          "segundo": 74.9,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "knockin-on-heaven-s-door",
+      "titulo": "Knockin' On Heaven's Door",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "k04tX2fvh0o",
+      "marcas": [
+        {
+          "palabra": "dark",
+          "segundo": 52.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "heaven",
+          "segundo": 58,
+          "porVerificar": true
+        },
+        {
+          "palabra": "door",
+          "segundo": 58,
+          "porVerificar": true
+        },
+        {
+          "palabra": "black",
+          "segundo": 140.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "forever",
+          "segundo": 232,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "the-long-and-winding-road",
+      "titulo": "The Long And Winding Road",
+      "artista": "The Beatles",
+      "anio": 1970,
+      "youtube": "fR4HjTH_fTM",
+      "marcas": [
+        {
+          "palabra": "road",
+          "segundo": 5.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "long",
+          "segundo": 5.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "door",
+          "segundo": 13.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "never",
+          "segundo": 22.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "always",
+          "segundo": 36.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "yesterday",
+      "titulo": "Yesterday",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "NrgmdOz227I",
+      "marcas": [
+        {
+          "palabra": "yesterday",
+          "segundo": 3.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "long",
+          "segundo": 58.3,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "blackbird",
+      "titulo": "Blackbird",
+      "artista": "The Beatles",
+      "anio": 1968,
+      "youtube": "Man4Xw8Xypo",
+      "marcas": [
+        {
+          "palabra": "fly",
+          "segundo": 13.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "dark",
+          "segundo": 61,
+          "porVerificar": true
+        },
+        {
+          "palabra": "black",
+          "segundo": 61,
+          "porVerificar": true
+        },
+        {
+          "palabra": "light",
+          "segundo": 61,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "i-just-can-t-stop-loving-you",
+      "titulo": "I Just Can't Stop Loving You",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "GAmVuYEeSSg",
+      "marcas": [
+        {
+          "palabra": "call",
+          "segundo": 43.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "morning",
+          "segundo": 45.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "heaven",
+          "segundo": 52.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "long",
+          "segundo": 67.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "forever",
+          "segundo": 69.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "tomorrow",
+          "segundo": 199,
+          "porVerificar": true
+        },
+        {
+          "palabra": "yesterday",
+          "segundo": 203.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "always",
+          "segundo": 213.3,
+          "porVerificar": true
+        }
+      ]
+    }
+  ]
+}
