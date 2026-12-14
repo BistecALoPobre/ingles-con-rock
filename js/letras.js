@@ -74,22 +74,53 @@
   }
 
   // Wikcionario en español: definición de la palabra inglesa + nombre de su grabación humana.
+  // Explicación simple del tipo de palabra, para alguien que no sabe gramática.
+  const TIPOS = {
+    sustantivo: 'una cosa o persona', adjetivo: 'describe cómo es algo', verbo: 'una acción', adverbio: 'dice cómo o cuándo pasa algo',
+    pronombre: 'reemplaza a una persona o cosa', preposición: 'une palabras', conjunción: 'une frases', interjección: 'una exclamación',
+    'forma verbal': 'forma de un verbo', 'forma flexiva': 'forma de otra palabra', 'forma sustantiva': 'plural o forma de una cosa', 'forma adjetiva': 'forma de un adjetivo',
+  };
+  // Verbos base frecuentes, para explicar "forma pasada de «be»" -> "(ser / estar)".
+  const BASES = {
+    be: 'ser / estar', have: 'tener / haber', do: 'hacer', go: 'ir', get: 'conseguir / llegar', make: 'hacer', say: 'decir', see: 'ver',
+    come: 'venir', take: 'tomar / llevar', know: 'saber / conocer', give: 'dar', find: 'encontrar', think: 'pensar', tell: 'decir / contar',
+    feel: 'sentir', leave: 'dejar / irse', keep: 'mantener / guardar', let: 'dejar / permitir', begin: 'empezar', run: 'correr', bring: 'traer',
+    buy: 'comprar', fall: 'caer', hold: 'sostener / abrazar', lose: 'perder', meet: 'conocer / encontrarse', pay: 'pagar', sit: 'sentarse',
+    stand: 'estar de pie', win: 'ganar', break: 'romper', fly: 'volar', drive: 'manejar', eat: 'comer', drink: 'beber', sing: 'cantar',
+    write: 'escribir', speak: 'hablar', sleep: 'dormir', cry: 'llorar', die: 'morir', lie: 'mentir / echarse', love: 'amar', want: 'querer',
+    need: 'necesitar', try: 'intentar', call: 'llamar', play: 'jugar / tocar', walk: 'caminar', talk: 'hablar', live: 'vivir', look: 'mirar',
+    cut: 'cortar', put: 'poner', hurt: 'doler / lastimar', shine: 'brillar', hide: 'esconder', wake: 'despertar', ride: 'montar / pasear',
+  };
+  const simplificar = s => s
+    .replace(/participio pasado( de)?/i, 'forma pasada$1').replace(/pretérito( de)?/i, 'pasado$1')
+    .replace(/gerundio( de)?/i, 'forma «-ando / -iendo»$1').replace(/tercera persona del singular del presente( de)?/i, 'forma de él/ella$1')
+    .replace(/de «([a-z]+)»/, (m, b) => BASES[b] ? `de «${b}» (${BASES[b]})` : m);
+
   function parsearWikt(t) {
     const i = t.indexOf('{{lengua|en}}'); if (i < 0) return null;
     let sec = t.slice(i + 13); const j = sec.indexOf('{{lengua|'); if (j >= 0) sec = sec.slice(0, j);
     const limpiar = s => s
       .replace(/\{\{fv-en\|([^|}]+)\|([^}]+)\}\}/g, (_, a, b) => `${b.replace(/\|/g, ' ')} de «${a}»`)
-      .replace(/\{\{(?:plm|l|l\+|csem)[^|}]*\|([^}|]+)[^}]*\}\}/g, '$1')
+      .replace(/\{\{(?:plm|l|l\+)[^|}]*\|([^}|]+)[^}]*\}\}/g, '$1')
       .replace(/\{\{[^{}]*\}\}/g, '').replace(/\[\[(?:[^\]|]*\|)?([^\]]+)\]\]/g, '$1')
       .replace(/'{2,}/g, '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').replace(/^[\s.,;:]+|[\s.,;:]+$/g, '');
-    const defs = [...sec.matchAll(/^;\d+[^:\n]*:\s*(.+)$/gm)].map(m => limpiar(m[1])).filter(Boolean);
+    const defs = [];
+    let tipo = '';
+    for (const linea of sec.split('\n')) {
+      const h = linea.match(/^={3,}\s*(?:\{\{([^|}]+)[^}]*\}\}|([^=]+?))\s*={3,}/);
+      if (h) { tipo = (h[1] || h[2] || '').trim().toLowerCase(); continue; }
+      const m = linea.match(/^;\d+\s*([^:\n]*):\s*(.+)$/);
+      if (!m) continue;
+      const temas = [...m[1].matchAll(/\{\{csem\|([^}]+)\}\}/g)].flatMap(x => x[1].split('|')).filter(x => !x.includes('=')).map(x => x.trim().toLowerCase());
+      const es = simplificar(limpiar(m[2]));
+      const t = Object.keys(TIPOS).find(k => tipo.startsWith(k)) || '';
+      if (es && !defs.some(d => d.es === es)) defs.push({ es, tipo: t, nota: temas.join(', ') });
+    }
     const audio = (sec.match(/audio\d*=\s*((?:en-us|En-us|LL-Q1860)[^|\n}]+)/) || [])[1];
     if (!defs.length) return null;
-    return {
-      es: [...new Set(defs)].slice(0, 2).join(' / ').slice(0, 80),
-      audio: audio ? 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(audio.trim()) : null,
-    };
+    return { defs: defs.slice(0, 5), audio: audio ? 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(audio.trim()) : null };
   }
+  const explicarTipo = t => TIPOS[t] || '';
   async function wikcionario(w) {
     try {
       const j = await (await fetch(`https://es.wiktionary.org/w/api.php?action=parse&page=${encodeURIComponent(w)}&prop=wikitext&format=json&origin=*`)).json();
@@ -97,14 +128,24 @@
     } catch (e) { return null; }
   }
 
-  // Devuelve { es, audio } para una palabra suelta.
+  // Devuelve { defs: [{es, tipo, nota}], audio } para una palabra suelta.
   async function significado(w) {
-    const k = 'icr_sig';
+    const k = 'icr_sig2';
     const m = leer(k) || {};
     if (m[w]) return m[w];
-    const r = (await wikcionario(w)) || { es: await traducirPalabra(w), audio: null };
-    if (r.es) { m[w] = r; escribir(k, m); }
+    let r = await wikcionario(w);
+    if (!r) { const t = await traducirPalabra(w); r = { defs: t ? [{ es: t, tipo: '', nota: '' }] : [], audio: null }; }
+    if (r.defs.length) { m[w] = r; escribir(k, m); }
     return r;
+  }
+
+  // Elige el significado que aparece en la traducción de la frase ("en esta frase significa…").
+  const sinTildes = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  function enContexto(defs, fraseEs) {
+    if (!fraseEs) return -1;
+    const toks = sinTildes(fraseEs).split(/[^a-zñ]+/).filter(x => x.length >= 3);
+    return defs.findIndex(d => sinTildes(d.es).split(/[^a-zñ]+/).filter(x => x.length >= 3)
+      .some(p => toks.some(t => t === p || (p.length >= 4 && t.length >= 4 && t.slice(0, Math.max(4, p.length - 2)) === p.slice(0, Math.max(4, p.length - 2))))));
   }
 
   async function traducirPalabra(w) {
@@ -123,5 +164,5 @@
     } catch (e) { return ''; }
   }
 
-  g.Letras = { cargar, parsear, norm, traducirLineas, traducirPalabra, significado, parsearWikt };
+  g.Letras = { cargar, parsear, norm, traducirLineas, traducirPalabra, significado, parsearWikt, enContexto, explicarTipo };
 })(window);

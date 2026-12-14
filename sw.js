@@ -1,6 +1,6 @@
 // Service worker: la app abre sin internet (las canciones sí necesitan internet).
 // Cambia VERSION cada vez que subas cambios a GitHub.
-const VERSION = 'icr-v3';
+const VERSION = 'icr-v4';
 const ARCHIVOS = [
   './', 'index.html', 'styles.css', 'manifest.json', 'data/canciones.json',
   'js/srs.js', 'js/store.js', 'js/app.js', 'js/letras.js', 'js/player.js', 'js/repaso.js', 'js/editor.js',

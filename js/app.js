@@ -77,6 +77,7 @@
       if (App.salirPantalla) { const f = App.salirPantalla; App.salirPantalla = null; f(); }
       if ('speechSynthesis' in g) speechSynthesis.cancel();
       if (sonando) { sonando.pause(); sonando = null; }
+      App.pantalla = pantalla; App.atras = null;
       PANTALLAS[pantalla](arg);
     },
   };
@@ -174,7 +175,22 @@
     if (b.dataset.ir) { e.preventDefault(); const a = b.dataset.arg; App.ir(b.dataset.ir, a != null && /^-?\d+$/.test(a) ? Number(a) : a); }
   });
 
+  // Flecha atrás de Android: primero cierra lo abierto, luego vuelve al inicio.
+  // Solo desde el inicio sale de la app.
+  function atras() {
+    if (App.atras && App.atras()) return true;
+    if (!App.pantalla || App.pantalla === 'inicio') return false;
+    App.ir(/^ed[A-Z]/.test(App.pantalla) ? 'editor' : 'inicio');
+    return true;
+  }
+  g.addEventListener('popstate', () => {
+    if (atras()) history.pushState({ icr: 1 }, '');
+    else history.back();
+  });
+
   async function iniciar() {
+    history.replaceState({ icr: 0 }, '');
+    history.pushState({ icr: 1 }, '');
     try { App.datos = await Store.cargarDatos(); }
     catch (e) { App.pintar(`<p class="tarjeta">No se pudo cargar la app. Revisa tu internet y vuelve a abrirla.</p>`); return; }
     App.prog = Store.cargarProgreso();

@@ -55,7 +55,6 @@
           </div>
         </div>
         <div id="capa"></div>
-        <button class="btn btn-prim btn-salir-grande" id="chico">✕ Salir de pantalla grande</button>
       </div>
       <p id="estado" class="estado" aria-live="polite">Cargando la canción…</p>
       <div class="fila-btn">
@@ -63,8 +62,7 @@
         <button class="btn btn-sec" id="grande">⛶ Ver grande</button>
       </div>
       <p class="ayuda centro">Toca cualquier palabra del subtítulo para ver qué significa.</p>
-      <button class="btn btn-grande btn-ter" id="terminar">⏹ Terminar canción</button>
-      <div id="popup"></div>`);
+      <button class="btn btn-grande btn-ter" id="terminar">⏹ Terminar canción</button>`);
 
     const $ = s => document.getElementById(s);
     const $estado = $('estado'), $capa = $('capa'), $zona = $('zona'), $subEn = $('sub-en'), $subEs = $('sub-es');
@@ -79,7 +77,6 @@
       $zona.classList.add('grande');
       if ($zona.requestFullscreen) $zona.requestFullscreen().then(() => screen.orientation && screen.orientation.lock && screen.orientation.lock('landscape').catch(() => {})).catch(() => {});
     };
-    $('chico').onclick = salirGrande;
     const alCambiarFS = () => { if (!document.fullscreenElement) $zona.classList.remove('grande'); };
     document.addEventListener('fullscreenchange', alCambiarFS);
     let wakeLock = null;
@@ -126,14 +123,16 @@
     // ---------- Subtítulos ----------
     function htmlLineaEn(texto) {
       // Partes impares = palabras (botones), pares = espacios y signos.
+      let pos = 0;
       return texto.split(/([A-Za-z’']+)/).map((tok, k) => {
+        const i = pos; pos += tok.length;
         if (k % 2 === 0) return esc(tok);
         const w = Letras.norm(tok);
         let cls = 'w';
         if (w === foco) cls += ' w-foco';
         else if (pausables.has(w)) cls += ' w-meta';
         else if (App.dic[w]) cls += ' w-ok';
-        return `<button class="${cls}" data-w="${esc(w)}">${esc(tok)}</button>`;
+        return `<button class="${cls}" data-w="${esc(w)}" data-i="${i}">${esc(tok)}</button>`;
       }).join('');
     }
     function pintarSub(i, forzar) {
@@ -189,36 +188,82 @@
       paso();
     }
 
-    // ---------- Popup al tocar una palabra del subtítulo ----------
+    // ---------- Panel al tocar una palabra del subtítulo ----------
+    // Va en el mismo lugar que la tarjeta (debajo del video, o al costado en pantalla grande),
+    // así el video sigue visible y se puede escuchar la palabra en la canción.
+    let cerrarPanel = null;
     $('subs').onclick = async e => {
-      const b = e.target.closest('[data-w]'); if (!b || popupAbierto) return;
+      const b = e.target.closest('[data-w]'); if (!b || popupAbierto || cartaAbierta) return;
       const w = b.dataset.w;
+      const idx = lineaActual, l = lineas && lineas[idx];
       const sonaba = player && player.getPlayerState && player.getPlayerState() === 1;
       if (sonaba) player.pauseVideo();
-      popupAbierto = true;
-      const enDic = App.dic[w];
-      let audio = null;
-      const pintarPopup = es => {
-        const yaEsta = !!App.dic[w];
-        $('popup').innerHTML = `<div class="overlay" role="dialog" aria-modal="true"><div class="carta">
-          <p class="carta-w" lang="en">${esc(w)}</p>
-          <p class="carta-es">${es ? esc(es) : '<span class="nota">Buscando significado…</span>'}</p>
-          <button class="btn btn-grande btn-sec" data-decir="${esc(w)}">🔊 Escuchar</button>
-          ${yaEsta ? '<p class="ok-txt centro">✔ Ya está en tus palabras</p>' : `<button class="btn btn-grande btn-prim" id="p-add" ${es && !es.startsWith('(') ? '' : 'disabled'}>📌 Agregar a mi lista</button>`}
-          <button class="btn btn-grande btn-ter" id="p-cerrar">${sonaba ? '▶ Seguir escuchando' : 'Cerrar'}</button>
-        </div></div>`;
-        const add = $('p-add');
-        if (add) add.onclick = () => { App.agregarExtra(w, es, audio); pausables.add(w); vistas.add(w); pintarPopup(es); pintarSub(lineaActual, true); $estado.textContent = `📌 «${w}» agregada a tu lista`; };
-        $('p-cerrar').onclick = () => { $('popup').innerHTML = ''; popupAbierto = false; if (sonaba && player && !cartaAbierta) player.playVideo(); };
+      popupAbierto = true; foco = w; pintarSub(idx, true);
+      const fraseEs = l ? traduccion[l.texto] : '';
+      // Momento aproximado de la palabra dentro de la frase.
+      const tPal = l ? l.t + Math.min(l.fin - l.t, 7) * (Number(b.dataset.i) / Math.max(1, l.texto.length)) : (player ? player.getCurrentTime() : 0);
+      let audio = null, principal = '';
+
+      const htmlSignificado = r => {
+        const cur = App.datos.palabras[w] || (App.prog.extras || {})[w];
+        if (cur) { principal = cur.es; return `<p class="carta-es">${esc(cur.es)}</p>${cur.pron ? `<p class="carta-pron">Se dice: «${esc(cur.pron)}»</p>` : ''}`; }
+        if (!r) return '<p class="nota-osc">Buscando significado…</p>';
+        if (!r.defs.length) return '<p class="nota-osc">No encontré el significado de esta palabra.</p>';
+        const k = Letras.enContexto(r.defs, fraseEs);
+        const d = r.defs[Math.max(0, k)];
+        principal = d.es;
+        const otros = r.defs.filter(x => x !== d).slice(0, 2);
+        const tipo = Letras.explicarTipo(d.tipo);
+        return `<p class="sig-label">${k >= 0 ? 'En esta canción significa:' : 'Significa:'}</p>
+          <p class="carta-es">${esc(d.es)}</p>
+          ${tipo || d.nota ? `<p class="sig-tipo">${esc(tipo)}${tipo && d.nota ? ' · ' : ''}${d.nota ? 'en ' + esc(d.nota) : ''}</p>` : ''}
+          ${fraseEs ? `<p class="frase-ctx">«${esc(fraseEs)}»</p>` : ''}
+          ${otros.length ? `<p class="sig-otros"><b>También puede ser:</b> ${otros.map(x => esc(x.es) + (x.nota ? ` <i>(en ${esc(x.nota)})</i>` : '')).join(' · ')}</p>` : ''}`;
       };
-      if (enDic) { App.decir(w); pintarPopup(enDic.es); }
-      else {
-        pintarPopup('');
-        const r = await Letras.significado(w);
-        audio = r.audio;
-        if (audio) App.decirUrl(audio, w); else App.decir(w);
-        if (popupAbierto) pintarPopup(r.es || '(no encontré el significado)');
-      }
+      const pintarPanel = r => {
+        const yaEsta = !!App.dic[w];
+        $capa.innerHTML = `<div class="carta carta-inline" role="dialog" aria-label="Palabra ${esc(w)}">
+          <p class="carta-w" lang="en">${esc(w)}</p>
+          ${htmlSignificado(r)}
+          <div class="fila-btn">
+            <button class="btn btn-sec" id="p-sola">🔊 Escuchar</button>
+            <button class="btn btn-sec" id="p-ctx" ${l ? '' : 'disabled'}>🎵 En contexto</button>
+          </div>
+          ${yaEsta ? '<p class="ok-txt centro">✔ Está en tus palabras</p>' : `<button class="btn btn-prim" id="p-add" ${principal ? '' : 'disabled'}>📌 Agregar a mi lista</button>`}
+          <button class="btn btn-ter" id="p-cerrar">${sonaba ? '▶ Seguir escuchando' : '✕ Cerrar'}</button>
+        </div>`;
+        $('p-sola').onclick = () => (audio ? App.decirUrl(audio, w) : App.decir(w));
+        $('p-ctx').onclick = () => {
+          if (!player) return;
+          contexto = { hasta: tPal + 4 };
+          $estado.textContent = '🎵 Escuchando en contexto…';
+          player.seekTo(Math.max(0, tPal - 4), true); player.playVideo();
+        };
+        const add = $('p-add');
+        if (add) add.onclick = () => { App.agregarExtra(w, principal, audio); pausables.add(w); vistas.add(w); pintarPanel(r); $estado.textContent = `📌 «${w}» agregada a tu lista`; };
+        $('p-cerrar').onclick = cerrarPanel;
+      };
+      cerrarPanel = () => {
+        contexto = null; $capa.innerHTML = ''; popupAbierto = false; foco = null; cerrarPanel = null;
+        pintarSub(lineaActual, true);
+        if (sonaba && player) { ultimoT = player.getCurrentTime(); player.playVideo(); }
+      };
+      if (!$zona.classList.contains('grande')) g.scrollTo({ top: $zona.getBoundingClientRect().top + g.scrollY - 8, behavior: 'smooth' });
+      if (App.datos.palabras[w] || (App.prog.extras || {})[w]) { App.decir(w); pintarPanel(null); return; }
+      pintarPanel(null);
+      const r = await Letras.significado(w);
+      audio = r.audio;
+      if (!popupAbierto || foco !== w) return;
+      if (audio) App.decirUrl(audio, w); else App.decir(w);
+      pintarPanel(r);
+    };
+
+    // Flecha atrás del celular: cierra lo que esté abierto en vez de salir de la app.
+    App.atras = () => {
+      if (cerrarPanel) { cerrarPanel(); return true; }
+      if ($zona.classList.contains('grande')) { salirGrande(); return true; }
+      if (cartaAbierta) { const s = $('carta-seguir'); if (s) s.click(); return true; }
+      return false; // vuelve al inicio
     };
 
     // ---------- Bucle: subtítulos, contexto y pausas ----------
@@ -292,6 +337,8 @@
         events: {
           onReady: async () => {
             $estado.textContent = '🎵 Escuchando…';
+            // Ocultar los subtítulos propios de YouTube (ya mostramos los nuestros).
+            try { player.unloadModule('captions'); player.unloadModule('cc'); } catch (e) {}
             player.playVideo();
             setTimeout(() => { if (!arranco && !terminado) $estado.textContent = '👆 Toca ▶ en el video para empezar'; }, 2500);
             timer = setInterval(tic, 200);

@@ -113,9 +113,16 @@ p { margin: .4rem 0; }
 .carta-inline .carta-w { font-size: 2.2rem; }
 .carta-inline .fila-btn .btn { min-height: 64px; }
 
+/* Panel de palabra tocada */
+.sig-label { color: var(--suave); font-weight: 700; margin: 0; font-size: 22px; }
+.sig-tipo { color: var(--suave); font-size: 22px; margin: 0 0 .3rem; }
+.frase-ctx { font-style: italic; color: #33405e; background: #eef2fb; border-radius: 10px; padding: 6px 10px; font-size: 22px; }
+.sig-otros { font-size: 22px; color: var(--suave); text-align: left; }
+.nota-osc { color: var(--suave); }
+.carta-inline > .btn { margin-bottom: 10px; }
+
 /* Pantalla grande: video + subtítulos a la izquierda, tarjeta a la derecha */
-.btn-salir-grande { display: none; }
-.zona-video.grande { position: fixed; inset: 0; z-index: 9; margin: 0; background: #000; display: grid; grid-template-columns: 1fr auto; grid-template-rows: 1fr auto; gap: 8px; padding: 8px; }
+.zona-video.grande { position: fixed; inset: 0; z-index: 9; margin: 0; background: #000; display: grid; grid-template-columns: 1fr auto; grid-template-rows: 1fr; gap: 8px; padding: 8px; }
 .zona-video.grande .col-video { display: flex; flex-direction: column; min-height: 0; grid-row: 1; grid-column: 1; }
 .zona-video.grande .video { flex: 1; aspect-ratio: auto; border-radius: 0; }
 .zona-video.grande .subs { border-radius: 0; min-height: 0; padding: 6px 10px; }
@@ -123,7 +130,9 @@ p { margin: .4rem 0; }
 .zona-video.grande #capa:empty { display: none; }
 .zona-video.grande .carta-inline { margin: 0; width: min(380px, 42vw); }
 .zona-video.grande .carta-inline .carta-w { font-size: 1.8rem; }
-.zona-video.grande .btn-salir-grande { display: block; grid-row: 2; grid-column: 1 / -1; margin: 0; min-height: 52px; }
+.zona-video.grande .carta-inline { padding: 10px 12px 2px; }
+.zona-video.grande .carta-inline .btn { min-height: 52px; padding: 8px; margin-bottom: 8px; }
+.zona-video.grande .carta-inline .carta-es { font-size: 1.1rem; }
 .video-error { display: flex; align-items: center; justify-content: center; font-size: 3rem; }
 
 /* Tarjeta grande de palabra */
