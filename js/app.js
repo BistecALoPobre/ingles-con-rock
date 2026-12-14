@@ -196,6 +196,7 @@
     App.prog = Store.cargarProgreso();
     if (!App.datos.semanas.find(s => s.numero === App.prog.semana)) App.prog.semana = App.datos.semanas[0].numero;
     App.armarDic();
+    Letras.cargarExpresiones();
     const cambio = SRS.revisarSemana(App.prog, Math.max(...App.datos.semanas.map(s => s.numero)));
     App.guardar();
     App.ir(cambio ? 'nuevaSemana' : 'inicio');

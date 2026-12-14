@@ -119,6 +119,9 @@ p { margin: .4rem 0; }
 .frase-ctx { font-style: italic; color: #33405e; background: #eef2fb; border-radius: 10px; padding: 6px 10px; font-size: 22px; }
 .sig-otros { font-size: 22px; color: var(--suave); text-align: left; }
 .nota-osc { color: var(--suave); }
+.expr { background: #fff6d6; border: 2px solid #e9c64a; border-radius: 12px; padding: 6px 10px; margin: 4px 0 8px; }
+.expr-t { font-size: 1.25rem; font-weight: 800; color: var(--prim); margin: 0; }
+.expr-es { color: var(--texto); }
 .carta-inline > .btn { margin-bottom: 10px; }
 
 /* Pantalla grande: video + subtítulos a la izquierda, tarjeta a la derecha */

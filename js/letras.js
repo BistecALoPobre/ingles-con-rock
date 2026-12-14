@@ -46,18 +46,26 @@
   }
 
   const decodificar = s => { const t = document.createElement('textarea'); t.innerHTML = s; return t.value; };
+  // La traducción automática usa español de España: pasar a español latino (coger suena mal en Perú).
+  const LATAM = Object.entries({
+    coger: 'tomar', cogerte: 'tomarte', cogerla: 'tomarla', cogerlo: 'tomarlo', cojo: 'tomo', coges: 'tomas', coge: 'toma',
+    cogemos: 'tomamos', cogen: 'toman', 'cogí': 'tomé', 'cogió': 'tomó', cogido: 'tomado', cogiendo: 'tomando', coja: 'tome',
+    vosotros: 'ustedes', vuestro: 'su', vuestra: 'su', coche: 'carro', 'móvil': 'celular', gafas: 'lentes', guay: 'chévere',
+  }).map(([a, b]) => [new RegExp(`(?<!\\p{L})${a}(?!\\p{L})`, 'giu'), b]);
+  const latam = s => LATAM.reduce((t, [re, r]) => t.replace(re, m => m[0] === m[0].toUpperCase() ? r[0].toUpperCase() + r.slice(1) : r), s || '');
   async function traducirTexto(texto) {
     const r = await fetch('https://api.mymemory.translated.net/get?langpair=en|es&q=' + encodeURIComponent(texto));
     const j = await r.json();
     const t = (j.responseData && j.responseData.translatedText) || '';
     if (j.quotaFinished || j.responseStatus == 429 || /MYMEMORY WARNING/i.test(t)) throw new Error('cuota');
-    return j.responseStatus == 200 ? decodificar(t) : '';
+    return j.responseStatus == 200 ? latam(decodificar(t)) : '';
   }
 
   // Traduce todas las líneas (sin repetir coros). Llama alAvanzar(mapa) a medida que llegan.
   async function traducirLineas(clave, textos, alAvanzar) {
     const k = 'icr_tr_' + clave;
     const mapa = leer(k) || {};
+    for (const t in mapa) mapa[t] = latam(mapa[t]); // también arregla lo que ya estaba guardado
     const faltan = [...new Set(textos.filter(t => t && !(t in mapa)))];
     if (!faltan.length) { alAvanzar(mapa); return mapa; }
     alAvanzar(mapa);
@@ -164,5 +172,37 @@
     } catch (e) { return ''; }
   }
 
-  g.Letras = { cargar, parsear, norm, traducirLineas, traducirPalabra, significado, parsearWikt, enContexto, explicarTipo };
+  // ---------- Expresiones (let's go, give up, gonna…) ----------
+  let EXPR = [];
+  const tokRaw = s => s.toLowerCase().replace(/[’`]/g, "'");
+  // Mismas palabras que los botones del subtítulo, en el mismo orden.
+  const tokensDe = texto => (texto.match(/[A-Za-z’']+/g) || []).map(tokRaw);
+  async function cargarExpresiones() {
+    try {
+      const j = await (await fetch('data/expresiones.json')).json();
+      EXPR = Object.entries(j.expresiones).map(([clave, [es, nota]]) => ({
+        clave: clave.split('|')[0], es, nota,
+        formas: clave.split('|').map(f => tokRaw(f).split(/[^a-z']+/).filter(Boolean)),
+      }));
+    } catch (e) { EXPR = []; }
+  }
+  // Expresiones de la frase que incluyen la palabra número k. Las más largas primero.
+  function expresionesEn(texto, k) {
+    const toks = tokensDe(texto);
+    const out = [];
+    for (const x of EXPR) {
+      for (const f of x.formas) {
+        for (let s = Math.max(0, k - f.length + 1); s <= k && s + f.length <= toks.length; s++) {
+          if (f.every((t, j) => toks[s + j] === t)) { out.push({ clave: x.clave, es: x.es, nota: x.nota, texto: toks.slice(s, s + f.length).join(' '), desde: s, hasta: s + f.length - 1, largo: f.length }); break; }
+        }
+        if (out.length && out[out.length - 1].clave === x.clave) break;
+      }
+    }
+    // Forma hablada terminada en «in'» (lovin' = loving).
+    const t = toks[k];
+    if (t && /[a-z]in'$/.test(t) && !out.some(o => o.largo === 1)) out.push({ clave: t, es: '', nota: `forma hablada de «${t.slice(0, -1)}g»`, texto: t, desde: k, hasta: k, largo: 1, base: t.slice(0, -1) + 'g' });
+    return out.sort((a, b) => b.largo - a.largo).slice(0, 2);
+  }
+
+  g.Letras = { cargarExpresiones, expresionesEn, tokensDe, cargar, parsear, norm, traducirLineas, traducirPalabra, significado, parsearWikt, enContexto, explicarTipo };
 })(window);

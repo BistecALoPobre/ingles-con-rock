@@ -121,18 +121,21 @@
     }
 
     // ---------- Subtítulos ----------
-    function htmlLineaEn(texto) {
+    let focoRango = null; // {linea, desde, hasta}: expresión de varias palabras resaltada
+    function htmlLineaEn(texto, linea) {
       // Partes impares = palabras (botones), pares = espacios y signos.
       let pos = 0;
       return texto.split(/([A-Za-z’']+)/).map((tok, k) => {
         const i = pos; pos += tok.length;
         if (k % 2 === 0) return esc(tok);
+        const n = (k - 1) / 2; // número de palabra en la frase
         const w = Letras.norm(tok);
         let cls = 'w';
-        if (w === foco) cls += ' w-foco';
+        if (focoRango && focoRango.linea === linea && n >= focoRango.desde && n <= focoRango.hasta) cls += ' w-foco';
+        else if (w === foco && !focoRango) cls += ' w-foco';
         else if (pausables.has(w)) cls += ' w-meta';
         else if (App.dic[w]) cls += ' w-ok';
-        return `<button class="${cls}" data-w="${esc(w)}" data-i="${i}">${esc(tok)}</button>`;
+        return `<button class="${cls}" data-w="${esc(w)}" data-i="${i}" data-k="${n}">${esc(tok)}</button>`;
       }).join('');
     }
     function pintarSub(i, forzar) {
@@ -140,7 +143,7 @@
       lineaActual = i;
       const l = lineas && lineas[i];
       if (!l || !l.texto) { $subEn.innerHTML = '<span class="nota">♪</span>'; $subEs.textContent = ''; return; }
-      $subEn.innerHTML = htmlLineaEn(l.texto);
+      $subEn.innerHTML = htmlLineaEn(l.texto, i);
       const enLinea = [...l.texto.matchAll(/[A-Za-z’']+/g)].map(m => Letras.norm(m[0])).filter(w => App.dic[w] && (w === foco || pausables.has(w)));
       const es = traduccion[l.texto];
       $subEs.innerHTML = es ? resaltarEs(es, enLinea) : (es === undefined ? '<span class="nota">…</span>' : '');
@@ -194,45 +197,63 @@
     let cerrarPanel = null;
     $('subs').onclick = async e => {
       const b = e.target.closest('[data-w]'); if (!b || popupAbierto || cartaAbierta) return;
-      const w = b.dataset.w;
       const idx = lineaActual, l = lineas && lineas[idx];
+      const kTok = Number(b.dataset.k);
+      // Expresiones de esta frase que incluyen la palabra tocada (let's go, give up, gonna…).
+      const exprs = l ? Letras.expresionesEn(l.texto, kTok) : [];
+      const larga = exprs.find(x => x.largo > 1);
+      const corta = exprs.find(x => x.largo === 1);
+      const w = (corta && corta.base) || b.dataset.w; // lovin' -> loving
       const sonaba = player && player.getPlayerState && player.getPlayerState() === 1;
       if (sonaba) player.pauseVideo();
-      popupAbierto = true; foco = w; pintarSub(idx, true);
+      popupAbierto = true; foco = w;
+      focoRango = larga ? { linea: idx, desde: larga.desde, hasta: larga.hasta } : null;
+      pintarSub(idx, true);
       const fraseEs = l ? traduccion[l.texto] : '';
       // Momento aproximado de la palabra dentro de la frase.
       const tPal = l ? l.t + Math.min(l.fin - l.t, 7) * (Number(b.dataset.i) / Math.max(1, l.texto.length)) : (player ? player.getCurrentTime() : 0);
       let audio = null, principal = '';
 
+      const htmlExpr = () => [larga, corta].filter(x => x && (x.es || x.nota)).map(x => x.largo > 1
+        ? `<div class="expr"><p class="sig-label">En esta frase va junto:</p>
+            <p class="expr-t" lang="en">${esc(x.texto)}</p><p class="carta-es">= ${esc(x.es)}</p>${x.nota ? `<p class="sig-tipo">${esc(x.nota)}</p>` : ''}</div>`
+        : `<div class="expr"><p class="expr-t" lang="en">${esc(x.texto)}${x.es ? ` = <span class="expr-es">${esc(x.es)}</span>` : ''}</p>${x.nota ? `<p class="sig-tipo">${esc(x.nota)}</p>` : ''}</div>`).join('');
+
       const htmlSignificado = r => {
         const cur = App.datos.palabras[w] || (App.prog.extras || {})[w];
-        if (cur) { principal = cur.es; return `<p class="carta-es">${esc(cur.es)}</p>${cur.pron ? `<p class="carta-pron">Se dice: «${esc(cur.pron)}»</p>` : ''}`; }
+        const titulo = larga || corta ? `<p class="sig-label">La palabra sola «${esc(w)}»:</p>` : '';
+        if (cur) { principal = cur.es; return `${titulo}<p class="carta-es">${esc(cur.es)}</p>${cur.pron ? `<p class="carta-pron">Se dice: «${esc(cur.pron)}»</p>` : ''}`; }
         if (!r) return '<p class="nota-osc">Buscando significado…</p>';
-        if (!r.defs.length) return '<p class="nota-osc">No encontré el significado de esta palabra.</p>';
-        const k = Letras.enContexto(r.defs, fraseEs);
+        if (!r.defs.length) return larga || corta ? '' : '<p class="nota-osc">No encontré el significado de esta palabra.</p>';
+        const k = larga ? -1 : Letras.enContexto(r.defs, fraseEs);
         const d = r.defs[Math.max(0, k)];
         principal = d.es;
         const otros = r.defs.filter(x => x !== d).slice(0, 2);
         const tipo = Letras.explicarTipo(d.tipo);
-        return `<p class="sig-label">${k >= 0 ? 'En esta canción significa:' : 'Significa:'}</p>
+        return `${titulo || `<p class="sig-label">${k >= 0 ? 'En esta canción significa:' : 'Significa:'}</p>`}
           <p class="carta-es">${esc(d.es)}</p>
           ${tipo || d.nota ? `<p class="sig-tipo">${esc(tipo)}${tipo && d.nota ? ' · ' : ''}${d.nota ? 'en ' + esc(d.nota) : ''}</p>` : ''}
-          ${fraseEs ? `<p class="frase-ctx">«${esc(fraseEs)}»</p>` : ''}
           ${otros.length ? `<p class="sig-otros"><b>También puede ser:</b> ${otros.map(x => esc(x.es) + (x.nota ? ` <i>(en ${esc(x.nota)})</i>` : '')).join(' · ')}</p>` : ''}`;
       };
+      // Qué se agrega a la lista: la expresión si la hay, si no la palabra.
+      const objetivo = () => larga ? { clave: larga.texto, es: larga.es } : { clave: w, es: principal || (corta && corta.es) || '' };
       const pintarPanel = r => {
-        const yaEsta = !!App.dic[w];
+        const html = htmlSignificado(r); // calcula «principal»
+        const obj = objetivo();
+        const yaEsta = !!App.dic[obj.clave];
         $capa.innerHTML = `<div class="carta carta-inline" role="dialog" aria-label="Palabra ${esc(w)}">
-          <p class="carta-w" lang="en">${esc(w)}</p>
-          ${htmlSignificado(r)}
+          <p class="carta-w" lang="en">${esc(b.textContent)}</p>
+          ${htmlExpr()}
+          ${html}
+          ${fraseEs ? `<p class="frase-ctx">«${esc(fraseEs)}»</p>` : ''}
           <div class="fila-btn">
             <button class="btn btn-sec" id="p-sola">🔊 Escuchar</button>
             <button class="btn btn-sec" id="p-ctx" ${l ? '' : 'disabled'}>🎵 En contexto</button>
           </div>
-          ${yaEsta ? '<p class="ok-txt centro">✔ Está en tus palabras</p>' : `<button class="btn btn-prim" id="p-add" ${principal ? '' : 'disabled'}>📌 Agregar a mi lista</button>`}
+          ${yaEsta ? `<p class="ok-txt centro">✔ «${esc(obj.clave)}» está en tus palabras</p>` : `<button class="btn btn-prim" id="p-add" ${obj.es ? '' : 'disabled'}>📌 Agregar «${esc(obj.clave)}»</button>`}
           <button class="btn btn-ter" id="p-cerrar">${sonaba ? '▶ Seguir escuchando' : '✕ Cerrar'}</button>
         </div>`;
-        $('p-sola').onclick = () => (audio ? App.decirUrl(audio, w) : App.decir(w));
+        $('p-sola').onclick = () => larga ? App.decir(larga.texto) : (audio ? App.decirUrl(audio, w) : App.decir(w));
         $('p-ctx').onclick = () => {
           if (!player) return;
           contexto = { hasta: tPal + 4 };
@@ -240,21 +261,26 @@
           player.seekTo(Math.max(0, tPal - 4), true); player.playVideo();
         };
         const add = $('p-add');
-        if (add) add.onclick = () => { App.agregarExtra(w, principal, audio); pausables.add(w); vistas.add(w); pintarPanel(r); $estado.textContent = `📌 «${w}» agregada a tu lista`; };
+        if (add) add.onclick = () => {
+          App.agregarExtra(obj.clave, obj.es, larga ? null : audio);
+          if (!larga) { pausables.add(w); vistas.add(w); }
+          pintarPanel(r); $estado.textContent = `📌 «${obj.clave}» agregada a tu lista`;
+        };
         $('p-cerrar').onclick = cerrarPanel;
       };
       cerrarPanel = () => {
-        contexto = null; $capa.innerHTML = ''; popupAbierto = false; foco = null; cerrarPanel = null;
+        contexto = null; $capa.innerHTML = ''; popupAbierto = false; foco = null; focoRango = null; cerrarPanel = null;
         pintarSub(lineaActual, true);
         if (sonaba && player) { ultimoT = player.getCurrentTime(); player.playVideo(); }
       };
       if (!$zona.classList.contains('grande')) g.scrollTo({ top: $zona.getBoundingClientRect().top + g.scrollY - 8, behavior: 'smooth' });
-      if (App.datos.palabras[w] || (App.prog.extras || {})[w]) { App.decir(w); pintarPanel(null); return; }
+      if (larga) App.decir(larga.texto);
+      if (App.datos.palabras[w] || (App.prog.extras || {})[w]) { if (!larga) App.decir(w); pintarPanel(null); return; }
       pintarPanel(null);
       const r = await Letras.significado(w);
       audio = r.audio;
       if (!popupAbierto || foco !== w) return;
-      if (audio) App.decirUrl(audio, w); else App.decir(w);
+      if (!larga) { if (audio) App.decirUrl(audio, w); else App.decir(w); }
       pintarPanel(r);
     };
 
