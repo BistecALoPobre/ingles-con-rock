@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nota": "Sin letras de canciones. Cada marca = palabra + segundo del video donde termina la frase que la contiene. Segundos calculados automáticamente con letras sincronizadas (lrclib.net) y videos oficiales de la misma duración. porVerificar: true = calculado, no escuchado a mano.",
+  "nota": "Sin letras de canciones. La app baja la letra sincronizada en vivo desde lrclib.net (lrclibId) y no la guarda en el repositorio. \"marcas\" = respaldo si no hay internet para la letra: palabra + segundo. Audios: grabaciones humanas de Wikimedia Commons (ver CREDITOS.md).",
   "semanas": [
     {
       "numero": 1,
@@ -116,361 +116,421 @@
       "es": "amor / amar",
       "pron": "lov",
       "frase": "I ___ my family.",
-      "fraseEs": "Yo amo a mi familia."
+      "fraseEs": "Yo amo a mi familia.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/1/13/En-us-love.ogg"
     },
     "heart": {
       "es": "corazón",
       "pron": "jart",
       "frase": "My ___ is happy today.",
-      "fraseEs": "Mi corazón está feliz hoy."
+      "fraseEs": "Mi corazón está feliz hoy.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-heart.ogg"
     },
     "night": {
       "es": "noche",
       "pron": "náit",
       "frase": "Good ___, see you tomorrow.",
-      "fraseEs": "Buenas noches, nos vemos mañana."
+      "fraseEs": "Buenas noches, nos vemos mañana.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/4/46/En-us-night.ogg"
     },
     "world": {
       "es": "mundo",
       "pron": "uérld",
       "frase": "Peru is a beautiful country in the ___.",
-      "fraseEs": "Perú es un país hermoso en el mundo."
+      "fraseEs": "Perú es un país hermoso en el mundo.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fb/En-us-world.oga"
     },
     "tonight": {
       "es": "esta noche",
       "pron": "tunáit",
       "frase": "We eat chicken ___.",
-      "fraseEs": "Comemos pollo esta noche."
+      "fraseEs": "Comemos pollo esta noche.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/a/aa/En-us-tonight.ogg"
     },
     "home": {
       "es": "casa / hogar",
       "pron": "jóum",
       "frase": "I am at ___ now.",
-      "fraseEs": "Estoy en casa ahora."
+      "fraseEs": "Estoy en casa ahora.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/3/37/En-us-home.ogg"
     },
     "money": {
       "es": "dinero",
       "pron": "máni",
       "frase": "I need ___ for the bus.",
-      "fraseEs": "Necesito dinero para el bus."
+      "fraseEs": "Necesito dinero para el bus.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d0/En-us-money.ogg"
     },
     "time": {
       "es": "tiempo / hora",
       "pron": "táim",
       "frase": "What ___ is it?",
-      "fraseEs": "¿Qué hora es?"
+      "fraseEs": "¿Qué hora es?",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/1/1b/En-us-time.ogg"
     },
     "girl": {
       "es": "chica / niña",
       "pron": "guérl",
       "frase": "The ___ is my daughter.",
-      "fraseEs": "La chica es mi hija."
+      "fraseEs": "La chica es mi hija.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f3/En-us-girl.ogg"
     },
     "baby": {
       "es": "bebé / cariño",
       "pron": "béibi",
       "frase": "The ___ is sleeping.",
-      "fraseEs": "El bebé está durmiendo."
+      "fraseEs": "El bebé está durmiendo.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-baby.ogg"
     },
     "rain": {
       "es": "lluvia / llover",
       "pron": "réin",
       "frase": "I don't like the ___.",
-      "fraseEs": "No me gusta la lluvia."
+      "fraseEs": "No me gusta la lluvia.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/95/En-us-rain.ogg"
     },
     "dream": {
       "es": "sueño / soñar",
       "pron": "drim",
       "frase": "I have a ___: a house by the sea.",
-      "fraseEs": "Tengo un sueño: una casa junto al mar."
+      "fraseEs": "Tengo un sueño: una casa junto al mar.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/56/En-us-dream.ogg"
     },
     "sweet": {
       "es": "dulce",
       "pron": "suít",
       "frase": "This coffee is very ___.",
-      "fraseEs": "Este café está muy dulce."
+      "fraseEs": "Este café está muy dulce.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d7/En-us-sweet.ogg"
     },
     "alone": {
       "es": "solo / sola",
       "pron": "alóun",
       "frase": "He eats ___ at home.",
-      "fraseEs": "Él come solo en casa."
+      "fraseEs": "Él come solo en casa.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-alone.ogg"
     },
     "believe": {
       "es": "creer",
       "pron": "bilív",
       "frase": "I ___ in you.",
-      "fraseEs": "Yo creo en ti."
+      "fraseEs": "Yo creo en ti.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/8/89/LL-Q1860_%28eng%29-Wodencafe-believe.wav"
     },
     "help": {
       "es": "ayuda / ayudar",
       "pron": "jelp",
       "frase": "Can you ___ me, please?",
-      "fraseEs": "¿Me puedes ayudar, por favor?"
+      "fraseEs": "¿Me puedes ayudar, por favor?",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/b/b7/En-us-help.ogg"
     },
     "need": {
       "es": "necesitar",
       "pron": "nid",
       "frase": "I ___ water.",
-      "fraseEs": "Necesito agua."
+      "fraseEs": "Necesito agua.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/57/En-us-need.ogg"
     },
     "life": {
       "es": "vida",
       "pron": "láif",
       "frase": "___ is beautiful.",
-      "fraseEs": "La vida es bonita."
+      "fraseEs": "La vida es bonita.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fc/En-us-life.ogg"
     },
     "feel": {
       "es": "sentir",
       "pron": "fil",
       "frase": "I ___ good today.",
-      "fraseEs": "Me siento bien hoy."
+      "fraseEs": "Me siento bien hoy.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6d/En-us-feel.ogg"
     },
     "hand": {
       "es": "mano",
       "pron": "jand",
       "frase": "Give me your ___.",
-      "fraseEs": "Dame tu mano."
+      "fraseEs": "Dame tu mano.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d2/En-us-hand.ogg"
     },
     "hold": {
       "es": "sostener / abrazar",
       "pron": "jóuld",
       "frase": "___ my coffee, please.",
-      "fraseEs": "Sostén mi café, por favor."
+      "fraseEs": "Sostén mi café, por favor.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fe/En-us-hold.ogg"
     },
     "touch": {
       "es": "tocar",
       "pron": "tach",
       "frase": "Don't ___ the hot pan.",
-      "fraseEs": "No toques la olla caliente."
+      "fraseEs": "No toques la olla caliente.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fd/En-us-touch.ogg"
     },
     "happy": {
       "es": "feliz",
       "pron": "jápi",
       "frase": "I am very ___ today.",
-      "fraseEs": "Estoy muy feliz hoy."
+      "fraseEs": "Estoy muy feliz hoy.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/7/72/LL-Q1860_%28eng%29-Wodencafe-happy.wav"
     },
     "sun": {
       "es": "sol",
       "pron": "san",
       "frase": "The ___ is hot today.",
-      "fraseEs": "El sol está fuerte hoy."
+      "fraseEs": "El sol está fuerte hoy.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/4/4b/En-us-Sun.ogg"
     },
     "smile": {
       "es": "sonrisa / sonreír",
       "pron": "esmáil",
       "frase": "You have a nice ___.",
-      "fraseEs": "Tienes una linda sonrisa."
+      "fraseEs": "Tienes una linda sonrisa.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/9f/En-us-smile.ogg"
     },
     "cold": {
       "es": "frío",
       "pron": "kóuld",
       "frase": "The water is ___.",
-      "fraseEs": "El agua está fría."
+      "fraseEs": "El agua está fría.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/b/bf/En-us-cold.ogg"
     },
     "cry": {
       "es": "llorar",
       "pron": "krái",
       "frase": "Babies ___ at night.",
-      "fraseEs": "Los bebés lloran de noche."
+      "fraseEs": "Los bebés lloran de noche.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/0/02/En-us-cry.ogg"
     },
     "stay": {
       "es": "quedarse",
       "pron": "estéi",
       "frase": "Please ___ for dinner.",
-      "fraseEs": "Por favor quédate a cenar."
+      "fraseEs": "Por favor quédate a cenar.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/0/0a/En-us-stay.ogg"
     },
     "eyes": {
       "es": "ojos",
       "pron": "áis",
       "frase": "Close your ___ and rest.",
-      "fraseEs": "Cierra los ojos y descansa."
+      "fraseEs": "Cierra los ojos y descansa.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/55/En-us-eyes.ogg"
     },
     "day": {
       "es": "día",
       "pron": "déi",
       "frase": "Have a nice ___!",
-      "fraseEs": "¡Que tengas un buen día!"
+      "fraseEs": "¡Que tengas un buen día!",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/58/En-us-day.ogg"
     },
     "war": {
       "es": "guerra",
       "pron": "uór",
       "frase": "Nobody wants a ___.",
-      "fraseEs": "Nadie quiere una guerra."
+      "fraseEs": "Nadie quiere una guerra.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/e/ef/En-us-war.ogg"
     },
     "peace": {
       "es": "paz",
       "pron": "pis",
       "frase": "I want ___ and quiet.",
-      "fraseEs": "Quiero paz y tranquilidad."
+      "fraseEs": "Quiero paz y tranquilidad.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/64/LL-Q1860_%28eng%29-Vealhurl-peace.wav"
     },
     "blood": {
       "es": "sangre",
       "pron": "blad",
       "frase": "The doctor checks my ___.",
-      "fraseEs": "El doctor revisa mi sangre."
+      "fraseEs": "El doctor revisa mi sangre.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/c/c9/En-us-blood.ogg"
     },
     "fear": {
       "es": "miedo",
       "pron": "fíar",
       "frase": "I have no ___ of dogs.",
-      "fraseEs": "No tengo miedo a los perros."
+      "fraseEs": "No tengo miedo a los perros.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/d/df/En-us-fear.ogg"
     },
     "young": {
       "es": "joven",
       "pron": "iang",
       "frase": "My son is ___.",
-      "fraseEs": "Mi hijo es joven."
+      "fraseEs": "Mi hijo es joven.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/69/En-us-young.ogg"
     },
     "city": {
       "es": "ciudad",
       "pron": "síti",
       "frase": "Lima is a big ___.",
-      "fraseEs": "Lima es una ciudad grande."
+      "fraseEs": "Lima es una ciudad grande.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/92/En-us-city.ogg"
     },
     "street": {
       "es": "calle",
       "pron": "estrít",
       "frase": "My house is on this ___.",
-      "fraseEs": "Mi casa está en esta calle."
+      "fraseEs": "Mi casa está en esta calle.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-street.ogg"
     },
     "change": {
       "es": "cambiar / cambio",
       "pron": "chéinch",
       "frase": "I want to ___ my phone.",
-      "fraseEs": "Quiero cambiar mi celular."
+      "fraseEs": "Quiero cambiar mi celular.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/3/3f/En-us-change.ogg"
     },
     "people": {
       "es": "gente / personas",
       "pron": "pípol",
       "frase": "Many ___ live in Lima.",
-      "fraseEs": "Mucha gente vive en Lima."
+      "fraseEs": "Mucha gente vive en Lima.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/93/En-us-people.ogg"
     },
     "free": {
       "es": "libre / gratis",
       "pron": "frí",
       "frase": "The coffee is ___ today.",
-      "fraseEs": "El café es gratis hoy."
+      "fraseEs": "El café es gratis hoy.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a0/En-us-free.ogg"
     },
     "man": {
       "es": "hombre",
       "pron": "man",
       "frase": "That ___ is my neighbor.",
-      "fraseEs": "Ese hombre es mi vecino."
+      "fraseEs": "Ese hombre es mi vecino.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/1/19/LL-Q1860_%28eng%29-GonFreeaks-man.wav"
     },
     "right": {
       "es": "correcto / derecha",
       "pron": "ráit",
       "frase": "You are ___.",
-      "fraseEs": "Tienes razón."
+      "fraseEs": "Tienes razón.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6b/En-us-right.ogg"
     },
     "wrong": {
       "es": "equivocado / mal",
       "pron": "rong",
       "frase": "This is the ___ bus.",
-      "fraseEs": "Este es el bus equivocado."
+      "fraseEs": "Este es el bus equivocado.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/b/b9/En-us-wrong.ogg"
     },
     "old": {
       "es": "viejo / antiguo",
       "pron": "óuld",
       "frase": "My car is very ___.",
-      "fraseEs": "Mi carro es muy viejo."
+      "fraseEs": "Mi carro es muy viejo.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/b/be/En-us-old.ogg"
     },
     "run": {
       "es": "correr",
       "pron": "ran",
       "frase": "I ___ in the park.",
-      "fraseEs": "Corro en el parque."
+      "fraseEs": "Corro en el parque.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-run.ogg"
     },
     "heaven": {
       "es": "cielo (el paraíso)",
       "pron": "jéven",
       "frase": "My mother is in ___.",
-      "fraseEs": "Mi madre está en el cielo."
+      "fraseEs": "Mi madre está en el cielo.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/8/8c/En-us-heaven.ogg"
     },
     "door": {
       "es": "puerta",
       "pron": "dor",
       "frase": "Close the ___, please.",
-      "fraseEs": "Cierra la puerta, por favor."
+      "fraseEs": "Cierra la puerta, por favor.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/8/82/En-us-door.ogg"
     },
     "dark": {
       "es": "oscuro",
       "pron": "dark",
       "frase": "It is ___ outside.",
-      "fraseEs": "Está oscuro afuera."
+      "fraseEs": "Está oscuro afuera.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/2/24/En-us-dark.ogg"
     },
     "black": {
       "es": "negro",
       "pron": "blak",
       "frase": "I drink ___ coffee.",
-      "fraseEs": "Tomo café negro."
+      "fraseEs": "Tomo café negro.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f6/LL-Q1860_%28eng%29-Grendelkhan-black.wav"
     },
     "road": {
       "es": "camino / carretera",
       "pron": "róud",
       "frase": "The ___ to Cusco is long.",
-      "fraseEs": "El camino a Cusco es largo."
+      "fraseEs": "El camino a Cusco es largo.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-road.ogg"
     },
     "long": {
       "es": "largo",
       "pron": "long",
       "frase": "It is a ___ trip.",
-      "fraseEs": "Es un viaje largo."
+      "fraseEs": "Es un viaje largo.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f8/En-us-long.ogg"
     },
     "never": {
       "es": "nunca",
       "pron": "néver",
       "frase": "I ___ smoke.",
-      "fraseEs": "Yo nunca fumo."
+      "fraseEs": "Yo nunca fumo.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-never.ogg"
     },
     "always": {
       "es": "siempre",
       "pron": "ólueis",
       "frase": "I ___ drink coffee in the morning.",
-      "fraseEs": "Siempre tomo café en la mañana."
+      "fraseEs": "Siempre tomo café en la mañana.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-always.ogg"
     },
     "yesterday": {
       "es": "ayer",
       "pron": "iésterdei",
       "frase": "___ I watched football.",
-      "fraseEs": "Ayer vi fútbol."
+      "fraseEs": "Ayer vi fútbol.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/4/43/En-us-yesterday.ogg"
     },
     "morning": {
       "es": "mañana (temprano)",
       "pron": "mórning",
       "frase": "Good ___!",
-      "fraseEs": "¡Buenos días!"
+      "fraseEs": "¡Buenos días!",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/9b/En-us-morning.ogg"
     },
     "tomorrow": {
       "es": "mañana (el día siguiente)",
       "pron": "tumárou",
       "frase": "See you ___.",
-      "fraseEs": "Nos vemos mañana."
+      "fraseEs": "Nos vemos mañana.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/c/ca/En-us-tomorrow.ogg"
     },
     "forever": {
       "es": "para siempre",
       "pron": "foréver",
       "frase": "Friends ___.",
-      "fraseEs": "Amigos para siempre."
+      "fraseEs": "Amigos para siempre.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-forever.ogg"
     },
     "light": {
       "es": "luz",
       "pron": "láit",
       "frase": "Turn on the ___, please.",
-      "fraseEs": "Prende la luz, por favor."
+      "fraseEs": "Prende la luz, por favor.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/c/cf/En-us-light.ogg"
     },
     "fly": {
       "es": "volar",
       "pron": "flái",
       "frase": "I want to ___ to Cusco.",
-      "fraseEs": "Quiero volar a Cusco."
+      "fraseEs": "Quiero volar a Cusco.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-fly.ogg"
     },
     "call": {
       "es": "llamar",
       "pron": "kol",
       "frase": "___ me later, please.",
-      "fraseEs": "Llámame más tarde, por favor."
+      "fraseEs": "Llámame más tarde, por favor.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a1/En-us-call.ogg"
     }
   },
   "canciones": [
@@ -480,6 +540,7 @@
       "artista": "Guns N' Roses",
       "anio": 1987,
       "youtube": "1w7OgIMMRc4",
+      "lrclibId": 7179055,
       "marcas": [
         {
           "palabra": "sweet",
@@ -504,6 +565,7 @@
       "artista": "The Beatles",
       "anio": 1964,
       "youtube": "zx2TFk0vh1I",
+      "lrclibId": 32065485,
       "marcas": [
         {
           "palabra": "night",
@@ -533,6 +595,7 @@
       "artista": "Michael Jackson",
       "anio": 1987,
       "youtube": "Z9NYDgbKsBE",
+      "lrclibId": 7948490,
       "marcas": [
         {
           "palabra": "world",
@@ -577,6 +640,7 @@
       "artista": "Michael Jackson",
       "anio": 1982,
       "youtube": "Kr4EQDVETuA",
+      "lrclibId": 7249449,
       "marcas": [
         {
           "palabra": "love",
@@ -611,6 +675,7 @@
       "artista": "Michael Jackson",
       "anio": 1991,
       "youtube": "YP3W-E0OamU",
+      "lrclibId": 7923597,
       "marcas": [
         {
           "palabra": "baby",
@@ -640,6 +705,7 @@
       "artista": "The Beatles",
       "anio": 1965,
       "youtube": "N4KvafPbauw",
+      "lrclibId": 40764602,
       "marcas": [
         {
           "palabra": "help",
@@ -669,6 +735,7 @@
       "artista": "The Beatles",
       "anio": 1963,
       "youtube": "v1HDt1tknTc",
+      "lrclibId": 7603099,
       "marcas": [
         {
           "palabra": "hand",
@@ -703,6 +770,7 @@
       "artista": "The Beatles",
       "anio": 1969,
       "youtube": "xUNqsfFUwhY",
+      "lrclibId": 7277963,
       "marcas": [
         {
           "palabra": "sun",
@@ -732,6 +800,7 @@
       "artista": "Guns N' Roses",
       "anio": 1991,
       "youtube": "WjFG03kS7nQ",
+      "lrclibId": 7078970,
       "marcas": [
         {
           "palabra": "eyes",
@@ -766,6 +835,7 @@
       "artista": "Michael Jackson",
       "anio": 1995,
       "youtube": "FZMPtvJe0fg",
+      "lrclibId": 7950748,
       "marcas": [
         {
           "palabra": "day",
@@ -810,6 +880,7 @@
       "artista": "Guns N' Roses",
       "anio": 1991,
       "youtube": "-ucDiz3GYrg",
+      "lrclibId": 8166454,
       "marcas": [
         {
           "palabra": "young",
@@ -849,6 +920,7 @@
       "artista": "Guns N' Roses",
       "anio": 1987,
       "youtube": "2Ou85hM1xm8",
+      "lrclibId": 2941938,
       "marcas": [
         {
           "palabra": "city",
@@ -868,6 +940,7 @@
       "artista": "The Beatles",
       "anio": 1968,
       "youtube": "AFckPkukF7g",
+      "lrclibId": 8122836,
       "marcas": [
         {
           "palabra": "change",
@@ -892,6 +965,7 @@
       "artista": "Michael Jackson",
       "anio": 1982,
       "youtube": "oRdxUFDoQe0",
+      "lrclibId": 7385506,
       "marcas": [
         {
           "palabra": "run",
@@ -926,6 +1000,7 @@
       "artista": "The Beatles",
       "anio": 1969,
       "youtube": "oolpPmuK2I8",
+      "lrclibId": 7798963,
       "marcas": [
         {
           "palabra": "old",
@@ -950,6 +1025,7 @@
       "artista": "Guns N' Roses",
       "anio": 1991,
       "youtube": "k04tX2fvh0o",
+      "lrclibId": 7233272,
       "marcas": [
         {
           "palabra": "dark",
@@ -984,6 +1060,7 @@
       "artista": "The Beatles",
       "anio": 1970,
       "youtube": "fR4HjTH_fTM",
+      "lrclibId": 7905400,
       "marcas": [
         {
           "palabra": "road",
@@ -1018,6 +1095,7 @@
       "artista": "The Beatles",
       "anio": 1965,
       "youtube": "NrgmdOz227I",
+      "lrclibId": 7227347,
       "marcas": [
         {
           "palabra": "yesterday",
@@ -1037,6 +1115,7 @@
       "artista": "The Beatles",
       "anio": 1968,
       "youtube": "Man4Xw8Xypo",
+      "lrclibId": 8034540,
       "marcas": [
         {
           "palabra": "fly",
@@ -1066,6 +1145,7 @@
       "artista": "Michael Jackson",
       "anio": 1987,
       "youtube": "GAmVuYEeSSg",
+      "lrclibId": 7084062,
       "marcas": [
         {
           "palabra": "call",

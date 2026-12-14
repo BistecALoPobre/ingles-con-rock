@@ -1,19 +1,14 @@
 // Service worker: la app abre sin internet (las canciones sí necesitan internet).
 // Cambia VERSION cada vez que subas cambios a GitHub.
-const VERSION = 'icr-v2';
+const VERSION = 'icr-v3';
 const ARCHIVOS = [
   './', 'index.html', 'styles.css', 'manifest.json', 'data/canciones.json',
-  'js/srs.js', 'js/store.js', 'js/app.js', 'js/player.js', 'js/repaso.js', 'js/editor.js',
+  'js/srs.js', 'js/store.js', 'js/app.js', 'js/letras.js', 'js/player.js', 'js/repaso.js', 'js/editor.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(async c => {
-    await c.addAll(ARCHIVOS);
-    // Audios de las palabras (si alguno falta, no importa: se usa la voz del celular).
-    const datos = await (await c.match('data/canciones.json')).json();
-    await Promise.allSettled(Object.keys(datos.palabras).map(w => c.add('audio/' + encodeURIComponent(w) + '.mp3')));
-  }).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {

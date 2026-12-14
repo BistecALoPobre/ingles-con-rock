@@ -4,7 +4,7 @@
   const LIMITE_MS = 5 * 60 * 1000;
 
   App.PANTALLAS.repaso = function () {
-    const preguntas = SRS.armarRepaso(App.prog, App.datos);
+    const preguntas = SRS.armarRepaso(App.prog, App.datosRepaso());
     if (!preguntas.length) {
       return App.pintar(`<section class="tarjeta centro grande-txt"><p class="emoji">🏆</p><h1>¡Ya aprendiste todas!</h1>
         <p>Por ahora no hay nada que repasar. Escucha una canción y sigue disfrutando.</p></section>
@@ -23,15 +23,16 @@
       const aprendidasHoy = [];
       const rnd = Math.random;
       const sem = App.semanaActual();
-      const todasEn = Object.keys(App.datos.palabras);
+      const todasEn = Object.keys(App.dic);
       // Distractores: primero de la misma semana (más parecidos), si no alcanza, de todas.
       const poolEn = w => { const s = sem.palabras.filter(x => x !== w); return s.length >= 2 ? s : todasEn; };
-      const sig = w => App.datos.palabras[w].es;
+      const sig = w => App.dic[w].es;
 
       const pintarPregunta = () => {
         if (i >= cola.length || (cfg.limiteMs && Date.now() - inicio > cfg.limiteMs)) return fin();
         const q = cola[i];
-        const p = App.datos.palabras[q.palabra];
+        const p = App.dic[q.palabra];
+        if (q.tipo === 'frase' && !(p.frase && p.frase.includes('___'))) q.tipo = 'significado'; // palabras elegidas no tienen frase
         const encabezado = `<p class="progreso">${cfg.titulo} · ${Math.min(i + 1, cola.length)} de ${cola.length}</p>
           ${q.sorpresa ? '<p class="sorpresa">🎁 ¡Pregunta sorpresa!</p>' : ''}`;
         let cuerpo = '', opts = null, correcta = null;
@@ -39,7 +40,7 @@
         if (q.tipo === 'repetir') {
           cuerpo = `<h1 class="pregunta">Escucha y repite en voz alta</h1>
             <section class="tarjeta centro"><p class="carta-w" lang="en">${esc(q.palabra)}</p>
-            <p class="carta-es">${esc(p.es)}</p><p class="carta-pron">Se dice: «${esc(p.pron)}»</p></section>
+            <p class="carta-es">${esc(p.es)}</p>${p.pron ? `<p class="carta-pron">Se dice: «${esc(p.pron)}»</p>` : ''}</section>
             <button class="btn btn-grande btn-sec" data-decir="${esc(q.palabra)}">🔊 Escuchar otra vez</button>
             <button class="btn btn-grande btn-prim" id="listo">✔ Ya lo dije</button>`;
         } else if (q.tipo === 'significado') {
@@ -83,7 +84,7 @@
         total++; if (ok) buenas++;
         const r = SRS.registrarRespuesta(App.prog, q.palabra, ok, !!q.sorpresa);
         App.guardar();
-        const p = App.datos.palabras[q.palabra];
+        const p = App.dic[q.palabra];
         let msg;
         if (ok) {
           App.decir(q.palabra, false);

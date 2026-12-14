@@ -5,6 +5,7 @@
   let desbloqueado = false;
 
   const guardarDatos = () => {
+    App.armarDic();
     const err = Store.validar(App.datos);
     Store.guardarDatos(App.datos);
     return err;
@@ -209,7 +210,7 @@
       const msg = document.getElementById('p-msg');
       if (!w || !es) return msg.textContent = 'Falta la palabra o el significado.';
       if (frase && !frase.includes('___')) return msg.textContent = 'La frase debe tener ___ donde va la palabra.';
-      App.datos.palabras[w] = { es, pron, frase: frase || '___', fraseEs };
+      App.datos.palabras[w] = Object.assign(App.datos.palabras[w] || {}, { es, pron, frase: frase || '___', fraseEs });
       if (!s.palabras.includes(w)) s.palabras.push(w);
       guardarDatos(); App.ir('edSemanas', s.numero);
     };
@@ -280,13 +281,13 @@
       let d; try { d = JSON.parse(await f.text()); } catch (err) { msg.textContent = 'El archivo no es un JSON válido.'; return; }
       const err = Store.validar(d);
       if (err) { msg.textContent = 'No se importó: ' + err; return; }
-      App.datos = d; Store.guardarDatos(d);
+      App.datos = d; Store.guardarDatos(d); App.armarDic();
       msg.textContent = '✔ Importado: ' + d.semanas.length + ' semanas, ' + d.canciones.length + ' canciones.';
     };
     document.getElementById('x-reset').onclick = async () => {
       if (!confirm('¿Borrar tus cambios y volver a los datos originales?')) return;
       Store.borrarDatosLocales();
-      App.datos = await Store.cargarDatos();
+      App.datos = await Store.cargarDatos(); App.armarDic();
       msg.textContent = '✔ Datos originales cargados.';
     };
   };

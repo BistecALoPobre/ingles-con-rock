@@ -29,10 +29,16 @@
     speechSynthesis.speak(u);
   }
   let sonando = null;
+  // Grabación humana de Wikimedia Commons; si no existe, voz del celular.
   function decir(texto, lento) {
+    const w = String(texto).toLowerCase();
+    const info = App.dic && App.dic[w];
+    decirUrl((info && info.audio) || 'https://commons.wikimedia.org/wiki/Special:FilePath/En-us-' + encodeURIComponent(w) + '.ogg', texto, lento);
+  }
+  function decirUrl(url, texto, lento) {
     if ('speechSynthesis' in g) speechSynthesis.cancel();
     if (sonando) { sonando.pause(); sonando = null; }
-    const a = new Audio('audio/' + encodeURIComponent(String(texto).toLowerCase()) + '.mp3');
+    const a = new Audio(url);
     let respaldo = false;
     const usarTTS = () => { if (!respaldo) { respaldo = true; hablarTTS(texto, lento); } };
     a.preservesPitch = true;
@@ -43,8 +49,27 @@
   }
 
   const App = g.App = {
-    datos: null, prog: null, esc, artista, felicitar, decir,
+    datos: null, prog: null, esc, artista, felicitar, decir, decirUrl,
     guardar() { Store.guardarProgreso(App.prog); },
+    // Diccionario = palabras del JSON + palabras que tu papá agregó tocando los subtítulos.
+    dic: {},
+    armarDic() {
+      const extras = App.prog.extras || {};
+      App.dic = {};
+      for (const [w, x] of Object.entries(extras)) App.dic[w] = { es: x.es || '', pron: '', frase: null, fraseEs: '', audio: x.audio || null };
+      Object.assign(App.dic, App.datos.palabras);
+    },
+    agregarExtra(w, es, audio) {
+      App.prog.extras = App.prog.extras || {};
+      if (App.datos.palabras[w] || App.prog.extras[w]) return false;
+      App.prog.extras[w] = { es, audio: audio || null, fecha: SRS.hoy() };
+      App.guardar(); App.armarDic(); return true;
+    },
+    quitarExtra(w) { delete App.prog.extras[w]; App.guardar(); App.armarDic(); },
+    // Para el repaso: la lista personal cuenta como "semana 0" (siempre activa).
+    datosRepaso() { return { semanas: [{ numero: 0, palabras: Object.keys(App.prog.extras || {}), canciones: [] }, ...App.datos.semanas], palabras: App.dic }; },
+    // Palabras que hacen pausar la canción: todas las no aprendidas hasta esta semana + la lista personal.
+    palabrasPausa() { return new Set(SRS.palabrasHasta(App.datosRepaso(), App.prog.semana).filter(w => App.dic[w] && !SRS.ficha(App.prog, w).aprendida)); },
     semanaActual() { return App.datos.semanas.find(s => s.numero === App.prog.semana) || App.datos.semanas[0]; },
     cancion: id => App.datos.canciones.find(c => c.id === id),
     pintar(html) { const el = $app(); el.innerHTML = html; el.scrollTop = 0; g.scrollTo(0, 0); const h = el.querySelector('h1,h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } },
@@ -65,7 +90,7 @@
         const f = SRS.ficha(App.prog, w);
         const meta = SRS.ACIERTOS_PARA_APRENDER;
         const estrellas = f.aprendida ? '✅' : '★'.repeat(Math.min(f.aciertos, meta)) + '☆'.repeat(Math.max(0, meta - f.aciertos));
-        return `<button class="chip ${f.aprendida ? 'chip-ok' : ''}" data-decir="${esc(w)}" aria-label="${esc(w)}: ${esc(App.datos.palabras[w].es)}">
+        return `<button class="chip ${f.aprendida ? 'chip-ok' : ''}" data-decir="${esc(w)}" aria-label="${esc(w)}: ${esc(App.dic[w].es)}">
           <span class="chip-w" lang="en">${esc(w)}</span><span class="chip-s" aria-hidden="true">${estrellas}</span></button>`;
       }).join('');
       App.pintar(`
@@ -121,17 +146,23 @@
     },
 
     misPalabras() {
-      const todas = SRS.palabrasHasta(App.datos, App.prog.semana).filter((w, i, a) => a.indexOf(w) === i && App.datos.palabras[w]);
+      const todas = SRS.palabrasHasta(App.datosRepaso(), App.prog.semana).filter((w, i, a) => a.indexOf(w) === i && App.dic[w]);
       const aprendidas = todas.filter(w => SRS.ficha(App.prog, w).aprendida);
-      const fila = w => `<li class="fila-pal">
+      const extras = Object.keys(App.prog.extras || {}).filter(w => !SRS.ficha(App.prog, w).aprendida);
+      const fila = (w, quitar) => `<li class="fila-pal">
           <button class="btn-audio" data-decir="${esc(w)}" aria-label="Escuchar ${esc(w)}">🔊</button>
-          <div><span class="pal" lang="en">${esc(w)}</span><span class="sig">${esc(App.datos.palabras[w].es)}</span><span class="pron">Se dice: «${esc(App.datos.palabras[w].pron)}»</span></div></li>`;
+          <div><span class="pal" lang="en">${esc(w)}</span><span class="sig">${esc(App.dic[w].es)}</span>${App.dic[w].pron ? `<span class="pron">Se dice: «${esc(App.dic[w].pron)}»</span>` : ''}</div>
+          ${quitar ? `<button class="btn-mini btn-borrar" data-quitar-extra="${esc(w)}" aria-label="Quitar ${esc(w)}">🗑</button>` : ''}</li>`;
       App.pintar(`
         <h1 class="titulo-pant">⭐ Mis palabras</h1>
         <p class="tarjeta centro">Ya aprendiste <b>${aprendidas.length}</b> ${aprendidas.length === 1 ? 'palabra' : 'palabras'}.${aprendidas.length ? ' ¡Felicitaciones!' : ''}</p>
-        ${aprendidas.length ? `<ul class="lista-pal">${aprendidas.map(fila).join('')}</ul>`
+        ${aprendidas.length ? `<ul class="lista-pal">${aprendidas.map(w => fila(w)).join('')}</ul>`
           : `<p class="tarjeta">Todavía no hay palabras aprendidas. Una palabra se aprende cuando la aciertas 5 veces en el repaso. ¡Tú puedes!</p>`}
+        <h2>📌 Palabras que elegí</h2>
+        ${extras.length ? `<ul class="lista-pal">${extras.map(w => fila(w, true)).join('')}</ul>`
+          : `<p class="tarjeta">Cuando suene una canción, toca cualquier palabra del subtítulo para agregarla aquí.</p>`}
         <button class="btn btn-grande btn-ter" data-ir="inicio">⬅ Volver</button>`);
+      document.querySelectorAll('[data-quitar-extra]').forEach(b => b.onclick = () => { App.quitarExtra(b.dataset.quitarExtra); App.ir('misPalabras'); });
     },
   };
 
@@ -148,6 +179,7 @@
     catch (e) { App.pintar(`<p class="tarjeta">No se pudo cargar la app. Revisa tu internet y vuelve a abrirla.</p>`); return; }
     App.prog = Store.cargarProgreso();
     if (!App.datos.semanas.find(s => s.numero === App.prog.semana)) App.prog.semana = App.datos.semanas[0].numero;
+    App.armarDic();
     const cambio = SRS.revisarSemana(App.prog, Math.max(...App.datos.semanas.map(s => s.numero)));
     App.guardar();
     App.ir(cambio ? 'nuevaSemana' : 'inicio');
