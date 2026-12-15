@@ -1,0 +1,246 @@
+{
+  "nota": "Datos del día: escritos a mano. nivel 1 = muy fácil ... 8 = difícil. Cada línea: [inglés, español]. Puedes agregar más con el mismo formato.",
+  "datos": [
+    { "id": "futbol-basico", "nivel": 1, "tema": "futbol", "titulo": "El fútbol, lo básico", "lineas": [
+      ["Football is a very popular sport.", "El fútbol es un deporte muy popular."],
+      ["Two teams play on a big field.", "Dos equipos juegan en una cancha grande."],
+      ["Each team has eleven players.", "Cada equipo tiene once jugadores."],
+      ["A match is ninety minutes.", "Un partido dura noventa minutos."] ] },
+    { "id": "blanquirroja", "nivel": 1, "tema": "futbol", "titulo": "Los colores del Perú", "lineas": [
+      ["The Peru team plays in white and red.", "La selección peruana juega de blanco y rojo."],
+      ["The shirt has a red stripe.", "La camiseta tiene una franja roja."],
+      ["Many people call it \"la blanquirroja\".", "Mucha gente la llama \"la blanquirroja\"."],
+      ["Peru fans love their team.", "Los hinchas peruanos aman a su equipo."] ] },
+    { "id": "primer-celular", "nivel": 1, "tema": "tecnologia", "titulo": "El primer celular", "lineas": [
+      ["The first cell phone call was in 1973.", "La primera llamada con celular fue en 1973."],
+      ["The phone was very big.", "El teléfono era muy grande."],
+      ["It was heavy, like a brick.", "Era pesado, como un ladrillo."],
+      ["Today, phones are small and light.", "Hoy, los teléfonos son pequeños y livianos."] ] },
+    { "id": "pele", "nivel": 1, "tema": "futbol", "titulo": "Pelé", "lineas": [
+      ["Pelé was a football player from Brazil.", "Pelé fue un futbolista de Brasil."],
+      ["He won three World Cups.", "Ganó tres Mundiales."],
+      ["No other player has three.", "Ningún otro jugador tiene tres."],
+      ["Many people say he is the best.", "Mucha gente dice que es el mejor."] ] },
+    { "id": "telefono-luna", "nivel": 1, "tema": "tecnologia", "titulo": "Tu celular es poderoso", "lineas": [
+      ["In 1969, people went to the Moon.", "En 1969, unas personas fueron a la Luna."],
+      ["The computer on the ship was very simple.", "La computadora de la nave era muy simple."],
+      ["Your phone is much more powerful.", "Tu celular es mucho más poderoso."],
+      ["It is a small computer in your hand.", "Es una pequeña computadora en tu mano."] ] },
+
+    { "id": "primer-mundial", "nivel": 2, "tema": "futbol", "titulo": "El primer Mundial", "lineas": [
+      ["The first World Cup was in 1930.", "El primer Mundial fue en 1930."],
+      ["It was in Uruguay.", "Fue en Uruguay."],
+      ["Only thirteen teams played.", "Solo jugaron trece equipos."],
+      ["Peru was one of them!", "¡Perú fue uno de ellos!"],
+      ["Uruguay won the cup.", "Uruguay ganó la copa."] ] },
+    { "id": "television-1926", "nivel": 2, "tema": "historia", "titulo": "Hace 100 años: la televisión", "lineas": [
+      ["In January 1926, a man showed the first television.", "En enero de 1926, un hombre mostró la primera televisión."],
+      ["His name was John Logie Baird.", "Se llamaba John Logie Baird."],
+      ["He was from Scotland.", "Era de Escocia."],
+      ["The picture was small and not very clear.", "La imagen era pequeña y no muy clara."],
+      ["That was one hundred years ago.", "Eso fue hace cien años."] ] },
+    { "id": "perro-pickles", "nivel": 2, "tema": "futbol", "titulo": "Un perro héroe", "lineas": [
+      ["In 1966, someone stole the World Cup trophy.", "En 1966, alguien robó el trofeo del Mundial."],
+      ["It happened in England.", "Pasó en Inglaterra."],
+      ["A week later, a dog found it in a garden.", "Una semana después, un perro lo encontró en un jardín."],
+      ["The dog's name was Pickles.", "El perro se llamaba Pickles."],
+      ["Pickles became famous!", "¡Pickles se hizo famoso!"] ] },
+    { "id": "primer-sms", "nivel": 2, "tema": "tecnologia", "titulo": "El primer mensaje de texto", "lineas": [
+      ["The first text message was sent in 1992.", "El primer mensaje de texto se envió en 1992."],
+      ["It said: \"Merry Christmas\".", "Decía: \"Feliz Navidad\"."],
+      ["It was sent from a computer to a phone.", "Se envió desde una computadora a un teléfono."],
+      ["Now we send millions of messages every day.", "Ahora enviamos millones de mensajes cada día."] ] },
+    { "id": "tarjetas", "nivel": 2, "tema": "futbol", "titulo": "Las tarjetas de colores", "lineas": [
+      ["Yellow and red cards are very important.", "Las tarjetas amarilla y roja son muy importantes."],
+      ["They started at the 1970 World Cup.", "Empezaron en el Mundial de 1970."],
+      ["A referee got the idea in his car.", "A un árbitro se le ocurrió la idea en su carro."],
+      ["He looked at a traffic light!", "¡Miró un semáforo!"],
+      ["Yellow means \"careful\". Red means \"stop\".", "Amarillo significa \"cuidado\". Rojo significa \"alto\"."] ] },
+
+    { "id": "cubillas", "nivel": 3, "tema": "futbol", "titulo": "Cubillas, el Nene", "lineas": [
+      ["Teófilo Cubillas is a legend of Peruvian football.", "Teófilo Cubillas es una leyenda del fútbol peruano."],
+      ["People call him \"El Nene\".", "La gente lo llama \"El Nene\"."],
+      ["He scored ten goals in World Cups.", "Hizo diez goles en Mundiales."],
+      ["He scored five in 1970 and five in 1978.", "Hizo cinco en 1970 y cinco en 1978."],
+      ["Very few players in the world have scored more.", "Muy pocos jugadores en el mundo han hecho más."] ] },
+    { "id": "primer-email", "nivel": 3, "tema": "tecnologia", "titulo": "El primer correo electrónico", "lineas": [
+      ["In 1971, Ray Tomlinson sent the first email.", "En 1971, Ray Tomlinson envió el primer correo electrónico."],
+      ["He chose the @ symbol for the address.", "Él eligió el símbolo @ para la dirección."],
+      ["He said the message was not important.", "Él dijo que el mensaje no era importante."],
+      ["It was probably just letters, like \"QWERTYUIOP\".", "Probablemente eran solo letras, como \"QWERTYUIOP\"."],
+      ["Today, people send billions of emails every day.", "Hoy, la gente envía miles de millones de correos cada día."] ] },
+    { "id": "dos-pelotas", "nivel": 3, "tema": "futbol", "titulo": "Dos pelotas en una final", "lineas": [
+      ["The first World Cup final was Uruguay against Argentina.", "La primera final de un Mundial fue Uruguay contra Argentina."],
+      ["The teams could not agree on the ball.", "Los equipos no se pusieron de acuerdo con la pelota."],
+      ["So they used Argentina's ball in the first half.", "Así que usaron la pelota de Argentina en el primer tiempo."],
+      ["And they used Uruguay's ball in the second half.", "Y usaron la pelota de Uruguay en el segundo tiempo."],
+      ["Argentina was winning at half time, but Uruguay won 4–2.", "Argentina ganaba en el entretiempo, pero Uruguay ganó 4–2."] ] },
+    { "id": "bicho-1947", "nivel": 3, "tema": "tecnologia", "titulo": "Un bicho de verdad", "lineas": [
+      ["In 1947, a computer at Harvard stopped working.", "En 1947, una computadora en Harvard dejó de funcionar."],
+      ["The engineers looked inside it.", "Los ingenieros miraron adentro."],
+      ["They found a real moth!", "¡Encontraron una polilla de verdad!"],
+      ["They taped it in their notebook.", "La pegaron con cinta en su cuaderno."],
+      ["Computer errors were already called \"bugs\", but this was a real one!", "A los errores ya les decían \"bichos\" (bugs), ¡pero este era uno de verdad!"] ] },
+    { "id": "clasico", "nivel": 3, "tema": "futbol", "titulo": "El Clásico peruano", "lineas": [
+      ["Alianza Lima and Universitario are the biggest teams in Peru.", "Alianza Lima y Universitario son los equipos más grandes del Perú."],
+      ["When they play, it is called \"el Clásico\".", "Cuando juegan, se le llama \"el Clásico\"."],
+      ["The first Clásico was in 1928.", "El primer Clásico fue en 1928."],
+      ["Since then, they have played hundreds of times.", "Desde entonces, han jugado cientos de veces."],
+      ["On Clásico day, half of Lima stops to watch.", "El día del Clásico, media Lima se para para verlo."] ] },
+
+    { "id": "mano-de-dios", "nivel": 4, "tema": "futbol", "titulo": "La Mano de Dios", "lineas": [
+      ["In 1986, Argentina played against England in Mexico.", "En 1986, Argentina jugó contra Inglaterra en México."],
+      ["Diego Maradona scored a goal with his hand.", "Diego Maradona hizo un gol con la mano."],
+      ["The referee did not see it, so the goal counted.", "El árbitro no lo vio, así que el gol valió."],
+      ["After the match, Maradona called it \"the Hand of God\".", "Después del partido, Maradona lo llamó \"la Mano de Dios\"."],
+      ["Four minutes later, he scored one of the best goals in history.", "Cuatro minutos después, hizo uno de los mejores goles de la historia."] ] },
+    { "id": "cafetera", "nivel": 4, "tema": "tecnologia", "titulo": "Una cafetera famosa", "lineas": [
+      ["In 1991, some scientists in Cambridge had a problem.", "En 1991, unos científicos en Cambridge tenían un problema."],
+      ["The coffee pot was far from their office.", "La cafetera estaba lejos de su oficina."],
+      ["They often walked there and found it empty!", "¡Muchas veces caminaban hasta allá y la encontraban vacía!"],
+      ["So they put a camera in front of it.", "Así que pusieron una cámara frente a ella."],
+      ["It became one of the first webcams in the world.", "Se convirtió en una de las primeras cámaras web del mundo."] ] },
+    { "id": "gol-rapido", "nivel": 4, "tema": "futbol", "titulo": "El gol más rápido de los Mundiales", "lineas": [
+      ["The fastest goal in World Cup history was in 2002.", "El gol más rápido de la historia de los Mundiales fue en 2002."],
+      ["Hakan Şükür from Turkey scored after only eleven seconds.", "Hakan Şükür, de Turquía, anotó a los once segundos."],
+      ["His team was playing South Korea for third place.", "Su equipo jugaba contra Corea del Sur por el tercer puesto."],
+      ["Turkey won that match 3–2.", "Turquía ganó ese partido 3–2."],
+      ["Some fans were still looking for their seats!", "¡Algunos hinchas todavía estaban buscando su asiento!"] ] },
+    { "id": "cine-sonoro", "nivel": 4, "tema": "historia", "titulo": "Hace casi 100 años: el cine habla", "lineas": [
+      ["Before 1927, movies had no voices.", "Antes de 1927, las películas no tenían voces."],
+      ["People read the words on the screen.", "La gente leía las palabras en la pantalla."],
+      ["In 1927, \"The Jazz Singer\" was the first long movie with talking and singing.", "En 1927, \"El cantante de jazz\" fue la primera película larga con diálogos y canciones."],
+      ["The public was amazed.", "El público quedó asombrado."],
+      ["Soon, almost all movies had sound.", "Pronto, casi todas las películas tuvieron sonido."] ] },
+    { "id": "peru-2018", "nivel": 4, "tema": "futbol", "titulo": "Perú vuelve al Mundial", "lineas": [
+      ["In 2018, Peru played in a World Cup again.", "En 2018, Perú volvió a jugar un Mundial."],
+      ["The country waited thirty-six years for that moment.", "El país esperó treinta y seis años ese momento."],
+      ["Thousands of Peruvian fans traveled to Russia.", "Miles de hinchas peruanos viajaron a Rusia."],
+      ["Peru beat Australia 2–0.", "Perú le ganó a Australia 2–0."],
+      ["André Carrillo and Paolo Guerrero scored the goals.", "André Carrillo y Paolo Guerrero hicieron los goles."] ] },
+
+    { "id": "bluetooth", "nivel": 5, "tema": "tecnologia", "titulo": "¿Por qué se llama Bluetooth?", "lineas": [
+      ["Bluetooth connects your phone to headphones without cables.", "El Bluetooth conecta tu celular con audífonos sin cables."],
+      ["But why is it called \"Bluetooth\", which means \"blue tooth\"?", "Pero, ¿por qué se llama \"Bluetooth\", que significa \"diente azul\"?"],
+      ["The name comes from a Viking king who lived more than a thousand years ago.", "El nombre viene de un rey vikingo que vivió hace más de mil años."],
+      ["He was called Harald \"Bluetooth\", and he united different groups in Denmark and Norway.", "Se llamaba Harald \"Diente Azul\", y unió a distintos pueblos de Dinamarca y Noruega."],
+      ["In the same way, the technology unites different devices.", "De la misma forma, la tecnología une distintos aparatos."] ] },
+    { "id": "pulpo-paul", "nivel": 5, "tema": "futbol", "titulo": "El pulpo adivino", "lineas": [
+      ["During the 2010 World Cup, an octopus became a celebrity.", "Durante el Mundial de 2010, un pulpo se volvió famoso."],
+      ["His name was Paul, and he lived in an aquarium in Germany.", "Se llamaba Paul, y vivía en un acuario en Alemania."],
+      ["Before each match, he chose a box with a team's flag.", "Antes de cada partido, elegía una caja con la bandera de un equipo."],
+      ["He guessed all eight results correctly, including the final.", "Adivinó los ocho resultados, incluida la final."],
+      ["Some fans of other teams were not very happy with him!", "¡Algunos hinchas de otros equipos no estaban muy contentos con él!"] ] },
+    { "id": "maracanazo", "nivel": 5, "tema": "historia", "titulo": "El Maracanazo (1950)", "lineas": [
+      ["In 1950, Brazil organized the World Cup and built the Maracanã stadium.", "En 1950, Brasil organizó el Mundial y construyó el estadio Maracaná."],
+      ["In the last match, Brazil only needed a draw to be champion.", "En el último partido, a Brasil le bastaba un empate para ser campeón."],
+      ["Almost two hundred thousand people were in the stadium.", "Casi doscientas mil personas estaban en el estadio."],
+      ["But Uruguay won 2–1, and the stadium became completely silent.", "Pero Uruguay ganó 2–1, y el estadio quedó en completo silencio."],
+      ["In Brazil, people still remember that day as a tragedy.", "En Brasil, la gente todavía recuerda ese día como una tragedia."] ] },
+    { "id": "raton-madera", "nivel": 5, "tema": "tecnologia", "titulo": "El mouse de madera", "lineas": [
+      ["The first computer mouse was made of wood.", "El primer mouse de computadora era de madera."],
+      ["It was invented by Douglas Engelbart in the 1960s.", "Lo inventó Douglas Engelbart en los años sesenta."],
+      ["It had two metal wheels instead of a ball.", "Tenía dos ruedas de metal en vez de una bolita."],
+      ["People called it a \"mouse\" because the cable looked like a tail.", "Le dijeron \"ratón\" porque el cable parecía una cola."],
+      ["Today, most mice don't even have a cable.", "Hoy, la mayoría de mouses ni siquiera tienen cable."] ] },
+    { "id": "149-0", "nivel": 5, "tema": "futbol", "titulo": "149 a 0", "lineas": [
+      ["The biggest score in football history happened in Madagascar in 2002.", "El resultado más abultado de la historia del fútbol pasó en Madagascar en 2002."],
+      ["The final result was 149–0!", "¡El resultado final fue 149–0!"],
+      ["However, every goal was an own goal.", "Sin embargo, todos fueron autogoles."],
+      ["One team was angry with the referee, so they scored against themselves again and again.", "Un equipo estaba molesto con el árbitro, así que se metió goles a sí mismo una y otra vez."],
+      ["It is a record that nobody wants to break.", "Es un récord que nadie quiere romper."] ] },
+
+    { "id": "youtube-zoo", "nivel": 6, "tema": "tecnologia", "titulo": "YouTube empezó en un zoológico", "lineas": [
+      ["The first video on YouTube was uploaded in April 2005.", "El primer video de YouTube se subió en abril de 2005."],
+      ["It is called \"Me at the zoo\" and it lasts only nineteen seconds.", "Se llama \"Yo en el zoológico\" y dura solo diecinueve segundos."],
+      ["In the video, one of the founders is standing in front of the elephants.", "En el video, uno de los fundadores está parado frente a los elefantes."],
+      ["He says that the cool thing about them is their really long trunks.", "Dice que lo bacán de ellos es que tienen las trompas muy largas."],
+      ["Today, people watch more than a billion hours of YouTube every day.", "Hoy, la gente ve más de mil millones de horas de YouTube cada día."] ] },
+    { "id": "penal", "nivel": 6, "tema": "futbol", "titulo": "Quién inventó el penal", "lineas": [
+      ["The penalty kick did not always exist.", "El penal no siempre existió."],
+      ["It was invented in 1891 by William McCrum, an Irish goalkeeper.", "Lo inventó en 1891 William McCrum, un arquero irlandés."],
+      ["Before that, defenders could stop a goal with a foul, and the punishment was very small.", "Antes, los defensas podían evitar un gol con una falta, y el castigo era muy pequeño."],
+      ["At first, some players thought the new rule was an insult, because \"gentlemen\" did not cheat.", "Al principio, algunos jugadores creían que la regla era un insulto, porque los \"caballeros\" no hacían trampa."],
+      ["Now, penalties can decide a World Cup final, like in 2022.", "Ahora, los penales pueden definir una final del Mundial, como en 2022."] ] },
+    { "id": "machu-picchu", "nivel": 6, "tema": "historia", "titulo": "Machu Picchu sale al mundo", "lineas": [
+      ["In 1911, the American explorer Hiram Bingham arrived at Machu Picchu.", "En 1911, el explorador estadounidense Hiram Bingham llegó a Machu Picchu."],
+      ["Local farmers already knew the place very well, and they guided him there.", "Los campesinos de la zona ya conocían bien el lugar, y lo guiaron hasta allí."],
+      ["His photos were published in National Geographic magazine in 1913.", "Sus fotos se publicaron en la revista National Geographic en 1913."],
+      ["After that, the whole world wanted to see the lost city of the Incas.", "Después de eso, todo el mundo quería ver la ciudad perdida de los incas."],
+      ["Today, it is one of the New Seven Wonders of the World.", "Hoy es una de las Nuevas Siete Maravillas del Mundo."] ] },
+    { "id": "qwerty", "nivel": 6, "tema": "tecnologia", "titulo": "El teclado QWERTY", "lineas": [
+      ["Look at the first letters of a keyboard: Q, W, E, R, T, Y.", "Mira las primeras letras de un teclado: Q, W, E, R, T, Y."],
+      ["This order was created in the 1870s for typewriters.", "Este orden se creó en la década de 1870 para las máquinas de escribir."],
+      ["A popular story says it was designed so that the machines would not get stuck.", "Una historia popular dice que se diseñó para que las máquinas no se trabaran."],
+      ["Even though we don't use typewriters anymore, we still use the same order.", "Aunque ya no usamos máquinas de escribir, seguimos usando el mismo orden."],
+      ["That is why it is called the \"QWERTY\" keyboard.", "Por eso se llama teclado \"QWERTY\"."] ] },
+    { "id": "messi-2022", "nivel": 6, "tema": "futbol", "titulo": "Messi y la final perfecta", "lineas": [
+      ["Many people say the 2022 final, Argentina against France, was the best final ever.", "Mucha gente dice que la final de 2022, Argentina contra Francia, fue la mejor de la historia."],
+      ["The score was 3–3 after extra time.", "El marcador fue 3–3 después del alargue."],
+      ["Kylian Mbappé scored three goals for France.", "Kylian Mbappé hizo tres goles para Francia."],
+      ["Argentina won on penalties, and Lionel Messi finally lifted the trophy.", "Argentina ganó por penales, y Lionel Messi por fin levantó el trofeo."],
+      ["He was thirty-five years old, and it was his fifth World Cup.", "Tenía treinta y cinco años, y era su quinto Mundial."] ] },
+
+    { "id": "robot", "nivel": 7, "tema": "tecnologia", "titulo": "De dónde viene la palabra robot", "lineas": [
+      ["The word \"robot\" comes from a play written in 1920 by the Czech writer Karel Čapek.", "La palabra \"robot\" viene de una obra de teatro escrita en 1920 por el escritor checo Karel Čapek."],
+      ["In Czech, \"robota\" means forced work.", "En checo, \"robota\" significa trabajo forzado."],
+      ["In the play, the robots were artificial workers who eventually rebelled against humans.", "En la obra, los robots eran trabajadores artificiales que al final se rebelaban contra los humanos."],
+      ["More than a hundred years later, robots build cars, clean houses and even help doctors.", "Más de cien años después, los robots arman carros, limpian casas y hasta ayudan a los médicos."],
+      ["Fortunately, they haven't rebelled… yet!", "Por suerte, todavía no se han rebelado… ¡todavía!"] ] },
+    { "id": "redes-arco", "nivel": 7, "tema": "futbol", "titulo": "Las redes del arco", "lineas": [
+      ["For many years, football goals didn't have nets.", "Durante muchos años, los arcos de fútbol no tenían redes."],
+      ["Referees often had to guess whether the ball had gone in or passed outside the post.", "Los árbitros muchas veces tenían que adivinar si la pelota había entrado o había pasado por fuera del palo."],
+      ["In 1890, John Brodie, an engineer from Liverpool, patented the goal net.", "En 1890, John Brodie, un ingeniero de Liverpool, patentó la red del arco."],
+      ["The nets were tested in a match at the beginning of 1891, and everybody saw the advantage.", "Las redes se probaron en un partido a inicios de 1891, y todos vieron la ventaja."],
+      ["A simple idea solved a very old problem.", "Una idea simple resolvió un problema muy antiguo."] ] },
+    { "id": "our-world", "nivel": 7, "tema": "historia", "titulo": "Los Beatles para todo el mundo", "lineas": [
+      ["On June 25, 1967, the first live television program for the whole world was broadcast.", "El 25 de junio de 1967 se transmitió el primer programa de televisión en vivo para todo el mundo."],
+      ["Many countries took part, and hundreds of millions of people watched it.", "Participaron muchos países, y cientos de millones de personas lo vieron."],
+      ["The United Kingdom chose the Beatles to represent the country.", "El Reino Unido eligió a los Beatles para representar al país."],
+      ["They sang a new song written for that day: \"All You Need Is Love\".", "Cantaron una canción nueva escrita para ese día: \"All You Need Is Love\"."],
+      ["One of your favorite bands made history with a message of love.", "Una de tus bandas favoritas hizo historia con un mensaje de amor."] ] },
+    { "id": "primera-foto", "nivel": 7, "tema": "tecnologia", "titulo": "La primera foto", "lineas": [
+      ["The oldest surviving photograph from a camera was taken in France around 1827.", "La fotografía más antigua que se conserva, tomada con una cámara, se hizo en Francia alrededor de 1827."],
+      ["It shows the view from a window of the inventor's house.", "Muestra la vista desde una ventana de la casa del inventor."],
+      ["The camera needed many hours, maybe even days, to capture the image.", "La cámara necesitó muchas horas, quizás hasta días, para capturar la imagen."],
+      ["Today, a phone takes a photo in less than a second.", "Hoy, un celular toma una foto en menos de un segundo."],
+      ["Every day, people around the world take billions of photos.", "Cada día, la gente en el mundo toma miles de millones de fotos."] ] },
+    { "id": "var", "nivel": 7, "tema": "futbol", "titulo": "El VAR", "lineas": [
+      ["For more than a hundred years, the referee's decision was final, even when it was wrong.", "Durante más de cien años, la decisión del árbitro era definitiva, aunque estuviera equivocada."],
+      ["In 2018, the World Cup used VAR for the first time.", "En 2018, el Mundial usó el VAR por primera vez."],
+      ["VAR stands for \"Video Assistant Referee\".", "VAR quiere decir \"árbitro asistente de video\"."],
+      ["Some fans love it because it makes the game fairer; others hate it because celebrations have to wait.", "A algunos hinchas les encanta porque hace el juego más justo; otros lo odian porque hay que esperar para celebrar."],
+      ["What do you think: is football better with VAR or without it?", "¿Tú qué opinas: el fútbol es mejor con VAR o sin VAR?"] ] },
+
+    { "id": "web", "nivel": 8, "tema": "tecnologia", "titulo": "Cómo nació la web", "lineas": [
+      ["In 1989, the British scientist Tim Berners-Lee proposed an idea while he was working at CERN, in Switzerland.", "En 1989, el científico británico Tim Berners-Lee propuso una idea mientras trabajaba en el CERN, en Suiza."],
+      ["He wanted researchers to share documents easily through linked pages.", "Quería que los investigadores compartieran documentos fácilmente con páginas enlazadas."],
+      ["That idea became the World Wide Web, the \"www\" at the beginning of many addresses.", "Esa idea se convirtió en la World Wide Web, el \"www\" al inicio de muchas direcciones."],
+      ["Surprisingly, he decided not to patent it, so that everyone could use it for free.", "Sorprendentemente, decidió no patentarla, para que todos pudieran usarla gratis."],
+      ["If he had charged money for it, the internet would probably look very different today.", "Si hubiera cobrado por ella, internet probablemente sería muy distinto hoy."] ] },
+    { "id": "futbol-femenino", "nivel": 8, "tema": "futbol", "titulo": "El Mundial femenino", "lineas": [
+      ["The first official Women's World Cup took place in China in 1991.", "El primer Mundial femenino oficial se jugó en China en 1991."],
+      ["The United States won that tournament, and it is still the most successful country, with four titles.", "Estados Unidos ganó ese torneo, y sigue siendo el país más ganador, con cuatro títulos."],
+      ["In 2019, more than a billion people watched the tournament around the world.", "En 2019, más de mil millones de personas vieron el torneo en todo el mundo."],
+      ["In 2023, Spain became champion for the first time.", "En 2023, España salió campeona por primera vez."],
+      ["Women's football is one of the fastest-growing sports on the planet.", "El fútbol femenino es uno de los deportes que más rápido crece en el planeta."] ] },
+    { "id": "reglas-1863", "nivel": 8, "tema": "historia", "titulo": "Las reglas del fútbol nacieron en un bar", "lineas": [
+      ["In 1863, representatives of several clubs met at a pub in London called the Freemasons' Tavern.", "En 1863, representantes de varios clubes se reunieron en un bar de Londres llamado Freemasons' Tavern."],
+      ["They founded the Football Association, and over several meetings they wrote the first common rules.", "Fundaron la Asociación de Fútbol y, en varias reuniones, escribieron las primeras reglas comunes."],
+      ["One of the biggest arguments was whether players could run with the ball in their hands and kick their opponents.", "Una de las mayores peleas fue si los jugadores podían correr con la pelota en las manos y patear a los rivales."],
+      ["Some clubs that wanted those rules left, and their kind of game later became rugby.", "Algunos clubes que querían esas reglas se fueron, y su forma de jugar después se convirtió en el rugby."],
+      ["So, in a way, football and rugby are brothers that separated in a bar.", "Así que, de alguna forma, el fútbol y el rugby son hermanos que se separaron en un bar."] ] },
+    { "id": "whatsapp", "nivel": 8, "tema": "tecnologia", "titulo": "WhatsApp empezó como un estado", "lineas": [
+      ["WhatsApp was created in 2009 by Jan Koum and Brian Acton, two former Yahoo employees.", "WhatsApp fue creado en 2009 por Jan Koum y Brian Acton, dos ex trabajadores de Yahoo."],
+      ["At first, the app was only meant to show a status, so that friends knew if you were busy.", "Al principio, la app solo servía para mostrar un estado, para que tus amigos supieran si estabas ocupado."],
+      ["Later, messages were added, and it became one of the most used apps in the world.", "Después se agregaron los mensajes, y se convirtió en una de las apps más usadas del mundo."],
+      ["In 2014, Facebook bought it for about nineteen billion dollars.", "En 2014, Facebook la compró por unos diecinueve mil millones de dólares."],
+      ["Today, it is probably the main way families in Peru stay in touch.", "Hoy, probablemente es la forma principal en que las familias en el Perú se mantienen en contacto."] ] },
+    { "id": "klose", "nivel": 8, "tema": "futbol", "titulo": "Klose, el goleador de los Mundiales", "lineas": [
+      ["The top scorer in World Cup history is the German striker Miroslav Klose.", "El máximo goleador de la historia de los Mundiales es el delantero alemán Miroslav Klose."],
+      ["He scored sixteen goals in four tournaments, from 2002 to 2014.", "Hizo dieciséis goles en cuatro torneos, de 2002 a 2014."],
+      ["He broke the record of the Brazilian striker Ronaldo, who had fifteen.", "Rompió el récord del delantero brasileño Ronaldo, que tenía quince."],
+      ["Ironically, he scored his record-breaking goal against Brazil, in the famous 7–1 semifinal.", "Curiosamente, hizo el gol del récord contra Brasil, en la famosa semifinal del 7–1."],
+      ["He was also known for his fair play: he once asked a referee to cancel a goal he had scored with his hand.", "También era conocido por su juego limpio: una vez le pidió al árbitro que anulara un gol que había hecho con la mano."] ] }
+  ]
+}

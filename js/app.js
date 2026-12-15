@@ -50,6 +50,8 @@
 
   const App = g.App = {
     datos: null, prog: null, esc, artista, felicitar, decir, decirUrl,
+    // Leer una frase entera en inglés (voz del celular, despacio).
+    hablar(texto) { if (sonando) { sonando.pause(); sonando = null; } hablarTTS(texto, true); },
     guardar() { Store.guardarProgreso(App.prog); },
     // Diccionario = palabras del JSON + palabras que tu papá agregó tocando los subtítulos.
     dic: {},
@@ -106,6 +108,7 @@
         </section>
         <button class="btn btn-grande btn-prim" data-ir="elegirCancion">🎵 Escuchar una canción</button>
         <button class="btn btn-grande btn-sec" data-ir="repaso">🧠 Repasar (5 minutos)</button>
+        <button class="btn btn-grande btn-dato" data-ir="dato">📰 Dato del día ${App.hayDatoNuevo() ? '<span class="nuevo">¡Nuevo!</span>' : '✔'}</button>
         <button class="btn btn-grande btn-ter" data-ir="misPalabras">⭐ Mis palabras</button>
         <button class="btn-editor" data-ir="pin" aria-label="Editor">⚙</button>`);
     },
