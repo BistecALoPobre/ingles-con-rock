@@ -97,11 +97,11 @@
           <span class="chip-w" lang="en">${esc(w)}</span><span class="chip-s" aria-hidden="true">${estrellas}</span></button>`;
       }).join('');
       App.pintar(`
-        <header class="top"><h1>🎸 Inglés con Rock</h1>
+        <header class="top"><h1>🎸 Codylingo</h1>
           ${racha > 0 ? `<p class="racha">🔥 ${racha} ${racha === 1 ? 'día' : 'días seguidos'}</p>` : ''}</header>
         <section class="tarjeta">
           <h2>Mis palabras de esta semana</h2>
-          <p class="sub">Semana ${sem.numero} · <b>${aprendidas} de ${sem.palabras.length}</b> aprendidas</p>
+          <p class="sub">Semana ${sem.numero}${sem.titulo ? ` · ${esc(sem.titulo)}` : ''}<br><b>${aprendidas} de ${sem.palabras.length}</b> aprendidas</p>
           <div class="barra"><div style="width:${Math.round(100 * aprendidas / (sem.palabras.length || 1))}%"></div></div>
           <p class="ayuda">Toca una palabra para escucharla.</p>
           <div class="chips chips-grid">${chips}</div>
@@ -119,33 +119,37 @@
         <section class="tarjeta centro grande-txt">
           <p class="emoji">🎉</p>
           <h1>¡Nueva semana!</h1>
-          <p>Empieza la <b>semana ${sem.numero}</b> con ${sem.palabras.length} palabras nuevas.</p>
+          <p>Empieza la <b>semana ${sem.numero}</b>${sem.titulo ? `: <b>${esc(sem.titulo)}</b>` : ''} con ${sem.palabras.length} palabras nuevas.</p>
           <p>Las palabras que aún estás aprendiendo siguen en tus repasos.</p>
         </section>
         <button class="btn btn-grande btn-prim" data-ir="inicio">¡Vamos!</button>`);
     },
 
-    // Una canción sugerida (la primera no escuchada) + "Otra canción". Máximo 3 botones.
-    elegirCancion(indice) {
+    // Todas las canciones de la semana a la vista, con lo que aprende en cada una. Él elige.
+    elegirCancion() {
       const sem = App.semanaActual();
-      const lista = sem.canciones.map(App.cancion).filter(Boolean);
-      if (!lista.length) return App.pintar(`<p class="tarjeta">Esta semana no tiene canciones todavía.</p><button class="btn btn-grande btn-ter" data-ir="inicio">⬅ Volver</button>`);
-      if (indice == null) { indice = lista.findIndex(c => !App.prog.escuchadas[c.id]); if (indice < 0) indice = 0; }
-      indice = ((indice % lista.length) + lista.length) % lista.length;
-      const c = lista[indice], a = artista(c.artista);
-      const palabras = [...new Set(c.marcas.map(m => m.palabra))].filter(w => sem.palabras.includes(w));
-      const veces = App.prog.escuchadas[c.id] || 0;
+      const semanaDe = id => App.datos.semanas.find(s => s.canciones.includes(id));
+      const tarjeta = c => {
+        const a = artista(c.artista), s = semanaDe(c.id) || sem;
+        const palabras = [...new Set(c.marcas.map(m => m.palabra))].filter(w => s.palabras.includes(w));
+        const veces = App.prog.escuchadas[c.id] || 0;
+        return `<button class="card-cancion ${a.clase}" data-ir="player" data-arg="${esc(c.id)}">
+          <span class="cc-icono" aria-hidden="true">${a.icono}</span>
+          <span class="cc-info">
+            <span class="cc-titulo" lang="en">${esc(c.titulo)}</span>
+            <span class="cc-artista">${esc(c.artista)}${c.anio ? ' · ' + esc(c.anio) : ''}</span>
+            ${palabras.length ? `<span class="cc-aprende">Aprendes: <b lang="en">${palabras.slice(0, 6).map(esc).join(', ')}${palabras.length > 6 ? '…' : ''}</b></span>` : ''}
+          </span>
+          ${veces ? '<span class="cc-visto" aria-label="Ya la escuchaste">✔</span>' : ''}
+        </button>`;
+      };
+      const deSemana = sem.canciones.map(App.cancion).filter(Boolean);
+      const otras = App.datos.canciones.filter(c => !sem.canciones.includes(c.id));
       App.pintar(`
-        <h1 class="titulo-pant">Canción ${indice + 1} de ${lista.length}</h1>
-        <section class="tarjeta cancion ${a.clase}">
-          <p class="icono-art" aria-hidden="true">${a.icono}</p>
-          <h2 lang="en">${esc(c.titulo)}</h2>
-          <p class="sub">${esc(c.artista)} · ${esc(c.anio || '')}</p>
-          <p>Vas a aprender: <b lang="en">${palabras.map(esc).join(', ')}</b></p>
-          ${veces ? `<p class="ok-txt">✔ Ya la escuchaste ${veces === 1 ? '1 vez' : veces + ' veces'}</p>` : ''}
-        </section>
-        <button class="btn btn-grande btn-prim" data-ir="player" data-arg="${esc(c.id)}">▶ Escuchar esta</button>
-        ${lista.length > 1 ? `<button class="btn btn-grande btn-sec" data-ir="elegirCancion" data-arg="${indice + 1}">🔄 Otra canción</button>` : ''}
+        <h1 class="titulo-pant">🎵 Elige una canción</h1>
+        <p class="sub centro">Semana ${sem.numero}${sem.titulo ? ': ' + esc(sem.titulo) : ''}</p>
+        <div class="lista-canciones">${deSemana.map(tarjeta).join('') || '<p class="tarjeta">Esta semana no tiene canciones todavía.</p>'}</div>
+        ${otras.length ? `<h2 class="sub-lista">Más canciones</h2><div class="lista-canciones">${otras.map(tarjeta).join('')}</div>` : ''}
         <button class="btn btn-grande btn-ter" data-ir="inicio">⬅ Volver</button>`);
     },
 
@@ -198,6 +202,11 @@
     catch (e) { App.pintar(`<p class="tarjeta">No se pudo cargar la app. Revisa tu internet y vuelve a abrirla.</p>`); return; }
     App.prog = Store.cargarProgreso();
     if (!App.datos.semanas.find(s => s.numero === App.prog.semana)) App.prog.semana = App.datos.semanas[0].numero;
+    // Datos nuevos (por ejemplo, el cambio a palabras de negocios): empezar desde la semana 1.
+    if ((App.prog.datosVersion || 1) !== (App.datos.version || 1)) {
+      App.prog.datosVersion = App.datos.version || 1;
+      App.prog.semana = App.datos.semanas[0].numero; App.prog.inicioSemana = SRS.hoy();
+    }
     App.armarDic();
     Letras.cargarExpresiones();
     const cambio = SRS.revisarSemana(App.prog, Math.max(...App.datos.semanas.map(s => s.numero)));

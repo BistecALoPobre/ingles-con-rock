@@ -1,560 +1,528 @@
 {
-  "version": 1,
-  "nota": "Sin letras de canciones. La app baja la letra sincronizada en vivo desde lrclib.net (lrclibId) y no la guarda en el repositorio. \"marcas\" = respaldo si no hay internet para la letra: palabra + segundo. Audios: grabaciones humanas de Wikimedia Commons (ver CREDITOS.md).",
+  "version": 2,
+  "nota": "Palabras de negocios. Sin letras de canciones: la app baja la letra sincronizada en vivo desde lrclib.net (lrclibId) y no la guarda. \"marcas\" = respaldo sin internet: palabra + segundo. Audios: Wikimedia Commons (ver CREDITOS.md); si una palabra no tiene \"audio\", la app busca En-us-<palabra>.ogg en Commons o usa la voz del celular.",
   "semanas": [
     {
       "numero": 1,
+      "titulo": "Dinero y compras",
       "palabras": [
-        "love",
-        "heart",
-        "night",
-        "world",
-        "tonight",
-        "home",
         "money",
-        "time",
-        "girl",
-        "baby",
-        "rain",
-        "dream",
-        "sweet",
-        "alone",
-        "believe"
+        "buy",
+        "pay",
+        "free",
+        "price",
+        "worth",
+        "save",
+        "spend",
+        "cheap",
+        "rich",
+        "poor",
+        "million",
+        "business",
+        "give",
+        "keep"
       ],
       "canciones": [
-        "sweet-child-o-mine",
+        "can-t-buy-me-love",
         "a-hard-day-s-night",
-        "man-in-the-mirror",
-        "billie-jean",
-        "black-or-white"
+        "all-you-need-is-love",
+        "welcome-to-the-jungle",
+        "paradise-city",
+        "civil-war",
+        "black-or-white",
+        "bad"
       ]
     },
     {
       "numero": 2,
+      "titulo": "El trabajo",
       "palabras": [
-        "help",
-        "need",
-        "life",
-        "feel",
-        "hand",
-        "hold",
-        "touch",
-        "happy",
-        "sun",
-        "smile",
-        "cold",
-        "cry",
-        "stay",
-        "eyes",
-        "day"
+        "work",
+        "try",
+        "easy",
+        "start",
+        "stop",
+        "plan",
+        "learn",
+        "understand",
+        "answer",
+        "call",
+        "wait",
+        "late",
+        "chance",
+        "change",
+        "close"
       ],
       "canciones": [
-        "help",
+        "we-can-work-it-out",
+        "revolution",
+        "let-it-be",
         "i-want-to-hold-your-hand",
-        "here-comes-the-sun",
-        "november-rain",
-        "you-are-not-alone"
+        "patience",
+        "yesterdays",
+        "you-could-be-mine",
+        "thriller",
+        "man-in-the-mirror",
+        "workin-day-and-night"
       ]
     },
     {
       "numero": 3,
+      "titulo": "Personas y equipo",
       "palabras": [
-        "war",
-        "peace",
-        "blood",
-        "fear",
-        "young",
-        "city",
-        "street",
-        "change",
         "people",
-        "free",
-        "man",
-        "right",
-        "wrong",
-        "old",
-        "run"
+        "share",
+        "lead",
+        "follow",
+        "trust",
+        "control",
+        "promise",
+        "fair",
+        "rules",
+        "own",
+        "sure",
+        "open",
+        "grow",
+        "year",
+        "lose"
       ],
       "canciones": [
-        "civil-war",
-        "paradise-city",
-        "revolution",
+        "here-there-and-everywhere",
+        "in-my-life",
+        "lucy-in-the-sky-with-diamonds",
+        "november-rain",
+        "knockin-on-heaven-s-door",
+        "earth-song",
+        "will-you-be-there",
+        "the-way-you-make-me-feel",
         "beat-it",
-        "come-together"
+        "off-the-wall"
       ]
     },
     {
       "numero": 4,
+      "titulo": "Futuro y metas",
       "palabras": [
-        "heaven",
-        "door",
-        "dark",
-        "black",
-        "road",
-        "long",
-        "never",
-        "always",
-        "yesterday",
-        "morning",
-        "tomorrow",
-        "forever",
-        "light",
-        "fly",
-        "call"
+        "future",
+        "better",
+        "best",
+        "new",
+        "big",
+        "small",
+        "phone",
+        "key",
+        "early",
+        "ready",
+        "move",
+        "run",
+        "card",
+        "meet",
+        "make"
       ],
       "canciones": [
-        "knockin-on-heaven-s-door",
-        "the-long-and-winding-road",
-        "yesterday",
-        "blackbird",
-        "i-just-can-t-stop-loving-you"
+        "hey-jude",
+        "come-together",
+        "day-tripper",
+        "got-to-get-you-into-my-life",
+        "nightrain",
+        "think-about-you",
+        "dead-horse",
+        "dirty-diana",
+        "speed-demon",
+        "liberian-girl"
       ]
     }
   ],
   "palabras": {
-    "love": {
-      "es": "amor / amar",
-      "pron": "lov",
-      "frase": "I ___ my family.",
-      "fraseEs": "Yo amo a mi familia.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/1/13/En-us-love.ogg"
-    },
-    "heart": {
-      "es": "corazón",
-      "pron": "jart",
-      "frase": "My ___ is happy today.",
-      "fraseEs": "Mi corazón está feliz hoy.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-heart.ogg"
-    },
-    "night": {
-      "es": "noche",
-      "pron": "náit",
-      "frase": "Good ___, see you tomorrow.",
-      "fraseEs": "Buenas noches, nos vemos mañana.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/4/46/En-us-night.ogg"
-    },
-    "world": {
-      "es": "mundo",
-      "pron": "uérld",
-      "frase": "Peru is a beautiful country in the ___.",
-      "fraseEs": "Perú es un país hermoso en el mundo.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fb/En-us-world.oga"
-    },
-    "tonight": {
-      "es": "esta noche",
-      "pron": "tunáit",
-      "frase": "We eat chicken ___.",
-      "fraseEs": "Comemos pollo esta noche.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/a/aa/En-us-tonight.ogg"
-    },
-    "home": {
-      "es": "casa / hogar",
-      "pron": "jóum",
-      "frase": "I am at ___ now.",
-      "fraseEs": "Estoy en casa ahora.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/3/37/En-us-home.ogg"
-    },
     "money": {
       "es": "dinero",
       "pron": "máni",
-      "frase": "I need ___ for the bus.",
-      "fraseEs": "Necesito dinero para el bus.",
+      "frase": "We need more ___ for the business.",
+      "fraseEs": "Necesitamos más dinero para el negocio.",
       "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d0/En-us-money.ogg"
     },
-    "time": {
-      "es": "tiempo / hora",
-      "pron": "táim",
-      "frase": "What ___ is it?",
-      "fraseEs": "¿Qué hora es?",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/1/1b/En-us-time.ogg"
+    "buy": {
+      "es": "comprar",
+      "pron": "bái",
+      "frase": "We ___ our products from China.",
+      "fraseEs": "Compramos nuestros productos de China."
     },
-    "girl": {
-      "es": "chica / niña",
-      "pron": "guérl",
-      "frase": "The ___ is my daughter.",
-      "fraseEs": "La chica es mi hija.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f3/En-us-girl.ogg"
+    "pay": {
+      "es": "pagar",
+      "pron": "péi",
+      "frase": "Can I ___ with a card?",
+      "fraseEs": "¿Puedo pagar con tarjeta?"
     },
-    "baby": {
-      "es": "bebé / cariño",
-      "pron": "béibi",
-      "frase": "The ___ is sleeping.",
-      "fraseEs": "El bebé está durmiendo.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-baby.ogg"
+    "free": {
+      "es": "gratis / libre",
+      "pron": "frí",
+      "frase": "Delivery is ___ today.",
+      "fraseEs": "El envío es gratis hoy.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a0/En-us-free.ogg"
     },
-    "rain": {
-      "es": "lluvia / llover",
-      "pron": "réin",
-      "frase": "I don't like the ___.",
-      "fraseEs": "No me gusta la lluvia.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/95/En-us-rain.ogg"
+    "price": {
+      "es": "precio",
+      "pron": "práis",
+      "frase": "What is the ___ of this?",
+      "fraseEs": "¿Cuál es el precio de esto?"
     },
-    "dream": {
-      "es": "sueño / soñar",
-      "pron": "drim",
-      "frase": "I have a ___: a house by the sea.",
-      "fraseEs": "Tengo un sueño: una casa junto al mar.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/56/En-us-dream.ogg"
+    "worth": {
+      "es": "valer (lo que vale algo)",
+      "pron": "uérz",
+      "frase": "This business is ___ a lot of money.",
+      "fraseEs": "Este negocio vale mucho dinero."
     },
-    "sweet": {
-      "es": "dulce",
-      "pron": "suít",
-      "frase": "This coffee is very ___.",
-      "fraseEs": "Este café está muy dulce.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d7/En-us-sweet.ogg"
+    "save": {
+      "es": "ahorrar / guardar",
+      "pron": "séiv",
+      "frase": "I ___ ten percent every month.",
+      "fraseEs": "Ahorro el diez por ciento cada mes."
     },
-    "alone": {
-      "es": "solo / sola",
-      "pron": "alóun",
-      "frase": "He eats ___ at home.",
-      "fraseEs": "Él come solo en casa.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-alone.ogg"
+    "spend": {
+      "es": "gastar",
+      "pron": "espénd",
+      "frase": "We ___ too much on rent.",
+      "fraseEs": "Gastamos demasiado en alquiler."
     },
-    "believe": {
-      "es": "creer",
-      "pron": "bilív",
-      "frase": "I ___ in you.",
-      "fraseEs": "Yo creo en ti.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/8/89/LL-Q1860_%28eng%29-Wodencafe-believe.wav"
+    "cheap": {
+      "es": "barato",
+      "pron": "chip",
+      "frase": "This supplier is very ___.",
+      "fraseEs": "Este proveedor es muy barato."
     },
-    "help": {
-      "es": "ayuda / ayudar",
-      "pron": "jelp",
-      "frase": "Can you ___ me, please?",
-      "fraseEs": "¿Me puedes ayudar, por favor?",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/b/b7/En-us-help.ogg"
+    "rich": {
+      "es": "rico (con dinero)",
+      "pron": "rich",
+      "frase": "He became ___ with his own company.",
+      "fraseEs": "Se hizo rico con su propia empresa."
     },
-    "need": {
-      "es": "necesitar",
-      "pron": "nid",
-      "frase": "I ___ water.",
-      "fraseEs": "Necesito agua.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/57/En-us-need.ogg"
+    "poor": {
+      "es": "pobre / malo",
+      "pron": "pur",
+      "frase": "Sales were ___ this month.",
+      "fraseEs": "Las ventas fueron malas este mes."
     },
-    "life": {
-      "es": "vida",
-      "pron": "láif",
-      "frase": "___ is beautiful.",
-      "fraseEs": "La vida es bonita.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fc/En-us-life.ogg"
+    "million": {
+      "es": "millón",
+      "pron": "mílion",
+      "frase": "The company made one ___ dollars.",
+      "fraseEs": "La empresa ganó un millón de dólares."
     },
-    "feel": {
-      "es": "sentir",
-      "pron": "fil",
-      "frase": "I ___ good today.",
-      "fraseEs": "Me siento bien hoy.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6d/En-us-feel.ogg"
+    "business": {
+      "es": "negocio / empresa",
+      "pron": "bísnes",
+      "frase": "I have my own ___.",
+      "fraseEs": "Tengo mi propio negocio."
     },
-    "hand": {
-      "es": "mano",
-      "pron": "jand",
-      "frase": "Give me your ___.",
-      "fraseEs": "Dame tu mano.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d2/En-us-hand.ogg"
+    "give": {
+      "es": "dar",
+      "pron": "guiv",
+      "frase": "___ me the invoice, please.",
+      "fraseEs": "Dame la factura, por favor."
     },
-    "hold": {
-      "es": "sostener / abrazar",
-      "pron": "jóuld",
-      "frase": "___ my coffee, please.",
-      "fraseEs": "Sostén mi café, por favor.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fe/En-us-hold.ogg"
+    "keep": {
+      "es": "guardar / quedarse con",
+      "pron": "kip",
+      "frase": "Please ___ the receipt.",
+      "fraseEs": "Por favor guarde el comprobante."
     },
-    "touch": {
-      "es": "tocar",
-      "pron": "tach",
-      "frase": "Don't ___ the hot pan.",
-      "fraseEs": "No toques la olla caliente.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fd/En-us-touch.ogg"
+    "work": {
+      "es": "trabajo / trabajar",
+      "pron": "uérk",
+      "frase": "I ___ from Monday to Friday.",
+      "fraseEs": "Trabajo de lunes a viernes."
     },
-    "happy": {
-      "es": "feliz",
-      "pron": "jápi",
-      "frase": "I am very ___ today.",
-      "fraseEs": "Estoy muy feliz hoy.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/7/72/LL-Q1860_%28eng%29-Wodencafe-happy.wav"
+    "try": {
+      "es": "intentar / probar",
+      "pron": "trái",
+      "frase": "Let's ___ a new idea.",
+      "fraseEs": "Probemos una idea nueva."
     },
-    "sun": {
-      "es": "sol",
-      "pron": "san",
-      "frase": "The ___ is hot today.",
-      "fraseEs": "El sol está fuerte hoy.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/4/4b/En-us-Sun.ogg"
+    "easy": {
+      "es": "fácil",
+      "pron": "ísi",
+      "frase": "The new system is ___ to use.",
+      "fraseEs": "El nuevo sistema es fácil de usar."
     },
-    "smile": {
-      "es": "sonrisa / sonreír",
-      "pron": "esmáil",
-      "frase": "You have a nice ___.",
-      "fraseEs": "Tienes una linda sonrisa.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/9f/En-us-smile.ogg"
+    "start": {
+      "es": "empezar / iniciar",
+      "pron": "estárt",
+      "frase": "The meeting will ___ at nine.",
+      "fraseEs": "La reunión empezará a las nueve."
     },
-    "cold": {
-      "es": "frío",
-      "pron": "kóuld",
-      "frase": "The water is ___.",
-      "fraseEs": "El agua está fría.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/b/bf/En-us-cold.ogg"
+    "stop": {
+      "es": "parar / detener",
+      "pron": "estóp",
+      "frase": "We have to ___ production.",
+      "fraseEs": "Tenemos que parar la producción."
     },
-    "cry": {
-      "es": "llorar",
-      "pron": "krái",
-      "frase": "Babies ___ at night.",
-      "fraseEs": "Los bebés lloran de noche.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/0/02/En-us-cry.ogg"
+    "plan": {
+      "es": "plan / planear",
+      "pron": "plan",
+      "frase": "We need a business ___.",
+      "fraseEs": "Necesitamos un plan de negocios."
     },
-    "stay": {
-      "es": "quedarse",
-      "pron": "estéi",
-      "frase": "Please ___ for dinner.",
-      "fraseEs": "Por favor quédate a cenar.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/0/0a/En-us-stay.ogg"
+    "learn": {
+      "es": "aprender",
+      "pron": "lern",
+      "frase": "I ___ something new every day.",
+      "fraseEs": "Aprendo algo nuevo cada día."
     },
-    "eyes": {
-      "es": "ojos",
-      "pron": "áis",
-      "frase": "Close your ___ and rest.",
-      "fraseEs": "Cierra los ojos y descansa.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/55/En-us-eyes.ogg"
+    "understand": {
+      "es": "entender",
+      "pron": "ander-stánd",
+      "frase": "Do you ___ the contract?",
+      "fraseEs": "¿Entiendes el contrato?"
     },
-    "day": {
-      "es": "día",
-      "pron": "déi",
-      "frase": "Have a nice ___!",
-      "fraseEs": "¡Que tengas un buen día!",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/58/En-us-day.ogg"
+    "answer": {
+      "es": "responder / respuesta",
+      "pron": "ánser",
+      "frase": "Please ___ the email today.",
+      "fraseEs": "Por favor responde el correo hoy."
     },
-    "war": {
-      "es": "guerra",
-      "pron": "uór",
-      "frase": "Nobody wants a ___.",
-      "fraseEs": "Nadie quiere una guerra.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/e/ef/En-us-war.ogg"
+    "call": {
+      "es": "llamar / llamada",
+      "pron": "kol",
+      "frase": "I will ___ the client tomorrow.",
+      "fraseEs": "Llamaré al cliente mañana.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a1/En-us-call.ogg"
     },
-    "peace": {
-      "es": "paz",
-      "pron": "pis",
-      "frase": "I want ___ and quiet.",
-      "fraseEs": "Quiero paz y tranquilidad.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/64/LL-Q1860_%28eng%29-Vealhurl-peace.wav"
+    "wait": {
+      "es": "esperar",
+      "pron": "uéit",
+      "frase": "Please ___ a moment.",
+      "fraseEs": "Por favor espere un momento."
     },
-    "blood": {
-      "es": "sangre",
-      "pron": "blad",
-      "frase": "The doctor checks my ___.",
-      "fraseEs": "El doctor revisa mi sangre.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/c/c9/En-us-blood.ogg"
+    "late": {
+      "es": "tarde (con retraso)",
+      "pron": "léit",
+      "frase": "The delivery is ___ again.",
+      "fraseEs": "La entrega está atrasada otra vez."
     },
-    "fear": {
-      "es": "miedo",
-      "pron": "fíar",
-      "frase": "I have no ___ of dogs.",
-      "fraseEs": "No tengo miedo a los perros.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/d/df/En-us-fear.ogg"
-    },
-    "young": {
-      "es": "joven",
-      "pron": "iang",
-      "frase": "My son is ___.",
-      "fraseEs": "Mi hijo es joven.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/69/En-us-young.ogg"
-    },
-    "city": {
-      "es": "ciudad",
-      "pron": "síti",
-      "frase": "Lima is a big ___.",
-      "fraseEs": "Lima es una ciudad grande.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/92/En-us-city.ogg"
-    },
-    "street": {
-      "es": "calle",
-      "pron": "estrít",
-      "frase": "My house is on this ___.",
-      "fraseEs": "Mi casa está en esta calle.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-street.ogg"
+    "chance": {
+      "es": "oportunidad",
+      "pron": "chans",
+      "frase": "This is a great ___ for us.",
+      "fraseEs": "Esta es una gran oportunidad para nosotros."
     },
     "change": {
-      "es": "cambiar / cambio",
+      "es": "cambio / cambiar / vuelto",
       "pron": "chéinch",
-      "frase": "I want to ___ my phone.",
-      "fraseEs": "Quiero cambiar mi celular.",
+      "frase": "Here is your ___.",
+      "fraseEs": "Aquí está su vuelto.",
       "audio": "https://upload.wikimedia.org/wikipedia/commons/3/3f/En-us-change.ogg"
+    },
+    "close": {
+      "es": "cerrar",
+      "pron": "klóus",
+      "frase": "We ___ at six.",
+      "fraseEs": "Cerramos a las seis."
     },
     "people": {
       "es": "gente / personas",
       "pron": "pípol",
-      "frase": "Many ___ live in Lima.",
-      "fraseEs": "Mucha gente vive en Lima.",
+      "frase": "Ten ___ work in my company.",
+      "fraseEs": "Diez personas trabajan en mi empresa.",
       "audio": "https://upload.wikimedia.org/wikipedia/commons/9/93/En-us-people.ogg"
     },
-    "free": {
-      "es": "libre / gratis",
-      "pron": "frí",
-      "frase": "The coffee is ___ today.",
-      "fraseEs": "El café es gratis hoy.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a0/En-us-free.ogg"
+    "share": {
+      "es": "compartir / acción (de una empresa)",
+      "pron": "sher",
+      "frase": "Let's ___ the costs.",
+      "fraseEs": "Compartamos los costos."
     },
-    "man": {
-      "es": "hombre",
-      "pron": "man",
-      "frase": "That ___ is my neighbor.",
-      "fraseEs": "Ese hombre es mi vecino.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/1/19/LL-Q1860_%28eng%29-GonFreeaks-man.wav"
+    "lead": {
+      "es": "dirigir / liderar",
+      "pron": "lid",
+      "frase": "She will ___ the new team.",
+      "fraseEs": "Ella dirigirá el nuevo equipo."
     },
-    "right": {
-      "es": "correcto / derecha",
-      "pron": "ráit",
-      "frase": "You are ___.",
-      "fraseEs": "Tienes razón.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6b/En-us-right.ogg"
+    "follow": {
+      "es": "seguir",
+      "pron": "fálou",
+      "frase": "Please ___ the instructions.",
+      "fraseEs": "Por favor siga las instrucciones."
     },
-    "wrong": {
-      "es": "equivocado / mal",
-      "pron": "rong",
-      "frase": "This is the ___ bus.",
-      "fraseEs": "Este es el bus equivocado.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/b/b9/En-us-wrong.ogg"
+    "trust": {
+      "es": "confiar / confianza",
+      "pron": "trast",
+      "frase": "I ___ my business partner.",
+      "fraseEs": "Confío en mi socio."
     },
-    "old": {
-      "es": "viejo / antiguo",
-      "pron": "óuld",
-      "frase": "My car is very ___.",
-      "fraseEs": "Mi carro es muy viejo.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/b/be/En-us-old.ogg"
+    "control": {
+      "es": "controlar / control",
+      "pron": "kontróul",
+      "frase": "We need to ___ our costs.",
+      "fraseEs": "Necesitamos controlar nuestros gastos."
+    },
+    "promise": {
+      "es": "prometer / promesa",
+      "pron": "prámis",
+      "frase": "I ___ to deliver on Friday.",
+      "fraseEs": "Prometo entregar el viernes."
+    },
+    "fair": {
+      "es": "justo",
+      "pron": "fer",
+      "frase": "That is a ___ price.",
+      "fraseEs": "Ese es un precio justo."
+    },
+    "rules": {
+      "es": "reglas / normas",
+      "pron": "rúls",
+      "frase": "Every company has its own ___.",
+      "fraseEs": "Toda empresa tiene sus propias reglas."
+    },
+    "own": {
+      "es": "propio / ser dueño de",
+      "pron": "óun",
+      "frase": "I ___ two stores.",
+      "fraseEs": "Soy dueño de dos tiendas."
+    },
+    "sure": {
+      "es": "seguro",
+      "pron": "shur",
+      "frase": "Are you ___ about the numbers?",
+      "fraseEs": "¿Estás seguro de los números?"
+    },
+    "open": {
+      "es": "abrir / abierto",
+      "pron": "óupen",
+      "frase": "We are ___ on Sundays.",
+      "fraseEs": "Abrimos los domingos."
+    },
+    "grow": {
+      "es": "crecer",
+      "pron": "gróu",
+      "frase": "Our business will ___ this year.",
+      "fraseEs": "Nuestro negocio crecerá este año."
+    },
+    "year": {
+      "es": "año",
+      "pron": "yíar",
+      "frase": "Sales were good this ___.",
+      "fraseEs": "Las ventas fueron buenas este año."
+    },
+    "lose": {
+      "es": "perder",
+      "pron": "lus",
+      "frase": "We don't want to ___ money.",
+      "fraseEs": "No queremos perder dinero."
+    },
+    "future": {
+      "es": "futuro",
+      "pron": "fiúcher",
+      "frase": "We are planning for the ___.",
+      "fraseEs": "Estamos planeando para el futuro."
+    },
+    "better": {
+      "es": "mejor",
+      "pron": "béter",
+      "frase": "This offer is ___ than the other one.",
+      "fraseEs": "Esta oferta es mejor que la otra."
+    },
+    "best": {
+      "es": "el mejor",
+      "pron": "best",
+      "frase": "He is our ___ client.",
+      "fraseEs": "Es nuestro mejor cliente."
+    },
+    "new": {
+      "es": "nuevo",
+      "pron": "niú",
+      "frase": "We have a ___ product.",
+      "fraseEs": "Tenemos un producto nuevo."
+    },
+    "big": {
+      "es": "grande",
+      "pron": "big",
+      "frase": "This is a ___ order.",
+      "fraseEs": "Este es un pedido grande."
+    },
+    "small": {
+      "es": "pequeño",
+      "pron": "esmól",
+      "frase": "I started with a ___ store.",
+      "fraseEs": "Empecé con una tienda pequeña."
+    },
+    "phone": {
+      "es": "teléfono / celular",
+      "pron": "fóun",
+      "frase": "Send me your ___ number.",
+      "fraseEs": "Envíame tu número de teléfono."
+    },
+    "key": {
+      "es": "llave / clave",
+      "pron": "ki",
+      "frase": "Trust is the ___ to success.",
+      "fraseEs": "La confianza es la clave del éxito."
+    },
+    "early": {
+      "es": "temprano",
+      "pron": "érli",
+      "frase": "The meeting is ___ tomorrow.",
+      "fraseEs": "La reunión es temprano mañana."
+    },
+    "ready": {
+      "es": "listo",
+      "pron": "rédi",
+      "frase": "The order is ___.",
+      "fraseEs": "El pedido está listo."
+    },
+    "move": {
+      "es": "mudarse / mover",
+      "pron": "muv",
+      "frase": "We will ___ to a bigger office.",
+      "fraseEs": "Nos mudaremos a una oficina más grande."
     },
     "run": {
-      "es": "correr",
+      "es": "dirigir (un negocio) / correr",
       "pron": "ran",
-      "frase": "I ___ in the park.",
-      "fraseEs": "Corro en el parque.",
+      "frase": "She wants to ___ her own restaurant.",
+      "fraseEs": "Ella quiere dirigir su propio restaurante.",
       "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-run.ogg"
     },
-    "heaven": {
-      "es": "cielo (el paraíso)",
-      "pron": "jéven",
-      "frase": "My mother is in ___.",
-      "fraseEs": "Mi madre está en el cielo.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/8/8c/En-us-heaven.ogg"
+    "card": {
+      "es": "tarjeta",
+      "pron": "kard",
+      "frase": "Can I pay by ___?",
+      "fraseEs": "¿Puedo pagar con tarjeta?"
     },
-    "door": {
-      "es": "puerta",
-      "pron": "dor",
-      "frase": "Close the ___, please.",
-      "fraseEs": "Cierra la puerta, por favor.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/8/82/En-us-door.ogg"
+    "meet": {
+      "es": "reunirse / conocer",
+      "pron": "mit",
+      "frase": "Let's ___ on Monday.",
+      "fraseEs": "Reunámonos el lunes."
     },
-    "dark": {
-      "es": "oscuro",
-      "pron": "dark",
-      "frase": "It is ___ outside.",
-      "fraseEs": "Está oscuro afuera.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/2/24/En-us-dark.ogg"
-    },
-    "black": {
-      "es": "negro",
-      "pron": "blak",
-      "frase": "I drink ___ coffee.",
-      "fraseEs": "Tomo café negro.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f6/LL-Q1860_%28eng%29-Grendelkhan-black.wav"
-    },
-    "road": {
-      "es": "camino / carretera",
-      "pron": "róud",
-      "frase": "The ___ to Cusco is long.",
-      "fraseEs": "El camino a Cusco es largo.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-road.ogg"
-    },
-    "long": {
-      "es": "largo",
-      "pron": "long",
-      "frase": "It is a ___ trip.",
-      "fraseEs": "Es un viaje largo.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f8/En-us-long.ogg"
-    },
-    "never": {
-      "es": "nunca",
-      "pron": "néver",
-      "frase": "I ___ smoke.",
-      "fraseEs": "Yo nunca fumo.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-never.ogg"
-    },
-    "always": {
-      "es": "siempre",
-      "pron": "ólueis",
-      "frase": "I ___ drink coffee in the morning.",
-      "fraseEs": "Siempre tomo café en la mañana.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-always.ogg"
-    },
-    "yesterday": {
-      "es": "ayer",
-      "pron": "iésterdei",
-      "frase": "___ I watched football.",
-      "fraseEs": "Ayer vi fútbol.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/4/43/En-us-yesterday.ogg"
-    },
-    "morning": {
-      "es": "mañana (temprano)",
-      "pron": "mórning",
-      "frase": "Good ___!",
-      "fraseEs": "¡Buenos días!",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/9b/En-us-morning.ogg"
-    },
-    "tomorrow": {
-      "es": "mañana (el día siguiente)",
-      "pron": "tumárou",
-      "frase": "See you ___.",
-      "fraseEs": "Nos vemos mañana.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/c/ca/En-us-tomorrow.ogg"
-    },
-    "forever": {
-      "es": "para siempre",
-      "pron": "foréver",
-      "frase": "Friends ___.",
-      "fraseEs": "Amigos para siempre.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-forever.ogg"
-    },
-    "light": {
-      "es": "luz",
-      "pron": "láit",
-      "frase": "Turn on the ___, please.",
-      "fraseEs": "Prende la luz, por favor.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/c/cf/En-us-light.ogg"
-    },
-    "fly": {
-      "es": "volar",
-      "pron": "flái",
-      "frase": "I want to ___ to Cusco.",
-      "fraseEs": "Quiero volar a Cusco.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-fly.ogg"
-    },
-    "call": {
-      "es": "llamar",
-      "pron": "kol",
-      "frase": "___ me later, please.",
-      "fraseEs": "Llámame más tarde, por favor.",
-      "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a1/En-us-call.ogg"
+    "make": {
+      "es": "hacer / ganar (dinero)",
+      "pron": "méik",
+      "frase": "We ___ money every month.",
+      "fraseEs": "Ganamos dinero cada mes."
     }
   },
   "canciones": [
     {
-      "id": "sweet-child-o-mine",
-      "titulo": "Sweet Child O' Mine",
-      "artista": "Guns N' Roses",
-      "anio": 1987,
-      "youtube": "1w7OgIMMRc4",
-      "lrclibId": 7179055,
+      "id": "can-t-buy-me-love",
+      "titulo": "Can't Buy Me Love",
+      "artista": "The Beatles",
+      "anio": 1964,
+      "youtube": "srwxJUXPHvE",
+      "lrclibId": 7353673,
       "marcas": [
         {
-          "palabra": "sweet",
-          "segundo": 67.5,
+          "palabra": "buy",
+          "segundo": 5.5,
           "porVerificar": true
         },
         {
-          "palabra": "love",
-          "segundo": 75.2,
+          "palabra": "money",
+          "segundo": 23.2,
           "porVerificar": true
         },
         {
-          "palabra": "rain",
-          "segundo": 99,
+          "palabra": "give",
+          "segundo": 28.6,
           "porVerificar": true
         }
       ]
@@ -568,13 +536,13 @@
       "lrclibId": 32065485,
       "marcas": [
         {
-          "palabra": "night",
-          "segundo": 7,
+          "palabra": "make",
+          "segundo": 23.8,
           "porVerificar": true
         },
         {
-          "palabra": "home",
-          "segundo": 18.4,
+          "palabra": "work",
+          "segundo": 27.2,
           "porVerificar": true
         },
         {
@@ -583,333 +551,93 @@
           "porVerificar": true
         },
         {
-          "palabra": "alone",
-          "segundo": 40.7,
+          "palabra": "buy",
+          "segundo": 30.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "worth",
+          "segundo": 33.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 37.4,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "man-in-the-mirror",
-      "titulo": "Man In The Mirror",
-      "artista": "Michael Jackson",
+      "id": "all-you-need-is-love",
+      "titulo": "All You Need Is Love",
+      "artista": "The Beatles",
+      "anio": 1967,
+      "youtube": "Mki34tyoCp0",
+      "lrclibId": 7599347,
+      "marcas": [
+        {
+          "palabra": "learn",
+          "segundo": 39.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "easy",
+          "segundo": 41.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 47.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "save",
+          "segundo": 52.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "welcome-to-the-jungle",
+      "titulo": "Welcome To The Jungle",
+      "artista": "Guns N' Roses",
       "anio": 1987,
-      "youtube": "Z9NYDgbKsBE",
-      "lrclibId": 7948490,
+      "youtube": "o1tj2zJ2Wvg",
+      "lrclibId": 8206680,
       "marcas": [
         {
-          "palabra": "world",
-          "segundo": 82.5,
+          "palabra": "people",
+          "segundo": 53.3,
           "porVerificar": true
         },
         {
-          "palabra": "love",
-          "segundo": 101.3,
+          "palabra": "money",
+          "segundo": 57.6,
           "porVerificar": true
         },
         {
-          "palabra": "time",
-          "segundo": 104.7,
+          "palabra": "pay",
+          "segundo": 79.1,
           "porVerificar": true
         },
         {
-          "palabra": "home",
-          "segundo": 109.8,
+          "palabra": "price",
+          "segundo": 79.1,
           "porVerificar": true
         },
         {
-          "palabra": "alone",
-          "segundo": 115.7,
+          "palabra": "free",
+          "segundo": 86.9,
           "porVerificar": true
         },
         {
-          "palabra": "heart",
-          "segundo": 120.1,
+          "palabra": "learn",
+          "segundo": 119.3,
           "porVerificar": true
         },
         {
-          "palabra": "dream",
-          "segundo": 123.8,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "billie-jean",
-      "titulo": "Billie Jean",
-      "artista": "Michael Jackson",
-      "anio": 1982,
-      "youtube": "Kr4EQDVETuA",
-      "lrclibId": 7249449,
-      "marcas": [
-        {
-          "palabra": "love",
-          "segundo": 81.6,
-          "porVerificar": true
-        },
-        {
-          "palabra": "girl",
-          "segundo": 95.6,
-          "porVerificar": true
-        },
-        {
-          "palabra": "baby",
-          "segundo": 139.6,
-          "porVerificar": true
-        },
-        {
-          "palabra": "sweet",
-          "segundo": 163.6,
-          "porVerificar": true
-        },
-        {
-          "palabra": "heart",
-          "segundo": 267,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "black-or-white",
-      "titulo": "Black Or White",
-      "artista": "Michael Jackson",
-      "anio": 1991,
-      "youtube": "YP3W-E0OamU",
-      "lrclibId": 7923597,
-      "marcas": [
-        {
-          "palabra": "baby",
-          "segundo": 23.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "girl",
-          "segundo": 25.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "believe",
-          "segundo": 29.6,
-          "porVerificar": true
-        },
-        {
-          "palabra": "tonight",
-          "segundo": 33.7,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "help",
-      "titulo": "Help!",
-      "artista": "The Beatles",
-      "anio": 1965,
-      "youtube": "N4KvafPbauw",
-      "lrclibId": 40764602,
-      "marcas": [
-        {
-          "palabra": "help",
-          "segundo": 2.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "need",
-          "segundo": 2.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "life",
-          "segundo": 55.9,
-          "porVerificar": true
-        },
-        {
-          "palabra": "feel",
-          "segundo": 65.8,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "i-want-to-hold-your-hand",
-      "titulo": "I Want To Hold Your Hand",
-      "artista": "The Beatles",
-      "anio": 1963,
-      "youtube": "v1HDt1tknTc",
-      "lrclibId": 7603099,
-      "marcas": [
-        {
-          "palabra": "hand",
-          "segundo": 22,
-          "porVerificar": true
-        },
-        {
-          "palabra": "hold",
-          "segundo": 22,
-          "porVerificar": true
-        },
-        {
-          "palabra": "feel",
-          "segundo": 58.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "touch",
-          "segundo": 58.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "happy",
-          "segundo": 58.5,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "here-comes-the-sun",
-      "titulo": "Here Comes The Sun",
-      "artista": "The Beatles",
-      "anio": 1969,
-      "youtube": "xUNqsfFUwhY",
-      "lrclibId": 7277963,
-      "marcas": [
-        {
-          "palabra": "sun",
-          "segundo": 18.3,
-          "porVerificar": true
-        },
-        {
-          "palabra": "cold",
-          "segundo": 34.2,
-          "porVerificar": true
-        },
-        {
-          "palabra": "smile",
-          "segundo": 66.1,
-          "porVerificar": true
-        },
-        {
-          "palabra": "feel",
-          "segundo": 139,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "november-rain",
-      "titulo": "November Rain",
-      "artista": "Guns N' Roses",
-      "anio": 1991,
-      "youtube": "WjFG03kS7nQ",
-      "lrclibId": 7078970,
-      "marcas": [
-        {
-          "palabra": "eyes",
-          "segundo": 77.1,
-          "porVerificar": true
-        },
-        {
-          "palabra": "hold",
-          "segundo": 89.7,
-          "porVerificar": true
-        },
-        {
-          "palabra": "feel",
-          "segundo": 94.4,
-          "porVerificar": true
-        },
-        {
-          "palabra": "cold",
-          "segundo": 118.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "need",
-          "segundo": 189.7,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "you-are-not-alone",
-      "titulo": "You Are Not Alone",
-      "artista": "Michael Jackson",
-      "anio": 1995,
-      "youtube": "FZMPtvJe0fg",
-      "lrclibId": 7950748,
-      "marcas": [
-        {
-          "palabra": "day",
-          "segundo": 12.3,
-          "porVerificar": true
-        },
-        {
-          "palabra": "cold",
-          "segundo": 42,
-          "porVerificar": true
-        },
-        {
-          "palabra": "stay",
-          "segundo": 72.3,
-          "porVerificar": true
-        },
-        {
-          "palabra": "cry",
-          "segundo": 116.9,
-          "porVerificar": true
-        },
-        {
-          "palabra": "hold",
-          "segundo": 124.3,
-          "porVerificar": true
-        },
-        {
-          "palabra": "need",
-          "segundo": 136.3,
-          "porVerificar": true
-        },
-        {
-          "palabra": "hand",
-          "segundo": 136.3,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "civil-war",
-      "titulo": "Civil War",
-      "artista": "Guns N' Roses",
-      "anio": 1991,
-      "youtube": "-ucDiz3GYrg",
-      "lrclibId": 8166454,
-      "marcas": [
-        {
-          "palabra": "young",
-          "segundo": 41.2,
-          "porVerificar": true
-        },
-        {
-          "palabra": "fear",
-          "segundo": 71.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "man",
-          "segundo": 149.9,
-          "porVerificar": true
-        },
-        {
-          "palabra": "peace",
-          "segundo": 153.4,
-          "porVerificar": true
-        },
-        {
-          "palabra": "war",
-          "segundo": 181.7,
-          "porVerificar": true
-        },
-        {
-          "palabra": "blood",
-          "segundo": 238.2,
+          "palabra": "better",
+          "segundo": 128.7,
           "porVerificar": true
         }
       ]
@@ -923,13 +651,148 @@
       "lrclibId": 2941938,
       "marcas": [
         {
-          "palabra": "city",
-          "segundo": 23,
+          "palabra": "buy",
+          "segundo": 96.8,
           "porVerificar": true
         },
         {
-          "palabra": "street",
-          "segundo": 92.3,
+          "palabra": "pay",
+          "segundo": 100.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 116.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "start",
+          "segundo": 232.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "million",
+          "segundo": 238.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "civil-war",
+      "titulo": "Civil War",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "-ucDiz3GYrg",
+      "lrclibId": 8166454,
+      "marcas": [
+        {
+          "palabra": "trust",
+          "segundo": 171.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "rich",
+          "segundo": 189.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "poor",
+          "segundo": 189.9,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "black-or-white",
+      "titulo": "Black Or White",
+      "artista": "Michael Jackson",
+      "anio": 1991,
+      "youtube": "YP3W-E0OamU",
+      "lrclibId": 7923597,
+      "marcas": [
+        {
+          "palabra": "business",
+          "segundo": 92.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "spend",
+          "segundo": 122.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "titulo": "Bad",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "-DlMoJ2V6uk",
+      "lrclibId": 12897625,
+      "marcas": [
+        {
+          "palabra": "wait",
+          "segundo": 68.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "answer",
+          "segundo": 83.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 111.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "cheap",
+          "segundo": 115.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "change",
+          "segundo": 172,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 174.1,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "we-can-work-it-out",
+      "titulo": "We Can Work It Out",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "IgRrWPdzkao",
+      "lrclibId": 22688545,
+      "marcas": [
+        {
+          "palabra": "try",
+          "segundo": 2.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 6.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "run",
+          "segundo": 13.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "work",
+          "segundo": 16.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "chance",
+          "segundo": 76.8,
           "porVerificar": true
         }
       ]
@@ -948,73 +811,448 @@
           "porVerificar": true
         },
         {
+          "palabra": "plan",
+          "segundo": 73.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "money",
+          "segundo": 91.5,
+          "porVerificar": true
+        },
+        {
           "palabra": "people",
           "segundo": 91.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "wait",
+          "segundo": 96.5,
           "porVerificar": true
         },
         {
           "palabra": "free",
           "segundo": 156.1,
           "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 156.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 165.3,
+          "porVerificar": true
         }
       ]
     },
     {
-      "id": "beat-it",
-      "titulo": "Beat It",
+      "id": "let-it-be",
+      "titulo": "Let It Be",
+      "artista": "The Beatles",
+      "anio": 1970,
+      "youtube": "atLK2RIZzWk",
+      "lrclibId": 21325669,
+      "marcas": [
+        {
+          "palabra": "people",
+          "segundo": 54.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "answer",
+          "segundo": 64.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "chance",
+          "segundo": 71.9,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "i-want-to-hold-your-hand",
+      "titulo": "I Want To Hold Your Hand",
+      "artista": "The Beatles",
+      "anio": 1963,
+      "youtube": "v1HDt1tknTc",
+      "lrclibId": 7603099,
+      "marcas": [
+        {
+          "palabra": "understand",
+          "segundo": 14.3,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "patience",
+      "titulo": "Patience",
+      "artista": "Guns N' Roses",
+      "anio": 1988,
+      "youtube": "ErvgV4P6Fzc",
+      "lrclibId": 7079066,
+      "marcas": [
+        {
+          "palabra": "sure",
+          "segundo": 72.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "work",
+          "segundo": 93.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 105.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "wait",
+          "segundo": 144.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "change",
+          "segundo": 318.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "yesterdays",
+      "titulo": "Yesterdays",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "qlX8yGufqoI",
+      "lrclibId": 7305640,
+      "marcas": [
+        {
+          "palabra": "learn",
+          "segundo": 20.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 42.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 54,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "you-could-be-mine",
+      "titulo": "You Could Be Mine",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "6Sp1bLrBAuQ",
+      "lrclibId": 7305829,
+      "marcas": [
+        {
+          "palabra": "new",
+          "segundo": 85,
+          "porVerificar": true
+        },
+        {
+          "palabra": "late",
+          "segundo": 145.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 219.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 260.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "call",
+          "segundo": 269.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "thriller",
+      "titulo": "Thriller",
       "artista": "Michael Jackson",
       "anio": 1982,
-      "youtube": "oRdxUFDoQe0",
-      "lrclibId": 7385506,
+      "youtube": "sO4vI8P88NM",
+      "lrclibId": 28655242,
       "marcas": [
         {
+          "palabra": "close",
+          "segundo": 61.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "try",
+          "segundo": 75.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 80.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "start",
+          "segundo": 83.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "save",
+          "segundo": 97.3,
+          "porVerificar": true
+        },
+        {
           "palabra": "run",
-          "segundo": 77.3,
+          "segundo": 123.6,
           "porVerificar": true
         },
         {
-          "palabra": "blood",
-          "segundo": 80.8,
+          "palabra": "chance",
+          "segundo": 155,
           "porVerificar": true
         },
         {
-          "palabra": "man",
-          "segundo": 80.8,
+          "palabra": "call",
+          "segundo": 166.6,
           "porVerificar": true
         },
         {
-          "palabra": "right",
-          "segundo": 101.3,
+          "palabra": "open",
+          "segundo": 179.5,
           "porVerificar": true
         },
         {
-          "palabra": "wrong",
-          "segundo": 101.3,
+          "palabra": "change",
+          "segundo": 200.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "share",
+          "segundo": 233.7,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "come-together",
-      "titulo": "Come Together",
-      "artista": "The Beatles",
-      "anio": 1969,
-      "youtube": "oolpPmuK2I8",
-      "lrclibId": 7798963,
+      "id": "man-in-the-mirror",
+      "titulo": "Man In The Mirror",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "Z9NYDgbKsBE",
+      "lrclibId": 7948490,
       "marcas": [
         {
-          "palabra": "old",
-          "segundo": 17.3,
+          "palabra": "change",
+          "segundo": 12.8,
           "porVerificar": true
         },
         {
-          "palabra": "free",
-          "segundo": 69.6,
+          "palabra": "make",
+          "segundo": 12.8,
           "porVerificar": true
         },
         {
-          "palabra": "right",
-          "segundo": 74.9,
+          "palabra": "follow",
+          "segundo": 59.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 83.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "close",
+          "segundo": 194.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 249,
+          "porVerificar": true
+        },
+        {
+          "palabra": "move",
+          "segundo": 275.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "workin-day-and-night",
+      "titulo": "Workin' Day And Night",
+      "artista": "Michael Jackson",
+      "anio": 1979,
+      "youtube": "5_inb06QAc0",
+      "lrclibId": 7714945,
+      "marcas": [
+        {
+          "palabra": "make",
+          "segundo": 51.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 110.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "understand",
+          "segundo": 240.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "easy",
+          "segundo": 310.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 310.6,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "here-there-and-everywhere",
+      "titulo": "Here, There And Everywhere",
+      "artista": "The Beatles",
+      "anio": 1966,
+      "youtube": "vs7U4xfkAfI",
+      "lrclibId": 7588376,
+      "marcas": [
+        {
+          "palabra": "lead",
+          "segundo": 8.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 8.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "year",
+          "segundo": 16.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "share",
+          "segundo": 76.4,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "in-my-life",
+      "titulo": "In My Life",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "ngzQTxXEcxQ",
+      "lrclibId": 7213976,
+      "marcas": [
+        {
+          "palabra": "better",
+          "segundo": 22.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "lose",
+          "segundo": 64.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "new",
+          "segundo": 69.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "people",
+          "segundo": 79,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 83.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "lucy-in-the-sky-with-diamonds",
+      "titulo": "Lucy In The Sky With Diamonds",
+      "artista": "The Beatles",
+      "anio": 1967,
+      "youtube": "aGPTfxdw_lw",
+      "lrclibId": 7265711,
+      "marcas": [
+        {
+          "palabra": "answer",
+          "segundo": 23.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "follow",
+          "segundo": 73.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "people",
+          "segundo": 80.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "grow",
+          "segundo": 92.3,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "november-rain",
+      "titulo": "November Rain",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "WjFG03kS7nQ",
+      "lrclibId": 7078970,
+      "marcas": [
+        {
+          "palabra": "change",
+          "segundo": 106.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "sure",
+          "segundo": 143.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "own",
+          "segundo": 189.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 215.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "open",
+          "segundo": 215.3,
           "porVerificar": true
         }
       ]
@@ -1028,163 +1266,463 @@
       "lrclibId": 7233272,
       "marcas": [
         {
-          "palabra": "dark",
-          "segundo": 52.5,
+          "palabra": "start",
+          "segundo": 228.8,
           "porVerificar": true
         },
         {
-          "palabra": "heaven",
-          "segundo": 58,
+          "palabra": "own",
+          "segundo": 228.8,
           "porVerificar": true
         },
         {
-          "palabra": "door",
-          "segundo": 58,
-          "porVerificar": true
-        },
-        {
-          "palabra": "black",
-          "segundo": 140.1,
-          "porVerificar": true
-        },
-        {
-          "palabra": "forever",
-          "segundo": 232,
+          "palabra": "better",
+          "segundo": 228.8,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "the-long-and-winding-road",
-      "titulo": "The Long And Winding Road",
-      "artista": "The Beatles",
-      "anio": 1970,
-      "youtube": "fR4HjTH_fTM",
-      "lrclibId": 7905400,
+      "id": "earth-song",
+      "titulo": "Earth Song",
+      "artista": "Michael Jackson",
+      "anio": 1995,
+      "youtube": "DN6It52dsmY",
+      "lrclibId": 5001166,
       "marcas": [
         {
-          "palabra": "road",
-          "segundo": 5.9,
+          "palabra": "stop",
+          "segundo": 77.2,
           "porVerificar": true
         },
         {
-          "palabra": "long",
-          "segundo": 5.9,
+          "palabra": "worth",
+          "segundo": 278.4,
           "porVerificar": true
         },
         {
-          "palabra": "door",
-          "segundo": 13.2,
+          "palabra": "trust",
+          "segundo": 295.5,
           "porVerificar": true
         },
         {
-          "palabra": "never",
-          "segundo": 22.4,
+          "palabra": "free",
+          "segundo": 323.2,
           "porVerificar": true
         },
         {
-          "palabra": "always",
-          "segundo": 36.7,
+          "palabra": "give",
+          "segundo": 365.2,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "yesterday",
-      "titulo": "Yesterday",
-      "artista": "The Beatles",
-      "anio": 1965,
-      "youtube": "NrgmdOz227I",
-      "lrclibId": 7227347,
+      "id": "will-you-be-there",
+      "titulo": "Will You Be There",
+      "artista": "Michael Jackson",
+      "anio": 1991,
+      "youtube": "jQY_QL_wvQU",
+      "lrclibId": 7950506,
       "marcas": [
         {
-          "palabra": "yesterday",
-          "segundo": 3.9,
+          "palabra": "control",
+          "segundo": 118.8,
           "porVerificar": true
         },
         {
-          "palabra": "long",
-          "segundo": 58.3,
+          "palabra": "lead",
+          "segundo": 141.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "free",
+          "segundo": 147.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "save",
+          "segundo": 164.5,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "blackbird",
-      "titulo": "Blackbird",
-      "artista": "The Beatles",
-      "anio": 1968,
-      "youtube": "Man4Xw8Xypo",
-      "lrclibId": 8034540,
-      "marcas": [
-        {
-          "palabra": "fly",
-          "segundo": 13.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "dark",
-          "segundo": 61,
-          "porVerificar": true
-        },
-        {
-          "palabra": "black",
-          "segundo": 61,
-          "porVerificar": true
-        },
-        {
-          "palabra": "light",
-          "segundo": 61,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "i-just-can-t-stop-loving-you",
-      "titulo": "I Just Can't Stop Loving You",
+      "id": "the-way-you-make-me-feel",
+      "titulo": "The Way You Make Me Feel",
       "artista": "Michael Jackson",
       "anio": 1987,
-      "youtube": "GAmVuYEeSSg",
-      "lrclibId": 7084062,
+      "youtube": "VtM-rHPwN7o",
+      "lrclibId": 8008386,
       "marcas": [
         {
-          "palabra": "call",
-          "segundo": 43.2,
+          "palabra": "give",
+          "segundo": 45.3,
           "porVerificar": true
         },
         {
-          "palabra": "morning",
+          "palabra": "make",
+          "segundo": 71.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "buy",
+          "segundo": 104.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 104.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "promise",
+          "segundo": 112.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "business",
+          "segundo": 205.6,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "beat-it",
+      "titulo": "Beat It",
+      "artista": "Michael Jackson",
+      "anio": 1982,
+      "youtube": "oRdxUFDoQe0",
+      "lrclibId": 7385506,
+      "marcas": [
+        {
+          "palabra": "better",
+          "segundo": 66.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "run",
+          "segundo": 77.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "fair",
+          "segundo": 132.4,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "off-the-wall",
+      "titulo": "Off The Wall",
+      "artista": "Michael Jackson",
+      "anio": 1979,
+      "youtube": "_BfcRjZn6y4",
+      "lrclibId": 12900021,
+      "marcas": [
+        {
+          "palabra": "people",
+          "segundo": 43.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "chance",
+          "segundo": 85.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "rules",
+          "segundo": 130.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 155.9,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "hey-jude",
+      "titulo": "Hey Jude",
+      "artista": "The Beatles",
+      "anio": 1968,
+      "youtube": "mQER0A0ej0M",
+      "lrclibId": 7603058,
+      "marcas": [
+        {
+          "palabra": "make",
+          "segundo": 6.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 13,
+          "porVerificar": true
+        },
+        {
+          "palabra": "start",
+          "segundo": 25.2,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "come-together",
+      "titulo": "Come Together",
+      "artista": "The Beatles",
+      "anio": 1969,
+      "youtube": "oolpPmuK2I8",
+      "lrclibId": 7798963,
+      "marcas": [
+        {
+          "palabra": "free",
+          "segundo": 69.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "early",
+          "segundo": 156,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "day-tripper",
+      "titulo": "Day Tripper",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "2IbPn5j2YKk",
+      "lrclibId": 7602879,
+      "marcas": [
+        {
+          "palabra": "easy",
+          "segundo": 25.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "big",
           "segundo": 45.6,
           "porVerificar": true
-        },
+        }
+      ]
+    },
+    {
+      "id": "got-to-get-you-into-my-life",
+      "titulo": "Got To Get You Into My Life",
+      "artista": "The Beatles",
+      "anio": 1966,
+      "youtube": "r95-7zfgtLw",
+      "lrclibId": 7588229,
+      "marcas": [
         {
-          "palabra": "heaven",
-          "segundo": 52.7,
+          "palabra": "run",
+          "segundo": 36.6,
           "porVerificar": true
         },
         {
-          "palabra": "long",
-          "segundo": 67.3,
+          "palabra": "meet",
+          "segundo": 48.2,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "nightrain",
+      "titulo": "Nightrain",
+      "artista": "Guns N' Roses",
+      "anio": 1987,
+      "youtube": "VMDljoM5JFI",
+      "lrclibId": 7295494,
+      "marcas": [
+        {
+          "palabra": "make",
+          "segundo": 42.4,
           "porVerificar": true
         },
         {
-          "palabra": "forever",
-          "segundo": 69.5,
+          "palabra": "chance",
+          "segundo": 45.8,
           "porVerificar": true
         },
         {
-          "palabra": "tomorrow",
-          "segundo": 199,
+          "palabra": "money",
+          "segundo": 62.3,
           "porVerificar": true
         },
         {
-          "palabra": "yesterday",
-          "segundo": 203.5,
+          "palabra": "late",
+          "segundo": 64.8,
           "porVerificar": true
         },
         {
-          "palabra": "always",
-          "segundo": 213.3,
+          "palabra": "card",
+          "segundo": 68.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "learn",
+          "segundo": 100.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "ready",
+          "segundo": 100.4,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "think-about-you",
+      "titulo": "Think About You",
+      "artista": "Guns N' Roses",
+      "anio": 1987,
+      "youtube": "UPlP54CS0eo",
+      "lrclibId": 8180734,
+      "marcas": [
+        {
+          "palabra": "best",
+          "segundo": 29.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "dead-horse",
+      "titulo": "Dead Horse",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "AWEZw7Ka4cw",
+      "lrclibId": 7263853,
+      "marcas": [
+        {
+          "palabra": "share",
+          "segundo": 16,
+          "porVerificar": true
+        },
+        {
+          "palabra": "understand",
+          "segundo": 45.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "worth",
+          "segundo": 70.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "change",
+          "segundo": 82.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "small",
+          "segundo": 108.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "call",
+          "segundo": 147,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "dirty-diana",
+      "titulo": "Dirty Diana",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "yUi_S6YWjZw",
+      "lrclibId": 7243965,
+      "marcas": [
+        {
+          "palabra": "make",
+          "segundo": 34.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "move",
+          "segundo": 37.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "start",
+          "segundo": 57.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "promise",
+          "segundo": 105.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "call",
+          "segundo": 191,
+          "porVerificar": true
+        },
+        {
+          "palabra": "phone",
+          "segundo": 191,
+          "porVerificar": true
+        },
+        {
+          "palabra": "key",
+          "segundo": 204,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "speed-demon",
+      "titulo": "Speed Demon",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "MCE5MfEnVXw",
+      "lrclibId": 4679707,
+      "marcas": [
+        {
+          "palabra": "lead",
+          "segundo": 44.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 66.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "future",
+          "segundo": 104.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "save",
+          "segundo": 108.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "own",
+          "segundo": 108.3,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "liberian-girl",
+      "titulo": "Liberian Girl",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "7UoONw5ABpE",
+      "lrclibId": 5245888,
+      "marcas": [
+        {
+          "palabra": "new",
+          "segundo": 48.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "wait",
+          "segundo": 158.5,
           "porVerificar": true
         }
       ]

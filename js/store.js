@@ -5,11 +5,15 @@
   function leer(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function escribir(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
+  // Usa los cambios del editor guardados en el celular, salvo que el archivo publicado sea una versión más nueva.
   async function cargarDatos() {
     const local = leer(K_DATOS);
-    if (local && validar(local) === '') return local;
-    const r = await fetch('data/canciones.json', { cache: 'no-cache' });
-    return r.json();
+    let remoto = null;
+    try { remoto = await (await fetch('data/canciones.json', { cache: 'no-cache' })).json(); } catch (e) {}
+    if (local && validar(local) === '' && (!remoto || (local.version || 1) >= (remoto.version || 1))) return local;
+    if (local && remoto) localStorage.removeItem(K_DATOS);
+    if (!remoto) throw new Error('sin datos');
+    return remoto;
   }
 
   // Devuelve '' si está bien, o el problema en texto.

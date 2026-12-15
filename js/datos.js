@@ -2,7 +2,7 @@
 // Si entiende, el siguiente es un poco más difícil. Si no, ese mismo dato se repite al día siguiente.
 (function (g) {
   const { esc } = App;
-  const TEMAS = { futbol: '⚽ Fútbol', tecnologia: '💻 Tecnología', historia: '📜 Historia' };
+  const TEMAS = { negocios: '💼 Negocios', futbol: '⚽ Fútbol', tecnologia: '💻 Tecnología', historia: '📜 Historia' };
   const SEGUIDOS_PARA_SUBIR = 2; // dos "sí" seguidos = sube un nivel
   let DATOS = null;
 
@@ -35,7 +35,8 @@
     try { await cargar(); } catch (e) { return App.pintar(`<p class="tarjeta">No se pudieron cargar los datos. Revisa tu internet.</p><button class="btn btn-grande btn-ter" data-ir="inicio">⬅ Volver</button>`); }
     if (App.pantalla !== 'dato') return;
     const L = estado();
-    if (!L.hoy || L.hoy.fecha !== SRS.hoy()) { L.hoy = { fecha: SRS.hoy(), id: siguiente(L), leido: false }; App.guardar(); }
+    for (const k of Object.keys(L.vistos)) if (!DATOS.some(d => d.id === k)) delete L.vistos[k]; // datos que ya no existen
+    if (!L.hoy || L.hoy.fecha !== SRS.hoy() || !DATOS.some(d => d.id === L.hoy.id)) { L.hoy = { fecha: SRS.hoy(), id: siguiente(L), leido: false }; App.guardar(); }
     const id = idExtra || L.hoy.id;
     const d = DATOS.find(x => x.id === id) || DATOS[0];
     const repetido = L.vistos[d.id] && !L.vistos[d.id].entendio;

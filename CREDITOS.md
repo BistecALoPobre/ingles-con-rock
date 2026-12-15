@@ -1,6 +1,6 @@
 # Créditos
 
-**Audios de palabras:** grabaciones de voz humana de [Wikimedia Commons](https://commons.wikimedia.org/), reproducidas directamente desde Wikimedia.
+**Audios de palabras:** grabaciones de voz humana de [Wikimedia Commons](https://commons.wikimedia.org/), reproducidas directamente desde Wikimedia. Para las palabras que no están en esta tabla, la app busca en Commons el archivo «En-us-<palabra>.ogg» (o el que indica Wikcionario) y, si no existe, usa la voz del celular.
 
 | Palabra | Archivo | Autor | Licencia |
 |---|---|---|---|
