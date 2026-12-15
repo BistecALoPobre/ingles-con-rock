@@ -1,69 +1,149 @@
 {
-  "version": 2,
-  "nota": "Palabras de negocios. Sin letras de canciones: la app baja la letra sincronizada en vivo desde lrclib.net (lrclibId) y no la guarda. \"marcas\" = respaldo sin internet: palabra + segundo. Audios: Wikimedia Commons (ver CREDITOS.md); si una palabra no tiene \"audio\", la app busca En-us-<palabra>.ogg en Commons o usa la voz del celular.",
+  "version": 3,
+  "nota": "Palabras de negocios en temas. La app enseña de a 5 palabras: muestra solo las canciones que tienen esas palabras y, al aprender una, se abre la siguiente. Sin letras: la app baja la letra sincronizada en vivo (lrclibId). \"marcas\" = respaldo sin internet. \"semanas\" = temas en orden.",
   "semanas": [
     {
       "numero": 1,
       "titulo": "Dinero y compras",
       "palabras": [
-        "money",
-        "buy",
-        "pay",
+        "give",
+        "keep",
         "free",
-        "price",
-        "worth",
+        "money",
         "save",
+        "buy",
+        "worth",
+        "pay",
+        "million",
+        "business",
+        "price",
         "spend",
         "cheap",
         "rich",
-        "poor",
-        "million",
-        "business",
-        "give",
-        "keep"
+        "poor"
       ],
       "canciones": [
-        "can-t-buy-me-love",
-        "a-hard-day-s-night",
         "all-you-need-is-love",
-        "welcome-to-the-jungle",
+        "can-t-buy-me-love",
+        "come-together",
+        "a-hard-day-s-night",
+        "ticket-to-ride",
+        "the-long-and-winding-road",
+        "blackbird",
+        "penny-lane",
+        "across-the-universe",
+        "and-i-love-her",
+        "revolution",
+        "we-can-work-it-out",
+        "two-of-us",
+        "november-rain",
         "paradise-city",
+        "welcome-to-the-jungle",
         "civil-war",
+        "estranged",
+        "you-could-be-mine",
+        "yesterdays",
+        "nightrain",
+        "dead-horse",
+        "don-t-damn-me",
+        "breakdown",
+        "thriller",
         "black-or-white",
-        "bad"
+        "heal-the-world",
+        "bad",
+        "don-t-stop-til-you-get-enough",
+        "the-way-you-make-me-feel",
+        "earth-song",
+        "they-don-t-care-about-us",
+        "will-you-be-there",
+        "i-just-can-t-stop-loving-you",
+        "wanna-be-startin-somethin",
+        "p-y-t-pretty-young-thing",
+        "speed-demon",
+        "leave-me-alone",
+        "jam",
+        "childhood",
+        "butterflies",
+        "workin-day-and-night",
+        "baby-be-mine",
+        "the-girl-is-mine"
       ]
     },
     {
       "numero": 2,
       "titulo": "El trabajo",
       "palabras": [
-        "work",
-        "try",
-        "easy",
-        "start",
         "stop",
-        "plan",
-        "learn",
+        "change",
+        "try",
+        "start",
         "understand",
-        "answer",
         "call",
         "wait",
-        "late",
+        "learn",
+        "easy",
+        "answer",
         "chance",
-        "change",
-        "close"
+        "close",
+        "work",
+        "late",
+        "plan"
       ],
       "canciones": [
-        "we-can-work-it-out",
-        "revolution",
         "let-it-be",
+        "hey-jude",
+        "yesterday",
+        "all-you-need-is-love",
+        "in-my-life",
         "i-want-to-hold-your-hand",
+        "a-hard-day-s-night",
+        "hello-goodbye",
+        "michelle",
+        "all-my-loving",
+        "blackbird",
+        "penny-lane",
+        "strawberry-fields-forever",
+        "across-the-universe",
+        "revolution",
+        "with-a-little-help-from-my-friends",
+        "lucy-in-the-sky-with-diamonds",
+        "day-tripper",
+        "we-can-work-it-out",
+        "november-rain",
+        "paradise-city",
+        "welcome-to-the-jungle",
         "patience",
-        "yesterdays",
+        "knockin-on-heaven-s-door",
+        "estranged",
         "you-could-be-mine",
+        "yesterdays",
+        "nightrain",
+        "dead-horse",
+        "don-t-damn-me",
+        "breakdown",
         "thriller",
         "man-in-the-mirror",
-        "workin-day-and-night"
+        "heal-the-world",
+        "bad",
+        "don-t-stop-til-you-get-enough",
+        "rock-with-you",
+        "you-are-not-alone",
+        "earth-song",
+        "dirty-diana",
+        "i-just-can-t-stop-loving-you",
+        "off-the-wall",
+        "wanna-be-startin-somethin",
+        "p-y-t-pretty-young-thing",
+        "liberian-girl",
+        "speed-demon",
+        "leave-me-alone",
+        "jam",
+        "childhood",
+        "she-s-out-of-my-life",
+        "butterflies",
+        "workin-day-and-night",
+        "baby-be-mine",
+        "the-girl-is-mine"
       ]
     },
     {
@@ -72,64 +152,203 @@
       "palabras": [
         "people",
         "share",
+        "own",
         "lead",
-        "follow",
-        "trust",
-        "control",
         "promise",
         "fair",
-        "rules",
-        "own",
-        "sure",
         "open",
+        "follow",
+        "trust",
+        "sure",
         "grow",
+        "control",
+        "rules",
         "year",
         "lose"
       ],
       "canciones": [
-        "here-there-and-everywhere",
+        "let-it-be",
+        "something",
         "in-my-life",
+        "eleanor-rigby",
+        "she-loves-you",
+        "the-long-and-winding-road",
+        "penny-lane",
+        "across-the-universe",
+        "here-there-and-everywhere",
+        "revolution",
+        "with-a-little-help-from-my-friends",
         "lucy-in-the-sky-with-diamonds",
         "november-rain",
+        "welcome-to-the-jungle",
+        "don-t-cry",
+        "patience",
         "knockin-on-heaven-s-door",
-        "earth-song",
-        "will-you-be-there",
-        "the-way-you-make-me-feel",
+        "civil-war",
+        "estranged",
+        "dead-horse",
+        "don-t-damn-me",
+        "breakdown",
+        "so-fine",
+        "billie-jean",
         "beat-it",
-        "off-the-wall"
+        "thriller",
+        "man-in-the-mirror",
+        "heal-the-world",
+        "rock-with-you",
+        "the-way-you-make-me-feel",
+        "earth-song",
+        "they-don-t-care-about-us",
+        "dirty-diana",
+        "will-you-be-there",
+        "off-the-wall",
+        "speed-demon",
+        "jam",
+        "childhood",
+        "baby-be-mine",
+        "the-girl-is-mine"
       ]
     },
     {
       "numero": 4,
       "titulo": "Futuro y metas",
       "palabras": [
-        "future",
+        "make",
         "better",
-        "best",
+        "run",
         "new",
+        "future",
         "big",
+        "key",
+        "move",
+        "best",
         "small",
         "phone",
-        "key",
         "early",
         "ready",
-        "move",
-        "run",
         "card",
-        "meet",
-        "make"
+        "meet"
       ],
       "canciones": [
         "hey-jude",
+        "all-you-need-is-love",
+        "in-my-life",
+        "love-me-do",
         "come-together",
+        "a-hard-day-s-night",
+        "michelle",
+        "across-the-universe",
+        "here-there-and-everywhere",
+        "revolution",
+        "with-a-little-help-from-my-friends",
         "day-tripper",
+        "we-can-work-it-out",
         "got-to-get-you-into-my-life",
+        "two-of-us",
+        "welcome-to-the-jungle",
+        "patience",
+        "knockin-on-heaven-s-door",
+        "estranged",
+        "you-could-be-mine",
+        "yesterdays",
         "nightrain",
         "think-about-you",
         "dead-horse",
+        "don-t-damn-me",
+        "breakdown",
+        "so-fine",
+        "beat-it",
+        "thriller",
+        "man-in-the-mirror",
+        "heal-the-world",
+        "bad",
+        "don-t-stop-til-you-get-enough",
+        "the-way-you-make-me-feel",
         "dirty-diana",
+        "off-the-wall",
+        "wanna-be-startin-somethin",
+        "p-y-t-pretty-young-thing",
+        "liberian-girl",
         "speed-demon",
-        "liberian-girl"
+        "leave-me-alone",
+        "jam",
+        "butterflies",
+        "workin-day-and-night",
+        "baby-be-mine"
+      ]
+    },
+    {
+      "numero": 5,
+      "titulo": "Más palabras útiles",
+      "palabras": [
+        "take",
+        "world",
+        "hard",
+        "fire",
+        "line",
+        "street",
+        "paper",
+        "city",
+        "slow",
+        "power",
+        "choice",
+        "number"
+      ],
+      "canciones": [
+        "let-it-be",
+        "hey-jude",
+        "come-together",
+        "a-hard-day-s-night",
+        "nowhere-man",
+        "blackbird",
+        "penny-lane",
+        "strawberry-fields-forever",
+        "across-the-universe",
+        "good-day-sunshine",
+        "revolution",
+        "lucy-in-the-sky-with-diamonds",
+        "i-feel-fine",
+        "two-of-us",
+        "november-rain",
+        "paradise-city",
+        "welcome-to-the-jungle",
+        "don-t-cry",
+        "patience",
+        "knockin-on-heaven-s-door",
+        "civil-war",
+        "estranged",
+        "you-could-be-mine",
+        "nightrain",
+        "dead-horse",
+        "don-t-damn-me",
+        "breakdown",
+        "so-fine",
+        "billie-jean",
+        "beat-it",
+        "thriller",
+        "man-in-the-mirror",
+        "heal-the-world",
+        "bad",
+        "don-t-stop-til-you-get-enough",
+        "rock-with-you",
+        "you-are-not-alone",
+        "human-nature",
+        "earth-song",
+        "dirty-diana",
+        "will-you-be-there",
+        "i-just-can-t-stop-loving-you",
+        "off-the-wall",
+        "wanna-be-startin-somethin",
+        "p-y-t-pretty-young-thing",
+        "liberian-girl",
+        "another-part-of-me",
+        "speed-demon",
+        "leave-me-alone",
+        "jam",
+        "childhood",
+        "butterflies",
+        "baby-be-mine",
+        "the-girl-is-mine"
       ]
     }
   ],
@@ -499,70 +718,160 @@
       "pron": "méik",
       "frase": "We ___ money every month.",
       "fraseEs": "Ganamos dinero cada mes."
+    },
+    "take": {
+      "es": "tomar / llevar",
+      "pron": "téik",
+      "frase": "___ this box to the office, please.",
+      "fraseEs": "Lleva esta caja a la oficina, por favor."
+    },
+    "world": {
+      "es": "mundo",
+      "pron": "uérld",
+      "frase": "We sell to the whole ___.",
+      "fraseEs": "Vendemos a todo el mundo.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fb/En-us-world.oga"
+    },
+    "hard": {
+      "es": "difícil / duro",
+      "pron": "jard",
+      "frase": "It was a ___ year for the company.",
+      "fraseEs": "Fue un año difícil para la empresa."
+    },
+    "line": {
+      "es": "fila / línea",
+      "pron": "láin",
+      "frase": "There is a long ___ at the bank.",
+      "fraseEs": "Hay una fila larga en el banco."
+    },
+    "fire": {
+      "es": "despedir (del trabajo) / fuego",
+      "pron": "fáier",
+      "frase": "The boss had to ___ two workers.",
+      "fraseEs": "El jefe tuvo que despedir a dos trabajadores."
+    },
+    "paper": {
+      "es": "papel / documento",
+      "pron": "péiper",
+      "frase": "Sign this ___, please.",
+      "fraseEs": "Firma este documento, por favor."
+    },
+    "slow": {
+      "es": "lento",
+      "pron": "slóu",
+      "frase": "Business is ___ in January.",
+      "fraseEs": "El negocio está lento en enero."
+    },
+    "street": {
+      "es": "calle",
+      "pron": "estrít",
+      "frase": "Our store is on the main ___.",
+      "fraseEs": "Nuestra tienda está en la calle principal.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-street.ogg"
+    },
+    "city": {
+      "es": "ciudad",
+      "pron": "síti",
+      "frase": "We have clients in every ___.",
+      "fraseEs": "Tenemos clientes en cada ciudad.",
+      "audio": "https://upload.wikimedia.org/wikipedia/commons/9/92/En-us-city.ogg"
+    },
+    "number": {
+      "es": "número",
+      "pron": "námber",
+      "frase": "What is your order ___?",
+      "fraseEs": "¿Cuál es su número de pedido?"
+    },
+    "power": {
+      "es": "poder / energía / luz",
+      "pron": "páuer",
+      "frase": "The ___ went out at the factory.",
+      "fraseEs": "Se fue la luz en la fábrica."
+    },
+    "choice": {
+      "es": "opción / elección",
+      "pron": "chóis",
+      "frase": "You have a ___: cash or card.",
+      "fraseEs": "Tienes una opción: efectivo o tarjeta."
     }
   },
   "canciones": [
     {
-      "id": "can-t-buy-me-love",
-      "titulo": "Can't Buy Me Love",
+      "id": "let-it-be",
+      "titulo": "Let It Be",
       "artista": "The Beatles",
-      "anio": 1964,
-      "youtube": "srwxJUXPHvE",
-      "lrclibId": 7353673,
+      "anio": 1970,
+      "youtube": "atLK2RIZzWk",
+      "lrclibId": 21325669,
       "marcas": [
         {
-          "palabra": "buy",
-          "segundo": 5.5,
+          "palabra": "people",
+          "segundo": 54.7,
           "porVerificar": true
         },
         {
-          "palabra": "money",
-          "segundo": 23.2,
+          "palabra": "world",
+          "segundo": 58.3,
           "porVerificar": true
         },
         {
-          "palabra": "give",
-          "segundo": 28.6,
+          "palabra": "answer",
+          "segundo": 64.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "chance",
+          "segundo": 71.9,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "a-hard-day-s-night",
-      "titulo": "A Hard Day's Night",
+      "id": "hey-jude",
+      "titulo": "Hey Jude",
       "artista": "The Beatles",
-      "anio": 1964,
-      "youtube": "zx2TFk0vh1I",
-      "lrclibId": 32065485,
+      "anio": 1968,
+      "youtube": "mQER0A0ej0M",
+      "lrclibId": 7603058,
       "marcas": [
         {
           "palabra": "make",
-          "segundo": 23.8,
+          "segundo": 6.2,
           "porVerificar": true
         },
         {
-          "palabra": "work",
-          "segundo": 27.2,
+          "palabra": "better",
+          "segundo": 13,
           "porVerificar": true
         },
         {
-          "palabra": "money",
-          "segundo": 30.8,
+          "palabra": "take",
+          "segundo": 13,
           "porVerificar": true
         },
         {
-          "palabra": "buy",
-          "segundo": 30.8,
+          "palabra": "start",
+          "segundo": 25.2,
           "porVerificar": true
         },
         {
-          "palabra": "worth",
-          "segundo": 33.8,
+          "palabra": "world",
+          "segundo": 66.3,
           "porVerificar": true
-        },
+        }
+      ]
+    },
+    {
+      "id": "yesterday",
+      "titulo": "Yesterday",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "NrgmdOz227I",
+      "lrclibId": 7227347,
+      "marcas": [
         {
-          "palabra": "give",
-          "segundo": 37.4,
+          "palabra": "easy",
+          "segundo": 66,
           "porVerificar": true
         }
       ]
@@ -598,201 +907,496 @@
       ]
     },
     {
-      "id": "welcome-to-the-jungle",
-      "titulo": "Welcome To The Jungle",
-      "artista": "Guns N' Roses",
-      "anio": 1987,
-      "youtube": "o1tj2zJ2Wvg",
-      "lrclibId": 8206680,
+      "id": "something",
+      "titulo": "Something",
+      "artista": "The Beatles",
+      "anio": 1969,
+      "youtube": "VWO3nEuWo4k",
+      "lrclibId": 22737082,
       "marcas": [
         {
+          "palabra": "grow",
+          "segundo": 80.2,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "in-my-life",
+      "titulo": "In My Life",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "ngzQTxXEcxQ",
+      "lrclibId": 7213976,
+      "marcas": [
+        {
+          "palabra": "better",
+          "segundo": 22.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "lose",
+          "segundo": 64.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "new",
+          "segundo": 69.3,
+          "porVerificar": true
+        },
+        {
           "palabra": "people",
-          "segundo": 53.3,
+          "segundo": 79,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 83.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "can-t-buy-me-love",
+      "titulo": "Can't Buy Me Love",
+      "artista": "The Beatles",
+      "anio": 1964,
+      "youtube": "srwxJUXPHvE",
+      "lrclibId": 7353673,
+      "marcas": [
+        {
+          "palabra": "buy",
+          "segundo": 5.5,
           "porVerificar": true
         },
         {
           "palabra": "money",
-          "segundo": 57.6,
+          "segundo": 23.2,
           "porVerificar": true
         },
         {
-          "palabra": "pay",
-          "segundo": 79.1,
+          "palabra": "give",
+          "segundo": 28.6,
           "porVerificar": true
-        },
+        }
+      ]
+    },
+    {
+      "id": "love-me-do",
+      "titulo": "Love Me Do",
+      "artista": "The Beatles",
+      "anio": 1962,
+      "youtube": "0pGOFX1D_jg",
+      "lrclibId": 20570736,
+      "marcas": [
         {
-          "palabra": "price",
-          "segundo": 79.1,
+          "palabra": "new",
+          "segundo": 62.7,
           "porVerificar": true
-        },
+        }
+      ]
+    },
+    {
+      "id": "i-want-to-hold-your-hand",
+      "titulo": "I Want To Hold Your Hand",
+      "artista": "The Beatles",
+      "anio": 1963,
+      "youtube": "v1HDt1tknTc",
+      "lrclibId": 7603099,
+      "marcas": [
+        {
+          "palabra": "understand",
+          "segundo": 14.3,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "come-together",
+      "titulo": "Come Together",
+      "artista": "The Beatles",
+      "anio": 1969,
+      "youtube": "oolpPmuK2I8",
+      "lrclibId": 7798963,
+      "marcas": [
         {
           "palabra": "free",
-          "segundo": 86.9,
+          "segundo": 69.6,
           "porVerificar": true
         },
         {
-          "palabra": "learn",
-          "segundo": 119.3,
+          "palabra": "early",
+          "segundo": 156,
           "porVerificar": true
         },
         {
-          "palabra": "better",
-          "segundo": 128.7,
+          "palabra": "hard",
+          "segundo": 173.8,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "paradise-city",
-      "titulo": "Paradise City",
-      "artista": "Guns N' Roses",
-      "anio": 1987,
-      "youtube": "2Ou85hM1xm8",
-      "lrclibId": 2941938,
+      "id": "a-hard-day-s-night",
+      "titulo": "A Hard Day's Night",
+      "artista": "The Beatles",
+      "anio": 1964,
+      "youtube": "zx2TFk0vh1I",
+      "lrclibId": 32065485,
       "marcas": [
         {
-          "palabra": "buy",
-          "segundo": 96.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "pay",
-          "segundo": 100.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "keep",
-          "segundo": 116.7,
-          "porVerificar": true
-        },
-        {
-          "palabra": "start",
-          "segundo": 232.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "million",
-          "segundo": 238.5,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "civil-war",
-      "titulo": "Civil War",
-      "artista": "Guns N' Roses",
-      "anio": 1991,
-      "youtube": "-ucDiz3GYrg",
-      "lrclibId": 8166454,
-      "marcas": [
-        {
-          "palabra": "trust",
-          "segundo": 171.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "rich",
-          "segundo": 189.9,
-          "porVerificar": true
-        },
-        {
-          "palabra": "poor",
-          "segundo": 189.9,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "black-or-white",
-      "titulo": "Black Or White",
-      "artista": "Michael Jackson",
-      "anio": 1991,
-      "youtube": "YP3W-E0OamU",
-      "lrclibId": 7923597,
-      "marcas": [
-        {
-          "palabra": "business",
-          "segundo": 92.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "spend",
-          "segundo": 122.5,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "bad",
-      "titulo": "Bad",
-      "artista": "Michael Jackson",
-      "anio": 1987,
-      "youtube": "-DlMoJ2V6uk",
-      "lrclibId": 12897625,
-      "marcas": [
-        {
-          "palabra": "wait",
-          "segundo": 68.4,
-          "porVerificar": true
-        },
-        {
-          "palabra": "answer",
-          "segundo": 83.6,
+          "palabra": "hard",
+          "segundo": 7,
           "porVerificar": true
         },
         {
           "palabra": "make",
-          "segundo": 111.3,
+          "segundo": 23.8,
           "porVerificar": true
         },
         {
-          "palabra": "cheap",
-          "segundo": 115.5,
+          "palabra": "work",
+          "segundo": 27.2,
           "porVerificar": true
         },
         {
-          "palabra": "change",
-          "segundo": 172,
+          "palabra": "money",
+          "segundo": 30.8,
           "porVerificar": true
         },
         {
-          "palabra": "better",
-          "segundo": 174.1,
+          "palabra": "buy",
+          "segundo": 30.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "worth",
+          "segundo": 33.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 37.4,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "we-can-work-it-out",
-      "titulo": "We Can Work It Out",
+      "id": "eleanor-rigby",
+      "titulo": "Eleanor Rigby",
       "artista": "The Beatles",
-      "anio": 1965,
-      "youtube": "IgRrWPdzkao",
-      "lrclibId": 22688545,
+      "anio": 1966,
+      "youtube": "6gluNoLVKiQ",
+      "lrclibId": 7997068,
       "marcas": [
         {
-          "palabra": "try",
-          "segundo": 2.3,
+          "palabra": "people",
+          "segundo": 6.9,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "hello-goodbye",
+      "titulo": "Hello, Goodbye",
+      "artista": "The Beatles",
+      "anio": 1967,
+      "youtube": "P2C3f0Atcoo",
+      "lrclibId": 22325640,
+      "marcas": [
+        {
+          "palabra": "stop",
+          "segundo": 12.1,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "michelle",
+      "titulo": "Michelle",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "WoBLi5eE-wY",
+      "lrclibId": 7963055,
+      "marcas": [
+        {
+          "palabra": "understand",
+          "segundo": 51.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 73,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "ticket-to-ride",
+      "titulo": "Ticket To Ride",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "UHsN9d4FTVI",
+      "lrclibId": 7591580,
+      "marcas": [
+        {
+          "palabra": "free",
+          "segundo": 48.4,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "she-loves-you",
+      "titulo": "She Loves You",
+      "artista": "The Beatles",
+      "anio": 1963,
+      "youtube": "nGbWU8S3vzs",
+      "lrclibId": 7112218,
+      "marcas": [
+        {
+          "palabra": "fair",
+          "segundo": 82.2,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "all-my-loving",
+      "titulo": "All My Loving",
+      "artista": "The Beatles",
+      "anio": 1963,
+      "youtube": "TSpiwK5fig0",
+      "lrclibId": 7587169,
+      "marcas": [
+        {
+          "palabra": "close",
+          "segundo": 3.4,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "nowhere-man",
+      "titulo": "Nowhere Man",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "RiTwf45cH6M",
+      "lrclibId": 7963547,
+      "marcas": [
+        {
+          "palabra": "world",
+          "segundo": 46.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 86.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "the-long-and-winding-road",
+      "titulo": "The Long And Winding Road",
+      "artista": "The Beatles",
+      "anio": 1970,
+      "youtube": "fR4HjTH_fTM",
+      "lrclibId": 7905400,
+      "marcas": [
+        {
+          "palabra": "lead",
+          "segundo": 42.7,
           "porVerificar": true
         },
         {
           "palabra": "keep",
-          "segundo": 6.9,
+          "segundo": 196.5,
           "porVerificar": true
-        },
+        }
+      ]
+    },
+    {
+      "id": "blackbird",
+      "titulo": "Blackbird",
+      "artista": "The Beatles",
+      "anio": 1968,
+      "youtube": "Man4Xw8Xypo",
+      "lrclibId": 8034540,
+      "marcas": [
         {
-          "palabra": "run",
+          "palabra": "learn",
           "segundo": 13.8,
           "porVerificar": true
         },
         {
-          "palabra": "work",
-          "segundo": 16.1,
+          "palabra": "take",
+          "segundo": 13.8,
           "porVerificar": true
         },
         {
-          "palabra": "chance",
-          "segundo": 76.8,
+          "palabra": "free",
+          "segundo": 45.1,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "penny-lane",
+      "titulo": "Penny Lane",
+      "artista": "The Beatles",
+      "anio": 1967,
+      "youtube": "z7syIxQCquo",
+      "lrclibId": 7114595,
+      "marcas": [
+        {
+          "palabra": "people",
+          "segundo": 12.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 17,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 63,
+          "porVerificar": true
+        },
+        {
+          "palabra": "fire",
+          "segundo": 63,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "strawberry-fields-forever",
+      "titulo": "Strawberry Fields Forever",
+      "artista": "The Beatles",
+      "anio": 1967,
+      "youtube": "44GB53rnI3c",
+      "lrclibId": 28950949,
+      "marcas": [
+        {
+          "palabra": "take",
+          "segundo": 13.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "easy",
+          "segundo": 38.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 47.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "across-the-universe",
+      "titulo": "Across The Universe",
+      "artista": "The Beatles",
+      "anio": 1970,
+      "youtube": "90M60PzmxEE",
+      "lrclibId": 8525661,
+      "marcas": [
+        {
+          "palabra": "paper",
+          "segundo": 15.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "change",
+          "segundo": 50.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
+          "segundo": 50.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "million",
+          "segundo": 75.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "call",
+          "segundo": 81.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 95.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "open",
+          "segundo": 140.4,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "here-there-and-everywhere",
+      "titulo": "Here, There And Everywhere",
+      "artista": "The Beatles",
+      "anio": 1966,
+      "youtube": "vs7U4xfkAfI",
+      "lrclibId": 7588376,
+      "marcas": [
+        {
+          "palabra": "lead",
+          "segundo": 8.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 8.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "year",
+          "segundo": 16.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "share",
+          "segundo": 76.4,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "and-i-love-her",
+      "titulo": "And I Love Her",
+      "artista": "The Beatles",
+      "anio": 1964,
+      "youtube": "5tc0gLSSU1M",
+      "lrclibId": 7112202,
+      "marcas": [
+        {
+          "palabra": "give",
+          "segundo": 13,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "good-day-sunshine",
+      "titulo": "Good Day Sunshine",
+      "artista": "The Beatles",
+      "anio": 1966,
+      "youtube": "R9ncBUcInTM",
+      "lrclibId": 5097788,
+      "marcas": [
+        {
+          "palabra": "take",
+          "segundo": 53,
           "porVerificar": true
         }
       ]
@@ -807,6 +1411,11 @@
       "marcas": [
         {
           "palabra": "change",
+          "segundo": 20.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
           "segundo": 20.9,
           "porVerificar": true
         },
@@ -848,41 +1457,366 @@
       ]
     },
     {
-      "id": "let-it-be",
-      "titulo": "Let It Be",
+      "id": "with-a-little-help-from-my-friends",
+      "titulo": "With A Little Help From My Friends",
       "artista": "The Beatles",
-      "anio": 1970,
-      "youtube": "atLK2RIZzWk",
-      "lrclibId": 21325669,
+      "anio": 1967,
+      "youtube": "0C58ttB2-Qg",
+      "lrclibId": 7116058,
       "marcas": [
         {
-          "palabra": "people",
-          "segundo": 54.7,
+          "palabra": "try",
+          "segundo": 24.7,
           "porVerificar": true
         },
         {
-          "palabra": "answer",
-          "segundo": 64.9,
+          "palabra": "key",
+          "segundo": 24.7,
           "porVerificar": true
         },
         {
-          "palabra": "chance",
-          "segundo": 71.9,
+          "palabra": "own",
+          "segundo": 59.6,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "i-want-to-hold-your-hand",
-      "titulo": "I Want To Hold Your Hand",
+      "id": "lucy-in-the-sky-with-diamonds",
+      "titulo": "Lucy In The Sky With Diamonds",
       "artista": "The Beatles",
-      "anio": 1963,
-      "youtube": "v1HDt1tknTc",
-      "lrclibId": 7603099,
+      "anio": 1967,
+      "youtube": "aGPTfxdw_lw",
+      "lrclibId": 7265711,
       "marcas": [
         {
-          "palabra": "understand",
-          "segundo": 14.3,
+          "palabra": "answer",
+          "segundo": 23.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "follow",
+          "segundo": 73.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "people",
+          "segundo": 80.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "grow",
+          "segundo": 92.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 102.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "i-feel-fine",
+      "titulo": "I Feel Fine",
+      "artista": "The Beatles",
+      "anio": 1964,
+      "youtube": "xLBVgnZyuic",
+      "lrclibId": 7588494,
+      "marcas": [
+        {
+          "palabra": "world",
+          "segundo": 52.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "day-tripper",
+      "titulo": "Day Tripper",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "2IbPn5j2YKk",
+      "lrclibId": 7602879,
+      "marcas": [
+        {
+          "palabra": "easy",
+          "segundo": 25.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "big",
+          "segundo": 45.6,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "we-can-work-it-out",
+      "titulo": "We Can Work It Out",
+      "artista": "The Beatles",
+      "anio": 1965,
+      "youtube": "IgRrWPdzkao",
+      "lrclibId": 22688545,
+      "marcas": [
+        {
+          "palabra": "try",
+          "segundo": 2.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 6.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "run",
+          "segundo": 13.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "work",
+          "segundo": 16.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "chance",
+          "segundo": 76.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "got-to-get-you-into-my-life",
+      "titulo": "Got To Get You Into My Life",
+      "artista": "The Beatles",
+      "anio": 1966,
+      "youtube": "r95-7zfgtLw",
+      "lrclibId": 7588229,
+      "marcas": [
+        {
+          "palabra": "run",
+          "segundo": 36.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "meet",
+          "segundo": 48.2,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "two-of-us",
+      "titulo": "Two Of Us",
+      "artista": "The Beatles",
+      "anio": 1970,
+      "youtube": "cLQox8e9688",
+      "lrclibId": 5146610,
+      "marcas": [
+        {
+          "palabra": "pay",
+          "segundo": 28,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 28,
+          "porVerificar": true
+        },
+        {
+          "palabra": "paper",
+          "segundo": 117.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 197.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "november-rain",
+      "titulo": "November Rain",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "WjFG03kS7nQ",
+      "lrclibId": 7078970,
+      "marcas": [
+        {
+          "palabra": "change",
+          "segundo": 106.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 114.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "sure",
+          "segundo": 143.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 150,
+          "porVerificar": true
+        },
+        {
+          "palabra": "line",
+          "segundo": 150,
+          "porVerificar": true
+        },
+        {
+          "palabra": "own",
+          "segundo": 189.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 215.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "open",
+          "segundo": 215.3,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "paradise-city",
+      "titulo": "Paradise City",
+      "artista": "Guns N' Roses",
+      "anio": 1987,
+      "youtube": "2Ou85hM1xm8",
+      "lrclibId": 2941938,
+      "marcas": [
+        {
+          "palabra": "take",
+          "segundo": 23,
+          "porVerificar": true
+        },
+        {
+          "palabra": "city",
+          "segundo": 23,
+          "porVerificar": true
+        },
+        {
+          "palabra": "street",
+          "segundo": 92.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 94.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "buy",
+          "segundo": 96.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "pay",
+          "segundo": 100.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "line",
+          "segundo": 102.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 116.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "start",
+          "segundo": 232.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "million",
+          "segundo": 238.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "welcome-to-the-jungle",
+      "titulo": "Welcome To The Jungle",
+      "artista": "Guns N' Roses",
+      "anio": 1987,
+      "youtube": "o1tj2zJ2Wvg",
+      "lrclibId": 8206680,
+      "marcas": [
+        {
+          "palabra": "people",
+          "segundo": 53.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "money",
+          "segundo": 57.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 75.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "pay",
+          "segundo": 79.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "price",
+          "segundo": 79.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 83,
+          "porVerificar": true
+        },
+        {
+          "palabra": "free",
+          "segundo": 86.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "learn",
+          "segundo": 119.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 128.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "don-t-cry",
+      "titulo": "Don't Cry",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "z3a66H33j3w",
+      "lrclibId": 7264387,
+      "marcas": [
+        {
+          "palabra": "people",
+          "segundo": 95.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
+          "segundo": 182.3,
           "porVerificar": true
         }
       ]
@@ -901,6 +1835,16 @@
           "porVerificar": true
         },
         {
+          "palabra": "take",
+          "segundo": 88.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "slow",
+          "segundo": 88.6,
+          "porVerificar": true
+        },
+        {
           "palabra": "work",
           "segundo": 93.3,
           "porVerificar": true
@@ -916,8 +1860,168 @@
           "porVerificar": true
         },
         {
+          "palabra": "hard",
+          "segundo": 311.1,
+          "porVerificar": true
+        },
+        {
           "palabra": "change",
           "segundo": 318.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "knockin-on-heaven-s-door",
+      "titulo": "Knockin' On Heaven's Door",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "k04tX2fvh0o",
+      "lrclibId": 7233272,
+      "marcas": [
+        {
+          "palabra": "take",
+          "segundo": 35.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "start",
+          "segundo": 228.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "own",
+          "segundo": 228.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 228.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "civil-war",
+      "titulo": "Civil War",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "-ucDiz3GYrg",
+      "lrclibId": 8166454,
+      "marcas": [
+        {
+          "palabra": "trust",
+          "segundo": 171.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "rich",
+          "segundo": 189.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "poor",
+          "segundo": 189.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "power",
+          "segundo": 194.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
+          "segundo": 241.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "estranged",
+      "titulo": "Estranged",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "dpmAY059TTY",
+      "lrclibId": 9218304,
+      "marcas": [
+        {
+          "palabra": "world",
+          "segundo": 47.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "wait",
+          "segundo": 77.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "late",
+          "segundo": 121.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 173.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "own",
+          "segundo": 189.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 411.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 421.6,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "you-could-be-mine",
+      "titulo": "You Could Be Mine",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "6Sp1bLrBAuQ",
+      "lrclibId": 7305829,
+      "marcas": [
+        {
+          "palabra": "new",
+          "segundo": 85,
+          "porVerificar": true
+        },
+        {
+          "palabra": "line",
+          "segundo": 104.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "late",
+          "segundo": 145.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 219.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 260.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "call",
+          "segundo": 269.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 273,
           "porVerificar": true
         }
       ]
@@ -948,36 +2052,306 @@
       ]
     },
     {
-      "id": "you-could-be-mine",
-      "titulo": "You Could Be Mine",
+      "id": "nightrain",
+      "titulo": "Nightrain",
       "artista": "Guns N' Roses",
-      "anio": 1991,
-      "youtube": "6Sp1bLrBAuQ",
-      "lrclibId": 7305829,
+      "anio": 1987,
+      "youtube": "VMDljoM5JFI",
+      "lrclibId": 7295494,
       "marcas": [
         {
-          "palabra": "new",
-          "segundo": 85,
+          "palabra": "make",
+          "segundo": 42.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "chance",
+          "segundo": 45.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "money",
+          "segundo": 62.3,
           "porVerificar": true
         },
         {
           "palabra": "late",
-          "segundo": 145.7,
+          "segundo": 64.8,
           "porVerificar": true
         },
         {
-          "palabra": "give",
-          "segundo": 219.1,
+          "palabra": "card",
+          "segundo": 68.1,
           "porVerificar": true
         },
         {
-          "palabra": "make",
-          "segundo": 260.3,
+          "palabra": "take",
+          "segundo": 68.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "learn",
+          "segundo": 100.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "ready",
+          "segundo": 100.4,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "think-about-you",
+      "titulo": "Think About You",
+      "artista": "Guns N' Roses",
+      "anio": 1987,
+      "youtube": "UPlP54CS0eo",
+      "lrclibId": 8180734,
+      "marcas": [
+        {
+          "palabra": "best",
+          "segundo": 29.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "dead-horse",
+      "titulo": "Dead Horse",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "AWEZw7Ka4cw",
+      "lrclibId": 7263853,
+      "marcas": [
+        {
+          "palabra": "share",
+          "segundo": 16,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 38.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "understand",
+          "segundo": 45.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "worth",
+          "segundo": 70.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "change",
+          "segundo": 82.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "small",
+          "segundo": 108.2,
           "porVerificar": true
         },
         {
           "palabra": "call",
-          "segundo": 269.7,
+          "segundo": 147,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "don-t-damn-me",
+      "titulo": "Don't Damn Me",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "_EOrZ5JMgfk",
+      "lrclibId": 4751797,
+      "marcas": [
+        {
+          "palabra": "paper",
+          "segundo": 24.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 57.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "understand",
+          "segundo": 62.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
+          "segundo": 68.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 89.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 160,
+          "porVerificar": true
+        },
+        {
+          "palabra": "own",
+          "segundo": 188.9,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "breakdown",
+      "titulo": "Breakdown",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "bpkd4aF2_FE",
+      "lrclibId": 6736282,
+      "marcas": [
+        {
+          "palabra": "fire",
+          "segundo": 41,
+          "porVerificar": true
+        },
+        {
+          "palabra": "learn",
+          "segundo": 47,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 52.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 57,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 122,
+          "porVerificar": true
+        },
+        {
+          "palabra": "try",
+          "segundo": 166.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "understand",
+          "segundo": 166.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "call",
+          "segundo": 172.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "fair",
+          "segundo": 172.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 277.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "run",
+          "segundo": 285.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "close",
+          "segundo": 372.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "free",
+          "segundo": 391,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "so-fine",
+      "titulo": "So Fine",
+      "artista": "Guns N' Roses",
+      "anio": 1991,
+      "youtube": "i-pvfV0pBWE",
+      "lrclibId": 8265477,
+      "marcas": [
+        {
+          "palabra": "hard",
+          "segundo": 60.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "own",
+          "segundo": 63.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 120.6,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "billie-jean",
+      "titulo": "Billie Jean",
+      "artista": "Michael Jackson",
+      "anio": 1982,
+      "youtube": "Kr4EQDVETuA",
+      "lrclibId": 7249449,
+      "marcas": [
+        {
+          "palabra": "people",
+          "segundo": 73.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 131.9,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "beat-it",
+      "titulo": "Beat It",
+      "artista": "Michael Jackson",
+      "anio": 1982,
+      "youtube": "oRdxUFDoQe0",
+      "lrclibId": 7385506,
+      "marcas": [
+        {
+          "palabra": "better",
+          "segundo": 66.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "fire",
+          "segundo": 70,
+          "porVerificar": true
+        },
+        {
+          "palabra": "run",
+          "segundo": 77.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "fair",
+          "segundo": 132.4,
           "porVerificar": true
         }
       ]
@@ -1041,6 +2415,11 @@
           "porVerificar": true
         },
         {
+          "palabra": "number",
+          "segundo": 200.6,
+          "porVerificar": true
+        },
+        {
           "palabra": "share",
           "segundo": 233.7,
           "porVerificar": true
@@ -1066,13 +2445,28 @@
           "porVerificar": true
         },
         {
+          "palabra": "street",
+          "segundo": 40.2,
+          "porVerificar": true
+        },
+        {
           "palabra": "follow",
           "segundo": 59.3,
           "porVerificar": true
         },
         {
+          "palabra": "world",
+          "segundo": 82.5,
+          "porVerificar": true
+        },
+        {
           "palabra": "better",
           "segundo": 83.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 85.1,
           "porVerificar": true
         },
         {
@@ -1093,256 +2487,196 @@
       ]
     },
     {
-      "id": "workin-day-and-night",
-      "titulo": "Workin' Day And Night",
+      "id": "black-or-white",
+      "titulo": "Black Or White",
       "artista": "Michael Jackson",
-      "anio": 1979,
-      "youtube": "5_inb06QAc0",
-      "lrclibId": 7714945,
+      "anio": 1991,
+      "youtube": "YP3W-E0OamU",
+      "lrclibId": 7923597,
       "marcas": [
+        {
+          "palabra": "business",
+          "segundo": 92.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "spend",
+          "segundo": 122.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "heal-the-world",
+      "titulo": "Heal The World",
+      "artista": "Michael Jackson",
+      "anio": 1991,
+      "youtube": "BWf-eARnf6U",
+      "lrclibId": 21117052,
+      "marcas": [
+        {
+          "palabra": "better",
+          "segundo": 51.5,
+          "porVerificar": true
+        },
         {
           "palabra": "make",
-          "segundo": 51.6,
+          "segundo": 51.5,
           "porVerificar": true
         },
         {
-          "palabra": "give",
-          "segundo": 110.6,
+          "palabra": "world",
+          "segundo": 58.7,
           "porVerificar": true
         },
         {
-          "palabra": "understand",
-          "segundo": 240.4,
-          "porVerificar": true
-        },
-        {
-          "palabra": "easy",
-          "segundo": 310.6,
-          "porVerificar": true
-        },
-        {
-          "palabra": "better",
-          "segundo": 310.6,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "here-there-and-everywhere",
-      "titulo": "Here, There And Everywhere",
-      "artista": "The Beatles",
-      "anio": 1966,
-      "youtube": "vs7U4xfkAfI",
-      "lrclibId": 7588376,
-      "marcas": [
-        {
-          "palabra": "lead",
-          "segundo": 8.1,
-          "porVerificar": true
-        },
-        {
-          "palabra": "better",
-          "segundo": 8.1,
-          "porVerificar": true
-        },
-        {
-          "palabra": "year",
-          "segundo": 16.9,
-          "porVerificar": true
-        },
-        {
-          "palabra": "share",
-          "segundo": 76.4,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "in-my-life",
-      "titulo": "In My Life",
-      "artista": "The Beatles",
-      "anio": 1965,
-      "youtube": "ngzQTxXEcxQ",
-      "lrclibId": 7213976,
-      "marcas": [
-        {
-          "palabra": "better",
-          "segundo": 22.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "lose",
-          "segundo": 64.6,
-          "porVerificar": true
-        },
-        {
-          "palabra": "new",
-          "segundo": 69.3,
+          "palabra": "try",
+          "segundo": 83.5,
           "porVerificar": true
         },
         {
           "palabra": "people",
-          "segundo": 79,
+          "segundo": 119.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "start",
+          "segundo": 155,
           "porVerificar": true
         },
         {
           "palabra": "stop",
-          "segundo": 83.8,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "lucy-in-the-sky-with-diamonds",
-      "titulo": "Lucy In The Sky With Diamonds",
-      "artista": "The Beatles",
-      "anio": 1967,
-      "youtube": "aGPTfxdw_lw",
-      "lrclibId": 7265711,
-      "marcas": [
-        {
-          "palabra": "answer",
-          "segundo": 23.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "follow",
-          "segundo": 73.2,
-          "porVerificar": true
-        },
-        {
-          "palabra": "people",
-          "segundo": 80.1,
-          "porVerificar": true
-        },
-        {
-          "palabra": "grow",
-          "segundo": 92.3,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "november-rain",
-      "titulo": "November Rain",
-      "artista": "Guns N' Roses",
-      "anio": 1991,
-      "youtube": "WjFG03kS7nQ",
-      "lrclibId": 7078970,
-      "marcas": [
-        {
-          "palabra": "change",
-          "segundo": 106.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "sure",
-          "segundo": 143.4,
-          "porVerificar": true
-        },
-        {
-          "palabra": "own",
-          "segundo": 189.7,
+          "segundo": 155,
           "porVerificar": true
         },
         {
           "palabra": "keep",
-          "segundo": 215.3,
-          "porVerificar": true
-        },
-        {
-          "palabra": "open",
-          "segundo": 215.3,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "knockin-on-heaven-s-door",
-      "titulo": "Knockin' On Heaven's Door",
-      "artista": "Guns N' Roses",
-      "anio": 1991,
-      "youtube": "k04tX2fvh0o",
-      "lrclibId": 7233272,
-      "marcas": [
-        {
-          "palabra": "start",
-          "segundo": 228.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "own",
-          "segundo": 228.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "better",
-          "segundo": 228.8,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "earth-song",
-      "titulo": "Earth Song",
-      "artista": "Michael Jackson",
-      "anio": 1995,
-      "youtube": "DN6It52dsmY",
-      "lrclibId": 5001166,
-      "marcas": [
-        {
-          "palabra": "stop",
-          "segundo": 77.2,
-          "porVerificar": true
-        },
-        {
-          "palabra": "worth",
-          "segundo": 278.4,
-          "porVerificar": true
-        },
-        {
-          "palabra": "trust",
-          "segundo": 295.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "free",
-          "segundo": 323.2,
-          "porVerificar": true
-        },
-        {
-          "palabra": "give",
-          "segundo": 365.2,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "will-you-be-there",
-      "titulo": "Will You Be There",
-      "artista": "Michael Jackson",
-      "anio": 1991,
-      "youtube": "jQY_QL_wvQU",
-      "lrclibId": 7950506,
-      "marcas": [
-        {
-          "palabra": "control",
-          "segundo": 118.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "lead",
-          "segundo": 141.5,
-          "porVerificar": true
-        },
-        {
-          "palabra": "free",
-          "segundo": 147.1,
+          "segundo": 208.3,
           "porVerificar": true
         },
         {
           "palabra": "save",
-          "segundo": 164.5,
+          "segundo": 358.6,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "titulo": "Bad",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "-DlMoJ2V6uk",
+      "lrclibId": 12897625,
+      "marcas": [
+        {
+          "palabra": "wait",
+          "segundo": 68.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "answer",
+          "segundo": 83.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
+          "segundo": 83.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 111.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "cheap",
+          "segundo": 115.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "change",
+          "segundo": 172,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 174.1,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "don-t-stop-til-you-get-enough",
+      "titulo": "Don't Stop 'Til You Get Enough",
+      "artista": "Michael Jackson",
+      "anio": 1979,
+      "youtube": "LUDvEcNU2l0",
+      "lrclibId": 7352131,
+      "marcas": [
+        {
+          "palabra": "keep",
+          "segundo": 6.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "power",
+          "segundo": 10.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 12.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 82.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "fire",
+          "segundo": 104.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 136.1,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "rock-with-you",
+      "titulo": "Rock With You",
+      "artista": "Michael Jackson",
+      "anio": 1979,
+      "youtube": "5X-Mrc2l1d0",
+      "lrclibId": 7372663,
+      "marcas": [
+        {
+          "palabra": "close",
+          "segundo": 22.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "try",
+          "segundo": 29.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "share",
+          "segundo": 51.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 89.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "slow",
+          "segundo": 89.4,
           "porVerificar": true
         }
       ]
@@ -1388,241 +2722,106 @@
       ]
     },
     {
-      "id": "beat-it",
-      "titulo": "Beat It",
+      "id": "you-are-not-alone",
+      "titulo": "You Are Not Alone",
+      "artista": "Michael Jackson",
+      "anio": 1995,
+      "youtube": "FZMPtvJe0fg",
+      "lrclibId": 7950748,
+      "marcas": [
+        {
+          "palabra": "world",
+          "segundo": 42,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 272.8,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "human-nature",
+      "titulo": "Human Nature",
       "artista": "Michael Jackson",
       "anio": 1982,
-      "youtube": "oRdxUFDoQe0",
-      "lrclibId": 7385506,
+      "youtube": "ElN_4vUvTPs",
+      "lrclibId": 7290413,
       "marcas": [
         {
-          "palabra": "better",
-          "segundo": 66.7,
+          "palabra": "city",
+          "segundo": 20.6,
           "porVerificar": true
         },
         {
-          "palabra": "run",
-          "segundo": 77.3,
+          "palabra": "take",
+          "segundo": 50.5,
           "porVerificar": true
         },
         {
-          "palabra": "fair",
-          "segundo": 132.4,
+          "palabra": "street",
+          "segundo": 153.8,
           "porVerificar": true
         }
       ]
     },
     {
-      "id": "off-the-wall",
-      "titulo": "Off The Wall",
+      "id": "earth-song",
+      "titulo": "Earth Song",
       "artista": "Michael Jackson",
-      "anio": 1979,
-      "youtube": "_BfcRjZn6y4",
-      "lrclibId": 12900021,
+      "anio": 1995,
+      "youtube": "DN6It52dsmY",
+      "lrclibId": 5001166,
       "marcas": [
         {
-          "palabra": "people",
-          "segundo": 43.3,
+          "palabra": "stop",
+          "segundo": 77.2,
           "porVerificar": true
         },
         {
-          "palabra": "chance",
-          "segundo": 85.3,
-          "porVerificar": true
-        },
-        {
-          "palabra": "rules",
-          "segundo": 130.3,
-          "porVerificar": true
-        },
-        {
-          "palabra": "better",
-          "segundo": 155.9,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "hey-jude",
-      "titulo": "Hey Jude",
-      "artista": "The Beatles",
-      "anio": 1968,
-      "youtube": "mQER0A0ej0M",
-      "lrclibId": 7603058,
-      "marcas": [
-        {
-          "palabra": "make",
-          "segundo": 6.2,
-          "porVerificar": true
-        },
-        {
-          "palabra": "better",
-          "segundo": 13,
-          "porVerificar": true
-        },
-        {
-          "palabra": "start",
-          "segundo": 25.2,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "come-together",
-      "titulo": "Come Together",
-      "artista": "The Beatles",
-      "anio": 1969,
-      "youtube": "oolpPmuK2I8",
-      "lrclibId": 7798963,
-      "marcas": [
-        {
-          "palabra": "free",
-          "segundo": 69.6,
-          "porVerificar": true
-        },
-        {
-          "palabra": "early",
-          "segundo": 156,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "day-tripper",
-      "titulo": "Day Tripper",
-      "artista": "The Beatles",
-      "anio": 1965,
-      "youtube": "2IbPn5j2YKk",
-      "lrclibId": 7602879,
-      "marcas": [
-        {
-          "palabra": "easy",
-          "segundo": 25.9,
-          "porVerificar": true
-        },
-        {
-          "palabra": "big",
-          "segundo": 45.6,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "got-to-get-you-into-my-life",
-      "titulo": "Got To Get You Into My Life",
-      "artista": "The Beatles",
-      "anio": 1966,
-      "youtube": "r95-7zfgtLw",
-      "lrclibId": 7588229,
-      "marcas": [
-        {
-          "palabra": "run",
-          "segundo": 36.6,
-          "porVerificar": true
-        },
-        {
-          "palabra": "meet",
-          "segundo": 48.2,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "nightrain",
-      "titulo": "Nightrain",
-      "artista": "Guns N' Roses",
-      "anio": 1987,
-      "youtube": "VMDljoM5JFI",
-      "lrclibId": 7295494,
-      "marcas": [
-        {
-          "palabra": "make",
-          "segundo": 42.4,
-          "porVerificar": true
-        },
-        {
-          "palabra": "chance",
-          "segundo": 45.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "money",
-          "segundo": 62.3,
-          "porVerificar": true
-        },
-        {
-          "palabra": "late",
-          "segundo": 64.8,
-          "porVerificar": true
-        },
-        {
-          "palabra": "card",
-          "segundo": 68.1,
-          "porVerificar": true
-        },
-        {
-          "palabra": "learn",
-          "segundo": 100.4,
-          "porVerificar": true
-        },
-        {
-          "palabra": "ready",
-          "segundo": 100.4,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "think-about-you",
-      "titulo": "Think About You",
-      "artista": "Guns N' Roses",
-      "anio": 1987,
-      "youtube": "UPlP54CS0eo",
-      "lrclibId": 8180734,
-      "marcas": [
-        {
-          "palabra": "best",
-          "segundo": 29.7,
-          "porVerificar": true
-        }
-      ]
-    },
-    {
-      "id": "dead-horse",
-      "titulo": "Dead Horse",
-      "artista": "Guns N' Roses",
-      "anio": 1991,
-      "youtube": "AWEZw7Ka4cw",
-      "lrclibId": 7263853,
-      "marcas": [
-        {
-          "palabra": "share",
-          "segundo": 16,
-          "porVerificar": true
-        },
-        {
-          "palabra": "understand",
-          "segundo": 45.5,
+          "palabra": "world",
+          "segundo": 120.3,
           "porVerificar": true
         },
         {
           "palabra": "worth",
-          "segundo": 70.1,
+          "segundo": 278.4,
           "porVerificar": true
         },
         {
-          "palabra": "change",
-          "segundo": 82.4,
+          "palabra": "trust",
+          "segundo": 295.5,
           "porVerificar": true
         },
         {
-          "palabra": "small",
-          "segundo": 108.2,
+          "palabra": "free",
+          "segundo": 323.2,
           "porVerificar": true
         },
         {
-          "palabra": "call",
-          "segundo": 147,
+          "palabra": "give",
+          "segundo": 365.2,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "they-don-t-care-about-us",
+      "titulo": "They Don't Care About Us",
+      "artista": "Michael Jackson",
+      "anio": 1995,
+      "youtube": "GsHZBisKwxg",
+      "lrclibId": 7372673,
+      "marcas": [
+        {
+          "palabra": "people",
+          "segundo": 9.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "free",
+          "segundo": 109.4,
           "porVerificar": true
         }
       ]
@@ -1638,6 +2837,11 @@
         {
           "palabra": "make",
           "segundo": 34.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 35.7,
           "porVerificar": true
         },
         {
@@ -1668,6 +2872,261 @@
         {
           "palabra": "key",
           "segundo": 204,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "will-you-be-there",
+      "titulo": "Will You Be There",
+      "artista": "Michael Jackson",
+      "anio": 1991,
+      "youtube": "jQY_QL_wvQU",
+      "lrclibId": 7950506,
+      "marcas": [
+        {
+          "palabra": "control",
+          "segundo": 118.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
+          "segundo": 121.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "lead",
+          "segundo": 141.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "free",
+          "segundo": 147.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "save",
+          "segundo": 164.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "i-just-can-t-stop-loving-you",
+      "titulo": "I Just Can't Stop Loving You",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "GAmVuYEeSSg",
+      "lrclibId": 7084062,
+      "marcas": [
+        {
+          "palabra": "call",
+          "segundo": 43.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "answer",
+          "segundo": 72.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "choice",
+          "segundo": 77.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "worth",
+          "segundo": 107.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 115.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 149,
+          "porVerificar": true
+        },
+        {
+          "palabra": "wait",
+          "segundo": 153.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "change",
+          "segundo": 199,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
+          "segundo": 199,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "off-the-wall",
+      "titulo": "Off The Wall",
+      "artista": "Michael Jackson",
+      "anio": 1979,
+      "youtube": "_BfcRjZn6y4",
+      "lrclibId": 12900021,
+      "marcas": [
+        {
+          "palabra": "world",
+          "segundo": 26.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "people",
+          "segundo": 43.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "chance",
+          "segundo": 85.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 85.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "rules",
+          "segundo": 130.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 155.9,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "wanna-be-startin-somethin",
+      "titulo": "Wanna Be Startin' Somethin'",
+      "artista": "Michael Jackson",
+      "anio": 1982,
+      "youtube": "8KWf_-ofYgI",
+      "lrclibId": 7303654,
+      "marcas": [
+        {
+          "palabra": "street",
+          "segundo": 54,
+          "porVerificar": true
+        },
+        {
+          "palabra": "start",
+          "segundo": 60.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 93.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 99.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 240.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
+          "segundo": 271.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "p-y-t-pretty-young-thing",
+      "titulo": "P.Y.T. (Pretty Young Thing)",
+      "artista": "Michael Jackson",
+      "anio": 1982,
+      "youtube": "_GlgOkBR1vU",
+      "lrclibId": 7372660,
+      "marcas": [
+        {
+          "palabra": "make",
+          "segundo": 6.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 20.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "city",
+          "segundo": 36.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 81,
+          "porVerificar": true
+        },
+        {
+          "palabra": "fire",
+          "segundo": 87.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "free",
+          "segundo": 89.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 104.7,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "liberian-girl",
+      "titulo": "Liberian Girl",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "7UoONw5ABpE",
+      "lrclibId": 5245888,
+      "marcas": [
+        {
+          "palabra": "world",
+          "segundo": 46.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "new",
+          "segundo": 48.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "wait",
+          "segundo": 158.5,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "another-part-of-me",
+      "titulo": "Another Part Of Me",
+      "artista": "Michael Jackson",
+      "anio": 1987,
+      "youtube": "GeAlVg5uehc",
+      "lrclibId": 4679471,
+      "marcas": [
+        {
+          "palabra": "line",
+          "segundo": 57.6,
           "porVerificar": true
         }
       ]
@@ -1704,25 +3163,310 @@
           "palabra": "own",
           "segundo": 108.3,
           "porVerificar": true
+        },
+        {
+          "palabra": "fire",
+          "segundo": 156.3,
+          "porVerificar": true
         }
       ]
     },
     {
-      "id": "liberian-girl",
-      "titulo": "Liberian Girl",
+      "id": "leave-me-alone",
+      "titulo": "Leave Me Alone",
       "artista": "Michael Jackson",
       "anio": 1987,
-      "youtube": "7UoONw5ABpE",
-      "lrclibId": 5245888,
+      "youtube": "ToSon4gWsX0",
+      "lrclibId": 29989609,
       "marcas": [
         {
-          "palabra": "new",
-          "segundo": 48.8,
+          "palabra": "money",
+          "segundo": 43.6,
           "porVerificar": true
         },
         {
+          "palabra": "make",
+          "segundo": 47.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "choice",
+          "segundo": 63.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 65.9,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 83.9,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "jam",
+      "titulo": "Jam",
+      "artista": "Michael Jackson",
+      "anio": 1991,
+      "youtube": "zTiuB5hgRU0",
+      "lrclibId": 40636511,
+      "marcas": [
+        {
+          "palabra": "world",
+          "segundo": 57.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "work",
+          "segundo": 62.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "people",
+          "segundo": 70.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "big",
+          "segundo": 190.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "plan",
+          "segundo": 200.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 202.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "stop",
+          "segundo": 218.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 323,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "childhood",
+      "titulo": "Childhood",
+      "artista": "Michael Jackson",
+      "anio": 1995,
+      "youtube": "zn1aD7TB5G4",
+      "lrclibId": 8199526,
+      "marcas": [
+        {
+          "palabra": "world",
+          "segundo": 10,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 39.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "people",
+          "segundo": 53,
+          "porVerificar": true
+        },
+        {
+          "palabra": "try",
+          "segundo": 107.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "hard",
+          "segundo": 107.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "share",
+          "segundo": 207.6,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "she-s-out-of-my-life",
+      "titulo": "She's Out Of My Life",
+      "artista": "Michael Jackson",
+      "anio": 1979,
+      "youtube": "6DQJPL9Yuq0",
+      "lrclibId": 7061945,
+      "marcas": [
+        {
           "palabra": "wait",
-          "segundo": 158.5,
+          "segundo": 139.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "late",
+          "segundo": 152.1,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "butterflies",
+      "titulo": "Butterflies",
+      "artista": "Michael Jackson",
+      "anio": 2001,
+      "youtube": "csvNBRZfFpo",
+      "lrclibId": 5132743,
+      "marcas": [
+        {
+          "palabra": "try",
+          "segundo": 42.7,
+          "porVerificar": true
+        },
+        {
+          "palabra": "answer",
+          "segundo": 51.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 57.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 76.1,
+          "porVerificar": true
+        },
+        {
+          "palabra": "make",
+          "segundo": 124.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 175.4,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "workin-day-and-night",
+      "titulo": "Workin' Day And Night",
+      "artista": "Michael Jackson",
+      "anio": 1979,
+      "youtube": "5_inb06QAc0",
+      "lrclibId": 7714945,
+      "marcas": [
+        {
+          "palabra": "make",
+          "segundo": 51.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 110.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "understand",
+          "segundo": 240.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "easy",
+          "segundo": 310.6,
+          "porVerificar": true
+        },
+        {
+          "palabra": "better",
+          "segundo": 310.6,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "baby-be-mine",
+      "titulo": "Baby Be Mine",
+      "artista": "Michael Jackson",
+      "anio": 1982,
+      "youtube": "q3HD_2i5ddQ",
+      "lrclibId": 5271797,
+      "marcas": [
+        {
+          "palabra": "make",
+          "segundo": 53.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "give",
+          "segundo": 64.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "share",
+          "segundo": 72,
+          "porVerificar": true
+        },
+        {
+          "palabra": "change",
+          "segundo": 89.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "future",
+          "segundo": 99,
+          "porVerificar": true
+        },
+        {
+          "palabra": "world",
+          "segundo": 135.4,
+          "porVerificar": true
+        },
+        {
+          "palabra": "promise",
+          "segundo": 146.6,
+          "porVerificar": true
+        }
+      ]
+    },
+    {
+      "id": "the-girl-is-mine",
+      "titulo": "The Girl Is Mine",
+      "artista": "Michael Jackson",
+      "anio": 1982,
+      "youtube": "8GB9BULxZ8c",
+      "lrclibId": 8164608,
+      "marcas": [
+        {
+          "palabra": "start",
+          "segundo": 18.2,
+          "porVerificar": true
+        },
+        {
+          "palabra": "understand",
+          "segundo": 50.3,
+          "porVerificar": true
+        },
+        {
+          "palabra": "take",
+          "segundo": 87.8,
+          "porVerificar": true
+        },
+        {
+          "palabra": "share",
+          "segundo": 93.5,
+          "porVerificar": true
+        },
+        {
+          "palabra": "keep",
+          "segundo": 200,
           "porVerificar": true
         }
       ]

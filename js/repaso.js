@@ -22,10 +22,14 @@
       let i = 0, total = 0, buenas = 0;
       const aprendidasHoy = [];
       const rnd = Math.random;
-      const sem = App.semanaActual();
+      const activasAntes = new Set(App.palabrasActivas());
       const todasEn = Object.keys(App.dic);
-      // Distractores: primero de la misma semana (más parecidos), si no alcanza, de todas.
-      const poolEn = w => { const s = sem.palabras.filter(x => x !== w); return s.length >= 2 ? s : todasEn; };
+      // Distractores: palabras del programa (las de su tema primero si alcanzan).
+      const poolEn = w => {
+        const tema = App.datos.semanas.find(s => s.palabras.includes(w));
+        const s = tema ? tema.palabras.filter(x => x !== w) : [];
+        return s.length >= 2 ? s : todasEn;
+      };
       const sig = w => App.dic[w].es;
 
       const pintarPregunta = () => {
@@ -107,10 +111,12 @@
       const fin = () => {
         SRS.marcarDia(App.prog); App.guardar();
         const racha = SRS.rachaActual(App.prog);
+        const nuevas = App.palabrasActivas().filter(w => !activasAntes.has(w));
         App.pintar(`<section class="tarjeta centro grande-txt">
             <p class="emoji">🎸</p><h1>¡Terminaste!</h1>
             ${total ? `<p>Acertaste <b>${buenas}</b> ${buenas === 1 ? 'respuesta' : 'respuestas'}. ¡Muy bien!</p>` : '<p>¡Buen trabajo!</p>'}
             ${aprendidasHoy.length ? `<p>🏆 Nuevas palabras aprendidas: <b lang="en">${aprendidasHoy.map(esc).join(', ')}</b></p>` : ''}
+            ${nuevas.length ? `<p class="msg-premio">🔓 Palabras nuevas para aprender: <b lang="en">${nuevas.map(esc).join(', ')}</b><br>¡Y se abrieron canciones nuevas!</p>` : ''}
             ${racha > 1 ? `<p>🔥 Llevas ${racha} días seguidos.</p>` : ''}
           </section>
           <button class="btn btn-grande btn-prim" data-ir="inicio">🏠 Volver al inicio</button>`);

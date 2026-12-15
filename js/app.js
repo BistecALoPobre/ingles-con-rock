@@ -68,10 +68,22 @@
       App.guardar(); App.armarDic(); return true;
     },
     quitarExtra(w) { delete App.prog.extras[w]; App.guardar(); App.armarDic(); },
-    // Para el repaso: la lista personal cuenta como "semana 0" (siempre activa).
-    datosRepaso() { return { semanas: [{ numero: 0, palabras: Object.keys(App.prog.extras || {}), canciones: [] }, ...App.datos.semanas], palabras: App.dic }; },
-    // Palabras que hacen pausar la canción: todas las no aprendidas hasta esta semana + la lista personal.
-    palabrasPausa() { return new Set(SRS.palabrasHasta(App.datosRepaso(), App.prog.semana).filter(w => App.dic[w] && !SRS.ficha(App.prog, w).aprendida)); },
+    // Se aprende de a 5 palabras. Al aprender una, se abre la siguiente de la lista (los temas van en orden).
+    ACTIVAS: 5,
+    curriculo() { return [...new Set(App.datos.semanas.flatMap(s => s.palabras))].filter(w => App.datos.palabras[w]); },
+    aprendida: w => SRS.ficha(App.prog, w).aprendida,
+    palabrasActivas() { return App.curriculo().filter(w => !App.aprendida(w)).slice(0, App.ACTIVAS); },
+    temaDe(w) { const s = App.datos.semanas.find(x => x.palabras.includes(w)); return s ? s.titulo || '' : ''; },
+    // Para el repaso: lista personal + palabras activas + las ya aprendidas (salen como pregunta sorpresa).
+    datosRepaso() {
+      const extras = Object.keys(App.prog.extras || {});
+      const enJuego = [...App.curriculo().filter(App.aprendida), ...App.palabrasActivas()];
+      return { semanas: [{ numero: 0, palabras: extras, canciones: [] }, { numero: 1, palabras: enJuego, canciones: [] }], palabras: App.dic };
+    },
+    // Palabras que hacen pausar la canción: las 5 activas + la lista personal no aprendida.
+    palabrasPausa() {
+      return new Set([...App.palabrasActivas(), ...Object.keys(App.prog.extras || {}).filter(w => !App.aprendida(w))].filter(w => App.dic[w]));
+    },
     semanaActual() { return App.datos.semanas.find(s => s.numero === App.prog.semana) || App.datos.semanas[0]; },
     cancion: id => App.datos.canciones.find(c => c.id === id),
     pintar(html) { const el = $app(); el.innerHTML = html; el.scrollTop = 0; g.scrollTo(0, 0); const h = el.querySelector('h1,h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } },
@@ -86,25 +98,27 @@
 
   const PANTALLAS = App.PANTALLAS = {
     inicio() {
-      const sem = App.semanaActual();
-      const aprendidas = sem.palabras.filter(w => SRS.ficha(App.prog, w).aprendida).length;
+      const activas = App.palabrasActivas();
+      const total = App.curriculo().length;
+      const aprendidas = App.curriculo().filter(App.aprendida).length;
       const racha = SRS.rachaActual(App.prog);
-      const chips = sem.palabras.map(w => {
+      const meta = SRS.ACIERTOS_PARA_APRENDER;
+      const chips = activas.map(w => {
         const f = SRS.ficha(App.prog, w);
-        const meta = SRS.ACIERTOS_PARA_APRENDER;
-        const estrellas = f.aprendida ? '✅' : '★'.repeat(Math.min(f.aciertos, meta)) + '☆'.repeat(Math.max(0, meta - f.aciertos));
-        return `<button class="chip ${f.aprendida ? 'chip-ok' : ''}" data-decir="${esc(w)}" aria-label="${esc(w)}: ${esc(App.dic[w].es)}">
-          <span class="chip-w" lang="en">${esc(w)}</span><span class="chip-s" aria-hidden="true">${estrellas}</span></button>`;
+        const estrellas = '★'.repeat(Math.min(f.aciertos, meta)) + '☆'.repeat(Math.max(0, meta - f.aciertos));
+        return `<button class="chip" data-decir="${esc(w)}" aria-label="${esc(w)}: ${esc(App.dic[w].es)}">
+          <span class="chip-w" lang="en">${esc(w)}</span><span class="chip-es">${esc(App.dic[w].es.split(' / ')[0])}</span><span class="chip-s" aria-hidden="true">${estrellas}</span></button>`;
       }).join('');
+      const tema = activas.length ? App.temaDe(activas[0]) : '';
       App.pintar(`
         <header class="top"><h1>🎸 Codylingo</h1>
           ${racha > 0 ? `<p class="racha">🔥 ${racha} ${racha === 1 ? 'día' : 'días seguidos'}</p>` : ''}</header>
         <section class="tarjeta">
-          <h2>Mis palabras de esta semana</h2>
-          <p class="sub">Semana ${sem.numero}${sem.titulo ? ` · ${esc(sem.titulo)}` : ''}<br><b>${aprendidas} de ${sem.palabras.length}</b> aprendidas</p>
-          <div class="barra"><div style="width:${Math.round(100 * aprendidas / (sem.palabras.length || 1))}%"></div></div>
-          <p class="ayuda">Toca una palabra para escucharla.</p>
-          <div class="chips chips-grid">${chips}</div>
+          <h2>Tus palabras de ahora</h2>
+          <p class="sub">${tema ? esc(tema) + '<br>' : ''}<b>${aprendidas} de ${total}</b> palabras aprendidas</p>
+          <div class="barra"><div style="width:${Math.round(100 * aprendidas / (total || 1))}%"></div></div>
+          ${activas.length ? `<p class="ayuda">Cada palabra se aprende con ${meta} ★ en el repaso. Al aprender una, se abre otra nueva.</p>
+          <div class="chips chips-grid">${chips}</div>` : '<p class="msg-premio">🏆 ¡Aprendiste todas las palabras!</p>'}
         </section>
         <button class="btn btn-grande btn-prim" data-ir="elegirCancion">🎵 Escuchar una canción</button>
         <button class="btn btn-grande btn-sec" data-ir="repaso">🧠 Repasar (5 minutos)</button>
@@ -125,36 +139,41 @@
         <button class="btn btn-grande btn-prim" data-ir="inicio">¡Vamos!</button>`);
     },
 
-    // Todas las canciones de la semana a la vista, con lo que aprende en cada una. Él elige.
+    // Solo las canciones que tienen alguna de sus 5 palabras de ahora; primero las que tienen más. Él elige.
     elegirCancion() {
-      const sem = App.semanaActual();
-      const semanaDe = id => App.datos.semanas.find(s => s.canciones.includes(id));
-      const tarjeta = c => {
-        const a = artista(c.artista), s = semanaDe(c.id) || sem;
-        const palabras = [...new Set(c.marcas.map(m => m.palabra))].filter(w => s.palabras.includes(w));
+      const activas = App.palabrasActivas();
+      const enCancion = c => [...new Set(c.marcas.map(m => m.palabra))].filter(w => activas.includes(w));
+      const lista = App.datos.canciones.map(c => ({ c, ws: enCancion(c) })).filter(x => x.ws.length)
+        .sort((a, b) => b.ws.length - a.ws.length || (App.prog.escuchadas[a.c.id] || 0) - (App.prog.escuchadas[b.c.id] || 0));
+      // Canciones con palabras que ya aprendió: siguen abiertas para volver a escucharlas.
+      const enLista = new Set(lista.map(x => x.c.id));
+      const sabidas = App.datos.canciones.filter(c => !enLista.has(c.id))
+        .map(c => ({ c, ws: [...new Set(c.marcas.map(m => m.palabra))].filter(App.aprendida) })).filter(x => x.ws.length);
+      const cerradas = App.datos.canciones.length - lista.length - sabidas.length;
+      const tarjeta = ({ c, ws }) => {
+        const a = artista(c.artista);
         const veces = App.prog.escuchadas[c.id] || 0;
         return `<button class="card-cancion ${a.clase}" data-ir="player" data-arg="${esc(c.id)}">
-          <span class="cc-icono" aria-hidden="true">${a.icono}</span>
+          <span class="cc-img"><img src="https://i.ytimg.com/vi/${encodeURIComponent(c.youtube)}/mqdefault.jpg" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'cc-icono',textContent:'${a.icono}'}))"></span>
           <span class="cc-info">
             <span class="cc-titulo" lang="en">${esc(c.titulo)}</span>
-            <span class="cc-artista">${esc(c.artista)}${c.anio ? ' · ' + esc(c.anio) : ''}</span>
-            ${palabras.length ? `<span class="cc-aprende">Aprendes: <b lang="en">${palabras.slice(0, 6).map(esc).join(', ')}${palabras.length > 6 ? '…' : ''}</b></span>` : ''}
+            <span class="cc-artista">${a.icono} ${esc(c.artista)}${c.anio ? ' · ' + esc(c.anio) : ''}</span>
+            <span class="cc-aprende">${ws.every(App.aprendida) ? 'Repasas' : 'Aprendes'}: <b lang="en">${ws.map(esc).join(', ')}</b></span>
           </span>
           ${veces ? '<span class="cc-visto" aria-label="Ya la escuchaste">✔</span>' : ''}
         </button>`;
       };
-      const deSemana = sem.canciones.map(App.cancion).filter(Boolean);
-      const otras = App.datos.canciones.filter(c => !sem.canciones.includes(c.id));
       App.pintar(`
         <h1 class="titulo-pant">🎵 Elige una canción</h1>
-        <p class="sub centro">Semana ${sem.numero}${sem.titulo ? ': ' + esc(sem.titulo) : ''}</p>
-        <div class="lista-canciones">${deSemana.map(tarjeta).join('') || '<p class="tarjeta">Esta semana no tiene canciones todavía.</p>'}</div>
-        ${otras.length ? `<h2 class="sub-lista">Más canciones</h2><div class="lista-canciones">${otras.map(tarjeta).join('')}</div>` : ''}
+        <p class="sub centro">Canciones con tus palabras de ahora: <b lang="en">${activas.map(esc).join(', ')}</b></p>
+        <div class="lista-canciones">${lista.map(tarjeta).join('') || '<p class="tarjeta">No hay canciones con estas palabras.</p>'}</div>
+        ${sabidas.length ? `<h2 class="sub-lista">🎧 Para volver a escuchar</h2><div class="lista-canciones">${sabidas.map(tarjeta).join('')}</div>` : ''}
+        ${cerradas > 0 ? `<p class="tarjeta centro">🔒 Hay <b>${cerradas}</b> canciones más. Se abren cuando aprendas nuevas palabras.</p>` : ''}
         <button class="btn btn-grande btn-ter" data-ir="inicio">⬅ Volver</button>`);
     },
 
     misPalabras() {
-      const todas = SRS.palabrasHasta(App.datosRepaso(), App.prog.semana).filter((w, i, a) => a.indexOf(w) === i && App.dic[w]);
+      const todas = [...App.curriculo(), ...Object.keys(App.prog.extras || {})].filter((w, i, a) => a.indexOf(w) === i && App.dic[w]);
       const aprendidas = todas.filter(w => SRS.ficha(App.prog, w).aprendida);
       const extras = Object.keys(App.prog.extras || {}).filter(w => !SRS.ficha(App.prog, w).aprendida);
       const fila = (w, quitar) => `<li class="fila-pal">
@@ -209,9 +228,8 @@
     }
     App.armarDic();
     Letras.cargarExpresiones();
-    const cambio = SRS.revisarSemana(App.prog, Math.max(...App.datos.semanas.map(s => s.numero)));
     App.guardar();
-    App.ir(cambio ? 'nuevaSemana' : 'inicio');
+    App.ir('inicio');
   }
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
