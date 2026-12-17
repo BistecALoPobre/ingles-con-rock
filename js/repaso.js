@@ -38,6 +38,7 @@
         const p = App.dic[q.palabra];
         if (q.tipo === 'frase' && !(p.frase && p.frase.includes('___'))) q.tipo = 'significado'; // palabras elegidas no tienen frase
         const encabezado = `<p class="progreso">${cfg.titulo} · ${Math.min(i + 1, cola.length)} de ${cola.length}</p>
+          <div class="barra barra-fina"><div style="width:${Math.round(100 * i / (cola.length || 1))}%"></div></div>
           ${q.sorpresa ? '<p class="sorpresa">🎁 ¡Pregunta sorpresa!</p>' : ''}`;
         let cuerpo = '', opts = null, correcta = null;
 

@@ -49,6 +49,7 @@
   }
 
   const App = g.App = {
+    VERSION: 10,
     datos: null, prog: null, esc, artista, felicitar, decir, decirUrl,
     // Leer una frase entera en inglés (voz del celular, despacio).
     hablar(texto) { if (sonando) { sonando.pause(); sonando = null; } hablarTTS(texto, true); },
@@ -101,30 +102,61 @@
       const activas = App.palabrasActivas();
       const total = App.curriculo().length;
       const aprendidas = App.curriculo().filter(App.aprendida).length;
+      const pct = Math.round(100 * aprendidas / (total || 1));
       const racha = SRS.rachaActual(App.prog);
       const meta = SRS.ACIERTOS_PARA_APRENDER;
+      const hora = new Date().getHours();
+      const saludo = hora < 12 ? '¡Buenos días!' : hora < 19 ? '¡Buenas tardes!' : '¡Buenas noches!';
+      const nCanciones = App.datos.canciones.filter(c => c.marcas.some(m => activas.includes(m.palabra))).length;
+      const nMias = App.curriculo().filter(App.aprendida).length + Object.keys(App.prog.extras || {}).length;
       const chips = activas.map(w => {
         const f = SRS.ficha(App.prog, w);
-        const estrellas = '★'.repeat(Math.min(f.aciertos, meta)) + '☆'.repeat(Math.max(0, meta - f.aciertos));
-        return `<button class="chip" data-decir="${esc(w)}" aria-label="${esc(w)}: ${esc(App.dic[w].es)}">
-          <span class="chip-w" lang="en">${esc(w)}</span><span class="chip-es">${esc(App.dic[w].es.split(' / ')[0])}</span><span class="chip-s" aria-hidden="true">${estrellas}</span></button>`;
+        const n = Math.min(f.aciertos, meta);
+        const estrellas = Array.from({ length: meta }, (_, i) => `<i class="${i < n ? 'on' : ''}">★</i>`).join('');
+        return `<button class="palabra" data-decir="${esc(w)}" aria-label="${esc(w)}: ${esc(App.dic[w].es)}. ${n} de ${meta} estrellas">
+          <span class="pw" lang="en">${esc(w)}</span>
+          <span class="pes">${esc(App.dic[w].es.split(' / ')[0])}</span>
+          <span class="pst" aria-hidden="true">${estrellas}</span>
+          <span class="poir" aria-hidden="true">🔊</span></button>`;
       }).join('');
       const tema = activas.length ? App.temaDe(activas[0]) : '';
+      const item = (ir, ic, titulo, sub, cls, extra) => `<button class="menu-item ${cls}" data-ir="${ir}">
+          <span class="mi-ic" aria-hidden="true">${ic}</span>
+          <span class="mi-tx"><b>${titulo}${extra || ''}</b><small>${sub}</small></span>
+          <span class="mi-flecha" aria-hidden="true">›</span></button>`;
       App.pintar(`
-        <header class="top"><h1>🎸 Codylingo</h1>
-          ${racha > 0 ? `<p class="racha">🔥 ${racha} ${racha === 1 ? 'día' : 'días seguidos'}</p>` : ''}</header>
-        <section class="tarjeta">
-          <h2>Tus palabras de ahora</h2>
-          <p class="sub">${tema ? esc(tema) + '<br>' : ''}<b>${aprendidas} de ${total}</b> palabras aprendidas</p>
-          <div class="barra"><div style="width:${Math.round(100 * aprendidas / (total || 1))}%"></div></div>
-          ${activas.length ? `<p class="ayuda">Cada palabra se aprende con ${meta} ★ en el repaso. Al aprender una, se abre otra nueva.</p>
-          <div class="chips chips-grid">${chips}</div>` : '<p class="msg-premio">🏆 ¡Aprendiste todas las palabras!</p>'}
+        <header class="top">
+          <p class="top-saludo">${saludo}</p>
+          <h1>🎸 Cody-lingo</h1>
+          <p class="top-lema">Inglés de negocios con tu música</p>
+          ${racha > 0 ? `<p class="racha">🔥 ${racha} ${racha === 1 ? 'día' : 'días seguidos'}</p>` : ''}
+        </header>
+
+        <section class="tarjeta progreso-card">
+          <div class="pc-cabeza">
+            <div>
+              <p class="eyebrow">Tus palabras de ahora</p>
+              <h2>${esc(tema || '¡Completaste todo!')}</h2>
+              <p class="sub"><b>${aprendidas}</b> de ${total} aprendidas</p>
+            </div>
+            <div class="anillo" style="--p:${pct}" role="img" aria-label="${pct}% aprendido"><span>${pct}%</span></div>
+          </div>
+          ${activas.length ? `<div class="palabras">${chips}</div>
+          <p class="ayuda">Junta ${meta} ★ en el repaso y la palabra queda aprendida. Entonces se abre otra nueva.</p>`
+          : '<p class="msg-premio">🏆 ¡Aprendiste todas las palabras!</p>'}
         </section>
-        <button class="btn btn-grande btn-prim" data-ir="elegirCancion">🎵 Escuchar una canción</button>
-        <button class="btn btn-grande btn-sec" data-ir="repaso">🧠 Repasar (5 minutos)</button>
-        <button class="btn btn-grande btn-dato" data-ir="dato">📰 Dato del día ${App.hayDatoNuevo() ? '<span class="nuevo">¡Nuevo!</span>' : '✔'}</button>
-        <button class="btn btn-grande btn-ter" data-ir="misPalabras">⭐ Mis palabras</button>
-        <button class="btn-editor" data-ir="pin" aria-label="Editor">⚙</button>`);
+
+        <nav class="menu" aria-label="Menú">
+          ${item('elegirCancion', '🎵', 'Escuchar una canción', `${nCanciones} canciones con tus palabras`, 'mi-prim')}
+          ${item('repaso', '🧠', 'Repasar', '5 minutos para ganar estrellas', 'mi-sec')}
+          ${item('dato', '📰', 'Dato del día', App.hayDatoNuevo() ? 'Fútbol y tecnología en inglés' : 'Ya leíste el de hoy ✔', 'mi-dato', App.hayDatoNuevo() ? ' <span class="nuevo">¡Nuevo!</span>' : '')}
+          ${item('misPalabras', '⭐', 'Mis palabras', nMias ? `${nMias} guardadas` : 'Aquí se juntan las que aprendes', 'mi-ter')}
+        </nav>
+
+        <footer class="pie">
+          <span>Cody-lingo · versión ${App.VERSION}</span>
+          <button class="btn-editor" data-ir="pin" aria-label="Editor">⚙</button>
+        </footer>`);
     },
 
     nuevaSemana() {
@@ -232,6 +264,18 @@
     App.ir('inicio');
   }
 
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  // Actualización: busca versión nueva al abrir y al volver a la app; cuando llega, recarga sola una vez.
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    const habiaControl = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+      reg.update().catch(() => {});
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+    }).catch(() => {});
+    let recargando = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!habiaControl || recargando || App.pantalla === 'player') return; // no cortar una canción
+      recargando = true; location.reload();
+    });
+  }
   document.addEventListener('DOMContentLoaded', iniciar);
 })(window);
