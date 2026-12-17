@@ -296,7 +296,8 @@
     function tic() {
       if (!player || typeof player.getCurrentTime !== 'function') return;
       const t = player.getCurrentTime();
-      if (lineas) pintarSub(lineaEn(t));
+      // Con la tarjeta o el panel abiertos, se queda la frase de la palabra (salvo al escuchar en contexto).
+      if (lineas && (contexto || !(cartaAbierta || popupAbierto))) pintarSub(lineaEn(t));
       const estado = player.getPlayerState();
       if (contexto) {
         if (estado === 1 && t >= contexto.hasta) { player.pauseVideo(); contexto = null; $estado.textContent = '⏸ Pausa para aprender'; }
